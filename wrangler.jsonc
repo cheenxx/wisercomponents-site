@@ -1,0 +1,12 @@
+{
+  "name": "wisercomponents-site",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/enquiry"]
+  },
+  "workers_dev": true,
+  "preview_urls": true
+}
