@@ -27,6 +27,8 @@ def read_text(element, xpath):
 sitemap = ET.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
 counts = {"pages": 0, "products": 0}
 for path in sorted(ROOT.glob("*.html")):
+    if re.fullmatch(r"google[0-9a-f]+\.html", path.name):
+        continue
     source = MARK.sub("", path.read_bytes().decode("utf-8"))
     page = html.fromstring(source)
     url = BASE + ("" if path.stem == "index" else path.stem)
