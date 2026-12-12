@@ -1,0 +1,4 @@
+name = "component_review"
+description = "Review candidate Asian second sources against both manufacturer datasheets. Identify pinout, footprint, electrical, thermal, qualification and application differences. Cite revisions and pages. Distinguish candidates from customer-approved substitutions."
+sandbox_mode = "read-only"
+developer_instructions = "Review candidate Asian second sources against both manufacturer datasheets. Identify pinout, footprint, electrical, thermal, qualification and application differences. Cite revisions and pages. Distinguish candidates from customer-approved substitutions."

@@ -1,0 +1,4 @@
+name = "supply_research"
+description = "Find dated MPN-specific shortages in manufacturer PCN/PDN notices and at least three independent distribution channels. Compare like quantity tiers, currencies and pack sizes. Record observation timestamps, URLs and conflicting data. Return evidence and availability gaps to the coordinating agent."
+sandbox_mode = "read-only"
+developer_instructions = "Find dated MPN-specific shortages in manufacturer PCN/PDN notices and at least three independent distribution channels. Compare like quantity tiers, currencies and pack sizes. Record observation timestamps, URLs and conflicting data. Return evidence and availability gaps to the coordinating agent."
