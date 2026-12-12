@@ -6,23 +6,38 @@ if (form) {
   if ([...form.elements.mode.options].some(option => option.value === mode)) {
     form.elements.mode.value = mode;
   }
-  form.addEventListener('submit', event => {
-    event.preventDefault();
-    const values = new FormData(form);
-    const result = document.querySelector('#result');
-    result.querySelector('textarea').value = [
-      values.get('mode'), values.get('parts'), '',
-      values.get('company'), values.get('email'), values.get('destination')
-    ].join('\n');
-    result.hidden = false;
-    result.querySelector('textarea').focus();
-  });
 }
 
-const emailDraft = document.getElementById('email-draft');
-if (emailDraft) {
-  emailDraft.addEventListener('click', () => {
-    const draft = document.querySelector('#draft textarea, #result textarea');
-    emailDraft.href = 'mailto:sales@wisercomponents.com?subject=WiserComponents%20sourcing%20enquiry&body=' + encodeURIComponent(draft.value);
+const submission = document.querySelector('#request, #enquiry');
+if (submission) {
+  let lastPayload;
+  let id;
+  submission.addEventListener('submit', async event => {
+    event.preventDefault();
+    const button = submission.querySelector('button[type="submit"]');
+    if (button.disabled) return;
+    const status = submission.querySelector('[role="status"]');
+    button.disabled = true;
+    status.textContent = 'Sending…';
+    try {
+      const values = Object.fromEntries(new FormData(submission));
+      const payload = JSON.stringify(values);
+      if (payload !== lastPayload) {
+        id = crypto.randomUUID();
+        lastPayload = payload;
+      }
+      const response = await fetch(submission.action, {
+        method: 'POST', headers: {'Content-Type':'application/json'},
+        body: JSON.stringify({...values, type: submission.id, id})
+      });
+      if (!response.ok || (await response.json()).ok !== true) throw new Error('Submission failed');
+      status.textContent = 'Thank you. Your enquiry has been submitted to our sales team.';
+      submission.reset();
+      lastPayload = undefined;
+    } catch {
+      status.textContent = 'We could not confirm submission. Your details are still here. Please try again.';
+    } finally {
+      button.disabled = false;
+    }
   });
 }
