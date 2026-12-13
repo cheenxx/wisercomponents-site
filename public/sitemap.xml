@@ -190,6 +190,9 @@
     <loc>https://wisercomponents.com/manufacturer-hunan-xiangyee</loc>
   </url>
   <url>
+    <loc>https://wisercomponents.com/manufacturer-infineon</loc>
+  </url>
+  <url>
     <loc>https://wisercomponents.com/manufacturer-jingdao-microelectronics</loc>
   </url>
   <url>
@@ -208,6 +211,9 @@
     <loc>https://wisercomponents.com/manufacturer-stmicroelectronics</loc>
   </url>
   <url>
+    <loc>https://wisercomponents.com/manufacturer-tdk</loc>
+  </url>
+  <url>
     <loc>https://wisercomponents.com/manufacturer-texas-instruments</loc>
   </url>
   <url>
@@ -215,6 +221,9 @@
   </url>
   <url>
     <loc>https://wisercomponents.com/manufacturer-vishay</loc>
+  </url>
+  <url>
+    <loc>https://wisercomponents.com/manufacturer-wolfspeed</loc>
   </url>
   <url>
     <loc>https://wisercomponents.com/original--tajb226k016rnj</loc>
@@ -254,6 +263,12 @@
   </url>
   <url>
     <loc>https://wisercomponents.com/original-infineon-bsc010n04lsi</loc>
+  </url>
+  <url>
+    <loc>https://wisercomponents.com/original-infineon-ikw40n120h3fksa1</loc>
+  </url>
+  <url>
+    <loc>https://wisercomponents.com/original-infineon-imw120r045m1xksa1</loc>
   </url>
   <url>
     <loc>https://wisercomponents.com/original-kemet-t491b226k016at</loc>
@@ -385,7 +400,19 @@
     <loc>https://wisercomponents.com/original-stmicroelectronics-stm32f407vgt6</loc>
   </url>
   <url>
+    <loc>https://wisercomponents.com/original-tdk-b32716h1156k000</loc>
+  </url>
+  <url>
+    <loc>https://wisercomponents.com/original-tdk-b32716h8306k000</loc>
+  </url>
+  <url>
     <loc>https://wisercomponents.com/original-tdk-c3216x5r1v226mtj00e</loc>
+  </url>
+  <url>
+    <loc>https://wisercomponents.com/original-texas-instruments-amc1301dwvr</loc>
+  </url>
+  <url>
+    <loc>https://wisercomponents.com/original-texas-instruments-amc1306m05dwvr</loc>
   </url>
   <url>
     <loc>https://wisercomponents.com/original-texas-instruments-lm2596s-5-0-nopb</loc>
@@ -395,6 +422,21 @@
   </url>
   <url>
     <loc>https://wisercomponents.com/original-texas-instruments-opa335aidbvr</loc>
+  </url>
+  <url>
+    <loc>https://wisercomponents.com/original-texas-instruments-tms320f28379dptpt</loc>
+  </url>
+  <url>
+    <loc>https://wisercomponents.com/original-texas-instruments-ucc14141qdwnrq1</loc>
+  </url>
+  <url>
+    <loc>https://wisercomponents.com/original-texas-instruments-ucc21750qdwrq1</loc>
+  </url>
+  <url>
+    <loc>https://wisercomponents.com/original-texas-instruments-ucc256404ddbr</loc>
+  </url>
+  <url>
+    <loc>https://wisercomponents.com/original-texas-instruments-ucc28180dr</loc>
   </url>
   <url>
     <loc>https://wisercomponents.com/original-vishay-intertech-smaj24a-e3-61</loc>
@@ -413,6 +455,12 @@
   </url>
   <url>
     <loc>https://wisercomponents.com/original-wolfspeed-c3d10065a</loc>
+  </url>
+  <url>
+    <loc>https://wisercomponents.com/original-wolfspeed-c3m0030090k</loc>
+  </url>
+  <url>
+    <loc>https://wisercomponents.com/original-wolfspeed-c3m0075120k</loc>
   </url>
   <url>
     <loc>https://wisercomponents.com/privacy</loc>

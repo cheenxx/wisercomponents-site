@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-13",
+  "new_products": 13,
+  "errors": [],
+  "relations_unchanged": true,
+  "mobile_check": "390x844 industry/product/search inspected; no horizontal overflow",
+  "search_check": "C3M0030090K exact search with energy filter returns single correct card"
+}

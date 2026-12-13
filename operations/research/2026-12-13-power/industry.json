@@ -1,0 +1,82 @@
+[
+  [
+    "I01",
+    "光伏/储能",
+    "IEA Renewables 2026",
+    "2026–2031可再生容量预计增加近4800GW；太阳能占增长超过四分之三",
+    "预测，不是实际订单",
+    "优先补主开关、门驱、实时控制与DC-link",
+    "不证明任何具体MPN短缺",
+    "https://www.iea.org/reports/renewables-2026/executive-summary"
+  ],
+  [
+    "I02",
+    "光伏/储能",
+    "IEA Renewables 2026",
+    "表后储能容量预计至2031增长近六倍、超过670GWh",
+    "预测，非PCS销量",
+    "双向PCS、隔离DAB、采样及保护成为重要覆盖",
+    "电池容量不能直接换算芯片采购量",
+    "https://www.iea.org/reports/renewables-2026/executive-summary"
+  ],
+  [
+    "I03",
+    "光伏供应链",
+    "IEA Renewables 2026",
+    "报告同时指出PV制造过剩和价格下降，行业增长与供应过剩可并存",
+    "产业链背景，非功率芯片库存",
+    "避免用光伏装机增长包装全部半导体紧缺",
+    "PV组件供需不等于SiC/IGBT具体型号供需",
+    "https://www.iea.org/reports/renewables-2026/executive-summary"
+  ],
+  [
+    "I04",
+    "充电设施",
+    "IEA Global EV Outlook 2026",
+    "2025年新增公共充电点近180万，总量超过700万，同比增长超过33%",
+    "2025历史统计；2026报告",
+    "跟踪PFC、隔离DC/DC及宽输出范围器件",
+    "充电点不等于功率模块；不直接推算MPN用量",
+    "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-charging-chap-6-and-10"
+  ],
+  [
+    "I05",
+    "UPS/开关电源",
+    "IEA Energy and AI 2025",
+    "2024数据中心电耗约415TWh，2030基准情景约945TWh；报告说明UPS用于供电连续性",
+    "2024估计及2030预测；不是2026实绩",
+    "关注高效PFC/LLC、UPS桥臂及母线电容",
+    "电耗增长不等于每个电源料号短缺",
+    "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai"
+  ],
+  [
+    "I06",
+    "储能/光伏/UPS",
+    "TI TIDA-010210",
+    "11kW三相三电平ANPC参考设计，使用600V GaN与分压拓扑",
+    "原厂参考设计，不是客户BOM",
+    "开关耐压必须结合多电平拓扑",
+    "600V器件不能直接跨接800V母线",
+    "https://www.ti.com/tool/TIDA-010210"
+  ],
+  [
+    "I07",
+    "充电/储能",
+    "TI TIDA-010054与TIDRZW1 RevB",
+    "10kW DAB；参考BOM含SiC开关、薄膜电容、隔离电源及定制变压器",
+    "2024-02-21 RevB BOM；页面设计指南版本更新",
+    "按BOM完整MPN补齐主档；参考用量独立标示",
+    "旧BOM生命周期需另查，不能当最新可采购清单",
+    "https://www.ti.com/lit/pdf/TIDRZW1"
+  ],
+  [
+    "I08",
+    "电机驱动/变频器",
+    "TI TIDA-00366",
+    "三相最高10kW参考逆变器，隔离门驱和电流/电压/温度采样及保护",
+    "设计需求，非市场增速预测",
+    "补齐门驱、隔离采样、主功率级与安全功能缺口",
+    "不能据参考设计判断当期缺货",
+    "https://www.ti.com/tool/TIDA-00366"
+  ]
+]

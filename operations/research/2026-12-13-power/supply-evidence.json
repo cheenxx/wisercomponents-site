@@ -1,0 +1,714 @@
+{
+  "researchDateShanghai": "2026-12-13",
+  "scope": "Read-only supply research; no catalogue or public-site changes",
+  "observations": [
+    {
+      "mpn": "TMS320F28379DPTPT",
+      "mfr": "Texas Instruments",
+      "channel": "Manufacturer",
+      "region": "Global public website",
+      "observedAt": "2026-12-13T06:31:18.8677811Z",
+      "url": "https://www.ti.com/product/TMS320F28379D/part-details/TMS320F28379DPTPT",
+      "status": "ACTIVE",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": "40 | JEDEC TRAY (10+1)",
+      "notes": "原厂网页HTTP200。未取得具体PCN/PDN编号、发布日期、最后订购或交付日期；不能将未取得解释为无通知。库存、报价、交期未验证。 静态HTML同时包含Out of stock、Log in to view inventory、Not available以及空价格模板，不能确认实际无库存。"
+    },
+    {
+      "mpn": "TMS320F28379DPTPT",
+      "mfr": "Texas Instruments",
+      "channel": "DigiKey",
+      "region": "US/English public search endpoint; delivery country not selected",
+      "observedAt": "2026-12-13T06:30:48Z",
+      "url": "https://www.digikey.com/en/products?keywords=TMS320F28379DPTPT",
+      "status": "access_failed_http_403",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": null,
+      "notes": "批次实际请求启动窗口2026-12-13T06:30:48.0366086Z至06:30:50.2911622Z；observedAt为批次开始秒。计划比较USD/1,100,1000件，但未能读取，currency保持null。查询字符串=TMS320F28379DPTPT；Infineon查询使用基础型号，未核实搜索结果是否精确匹配完整OPN。403不是无库存、无报价或长期无上架。"
+    },
+    {
+      "mpn": "TMS320F28379DPTPT",
+      "mfr": "Texas Instruments",
+      "channel": "Mouser",
+      "region": "US/English public search endpoint; delivery country not selected",
+      "observedAt": "2026-12-13T06:30:48Z",
+      "url": "https://www.mouser.com/c/?q=TMS320F28379DPTPT",
+      "status": "access_failed_http_403",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": null,
+      "notes": "批次实际请求启动窗口2026-12-13T06:30:48.0366086Z至06:30:50.2911622Z；observedAt为批次开始秒。计划比较USD/1,100,1000件，但未能读取，currency保持null。查询字符串=TMS320F28379DPTPT；Infineon查询使用基础型号，未核实搜索结果是否精确匹配完整OPN。403不是无库存、无报价或长期无上架。"
+    },
+    {
+      "mpn": "TMS320F28379DPTPT",
+      "mfr": "Texas Instruments",
+      "channel": "Future Electronics",
+      "region": "US/English public search endpoint; delivery country not selected",
+      "observedAt": "2026-12-13T06:30:48Z",
+      "url": "https://www.futureelectronics.com/search/?selectedTab=products&q=TMS320F28379DPTPT",
+      "status": "access_failed_http_403",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": null,
+      "notes": "批次实际请求启动窗口2026-12-13T06:30:48.0366086Z至06:30:50.2911622Z；observedAt为批次开始秒。计划比较USD/1,100,1000件，但未能读取，currency保持null。查询字符串=TMS320F28379DPTPT；Infineon查询使用基础型号，未核实搜索结果是否精确匹配完整OPN。403不是无库存、无报价或长期无上架。"
+    },
+    {
+      "mpn": "UCC21750QDWRQ1",
+      "mfr": "Texas Instruments",
+      "channel": "Manufacturer",
+      "region": "Global public website",
+      "observedAt": "2026-12-13T06:31:23.6050435Z",
+      "url": "https://www.ti.com/product/UCC21750-Q1/part-details/UCC21750QDWRQ1",
+      "status": "ACTIVE",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": "2000 | LARGE T&R",
+      "notes": "原厂网页HTTP200。未取得具体PCN/PDN编号、发布日期、最后订购或交付日期；不能将未取得解释为无通知。库存、报价、交期未验证。 静态HTML同时包含Out of stock、Log in to view inventory、Not available以及空价格模板，不能确认实际无库存。 页面另列UCC21750QDWQ1管装OBSOLETE，不适用于目标QDWRQ1卷装。"
+    },
+    {
+      "mpn": "UCC21750QDWRQ1",
+      "mfr": "Texas Instruments",
+      "channel": "DigiKey",
+      "region": "US/English public search endpoint; delivery country not selected",
+      "observedAt": "2026-12-13T06:30:48Z",
+      "url": "https://www.digikey.com/en/products?keywords=UCC21750QDWRQ1",
+      "status": "access_failed_http_403",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": null,
+      "notes": "批次实际请求启动窗口2026-12-13T06:30:48.0366086Z至06:30:50.2911622Z；observedAt为批次开始秒。计划比较USD/1,100,1000件，但未能读取，currency保持null。查询字符串=UCC21750QDWRQ1；Infineon查询使用基础型号，未核实搜索结果是否精确匹配完整OPN。403不是无库存、无报价或长期无上架。"
+    },
+    {
+      "mpn": "UCC21750QDWRQ1",
+      "mfr": "Texas Instruments",
+      "channel": "Mouser",
+      "region": "US/English public search endpoint; delivery country not selected",
+      "observedAt": "2026-12-13T06:30:48Z",
+      "url": "https://www.mouser.com/c/?q=UCC21750QDWRQ1",
+      "status": "access_failed_http_403",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": null,
+      "notes": "批次实际请求启动窗口2026-12-13T06:30:48.0366086Z至06:30:50.2911622Z；observedAt为批次开始秒。计划比较USD/1,100,1000件，但未能读取，currency保持null。查询字符串=UCC21750QDWRQ1；Infineon查询使用基础型号，未核实搜索结果是否精确匹配完整OPN。403不是无库存、无报价或长期无上架。"
+    },
+    {
+      "mpn": "UCC21750QDWRQ1",
+      "mfr": "Texas Instruments",
+      "channel": "Future Electronics",
+      "region": "US/English public search endpoint; delivery country not selected",
+      "observedAt": "2026-12-13T06:30:48Z",
+      "url": "https://www.futureelectronics.com/search/?selectedTab=products&q=UCC21750QDWRQ1",
+      "status": "access_failed_http_403",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": null,
+      "notes": "批次实际请求启动窗口2026-12-13T06:30:48.0366086Z至06:30:50.2911622Z；observedAt为批次开始秒。计划比较USD/1,100,1000件，但未能读取，currency保持null。查询字符串=UCC21750QDWRQ1；Infineon查询使用基础型号，未核实搜索结果是否精确匹配完整OPN。403不是无库存、无报价或长期无上架。"
+    },
+    {
+      "mpn": "AMC1301DWVR",
+      "mfr": "Texas Instruments",
+      "channel": "Manufacturer",
+      "region": "Global public website",
+      "observedAt": null,
+      "url": "https://www.ti.com/product/AMC1301/part-details/AMC1301DWVR",
+      "status": "ACTIVE",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": "1000 | LARGE T&R",
+      "notes": "原厂网页HTTP200。未取得具体PCN/PDN编号、发布日期、最后订购或交付日期；不能将未取得解释为无通知。库存、报价、交期未验证。 静态HTML同时包含Out of stock、Log in to view inventory、Not available以及空价格模板，不能确认实际无库存。 精确单次完成时刻未保留；本轮观察窗口2026-12-13T06:31:18Z至06:49:25Z。"
+    },
+    {
+      "mpn": "AMC1301DWVR",
+      "mfr": "Texas Instruments",
+      "channel": "DigiKey",
+      "region": "US/English public search endpoint; delivery country not selected",
+      "observedAt": "2026-12-13T06:30:48Z",
+      "url": "https://www.digikey.com/en/products?keywords=AMC1301DWVR",
+      "status": "access_failed_http_403",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": null,
+      "notes": "批次实际请求启动窗口2026-12-13T06:30:48.0366086Z至06:30:50.2911622Z；observedAt为批次开始秒。计划比较USD/1,100,1000件，但未能读取，currency保持null。查询字符串=AMC1301DWVR；Infineon查询使用基础型号，未核实搜索结果是否精确匹配完整OPN。403不是无库存、无报价或长期无上架。"
+    },
+    {
+      "mpn": "AMC1301DWVR",
+      "mfr": "Texas Instruments",
+      "channel": "Mouser",
+      "region": "US/English public search endpoint; delivery country not selected",
+      "observedAt": "2026-12-13T06:30:48Z",
+      "url": "https://www.mouser.com/c/?q=AMC1301DWVR",
+      "status": "access_failed_http_403",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": null,
+      "notes": "批次实际请求启动窗口2026-12-13T06:30:48.0366086Z至06:30:50.2911622Z；observedAt为批次开始秒。计划比较USD/1,100,1000件，但未能读取，currency保持null。查询字符串=AMC1301DWVR；Infineon查询使用基础型号，未核实搜索结果是否精确匹配完整OPN。403不是无库存、无报价或长期无上架。"
+    },
+    {
+      "mpn": "AMC1301DWVR",
+      "mfr": "Texas Instruments",
+      "channel": "Future Electronics",
+      "region": "US/English public search endpoint; delivery country not selected",
+      "observedAt": "2026-12-13T06:30:48Z",
+      "url": "https://www.futureelectronics.com/search/?selectedTab=products&q=AMC1301DWVR",
+      "status": "access_failed_http_403",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": null,
+      "notes": "批次实际请求启动窗口2026-12-13T06:30:48.0366086Z至06:30:50.2911622Z；observedAt为批次开始秒。计划比较USD/1,100,1000件，但未能读取，currency保持null。查询字符串=AMC1301DWVR；Infineon查询使用基础型号，未核实搜索结果是否精确匹配完整OPN。403不是无库存、无报价或长期无上架。"
+    },
+    {
+      "mpn": "IMW120R045M1XKSA1",
+      "mfr": "Infineon",
+      "channel": "Manufacturer",
+      "region": "Global public website",
+      "observedAt": "2026-12-13T06:31:19.3869217Z",
+      "url": "https://www.infineon.com/part/IMW120R045M1",
+      "status": "END OF LIFE / discontinued",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": "240 | TUBE",
+      "notes": "原厂网页HTTP200。未取得具体PCN/PDN编号、发布日期、最后订购或交付日期；不能将未取得解释为无通知。库存、报价、交期未验证。 原厂正文明确Please note that this is an end of life product；OPN表明确IMW120R045M1XKSA1 discontinued。遗留BOM生命周期风险，不作新设计主推；未取得PDN日期，不能描述为本期刚停产。"
+    },
+    {
+      "mpn": "IMW120R045M1XKSA1",
+      "mfr": "Infineon",
+      "channel": "DigiKey",
+      "region": "US/English public search endpoint; delivery country not selected",
+      "observedAt": "2026-12-13T06:30:48Z",
+      "url": "https://www.digikey.com/en/products?keywords=IMW120R045M1",
+      "status": "access_failed_http_403",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": null,
+      "notes": "批次实际请求启动窗口2026-12-13T06:30:48.0366086Z至06:30:50.2911622Z；observedAt为批次开始秒。计划比较USD/1,100,1000件，但未能读取，currency保持null。查询字符串=IMW120R045M1；Infineon查询使用基础型号，未核实搜索结果是否精确匹配完整OPN。403不是无库存、无报价或长期无上架。"
+    },
+    {
+      "mpn": "IMW120R045M1XKSA1",
+      "mfr": "Infineon",
+      "channel": "Mouser",
+      "region": "US/English public search endpoint; delivery country not selected",
+      "observedAt": "2026-12-13T06:30:48Z",
+      "url": "https://www.mouser.com/c/?q=IMW120R045M1",
+      "status": "access_failed_http_403",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": null,
+      "notes": "批次实际请求启动窗口2026-12-13T06:30:48.0366086Z至06:30:50.2911622Z；observedAt为批次开始秒。计划比较USD/1,100,1000件，但未能读取，currency保持null。查询字符串=IMW120R045M1；Infineon查询使用基础型号，未核实搜索结果是否精确匹配完整OPN。403不是无库存、无报价或长期无上架。"
+    },
+    {
+      "mpn": "IMW120R045M1XKSA1",
+      "mfr": "Infineon",
+      "channel": "Future Electronics",
+      "region": "US/English public search endpoint; delivery country not selected",
+      "observedAt": "2026-12-13T06:30:48Z",
+      "url": "https://www.futureelectronics.com/search/?selectedTab=products&q=IMW120R045M1",
+      "status": "access_failed_http_403",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": null,
+      "notes": "批次实际请求启动窗口2026-12-13T06:30:48.0366086Z至06:30:50.2911622Z；observedAt为批次开始秒。计划比较USD/1,100,1000件，但未能读取，currency保持null。查询字符串=IMW120R045M1；Infineon查询使用基础型号，未核实搜索结果是否精确匹配完整OPN。403不是无库存、无报价或长期无上架。"
+    },
+    {
+      "mpn": "IKW40N120H3FKSA1",
+      "mfr": "Infineon",
+      "channel": "Manufacturer",
+      "region": "Global public website",
+      "observedAt": null,
+      "url": "https://www.infineon.com/part/IKW40N120H3",
+      "status": "Active",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": "240 | TUBE",
+      "notes": "原厂网页HTTP200。未取得具体PCN/PDN编号、发布日期、最后订购或交付日期；不能将未取得解释为无通知。库存、报价、交期未验证。 精确单次完成时刻未保留；本轮观察窗口2026-12-13T06:31:18Z至06:49:25Z。"
+    },
+    {
+      "mpn": "IKW40N120H3FKSA1",
+      "mfr": "Infineon",
+      "channel": "DigiKey",
+      "region": "US/English public search endpoint; delivery country not selected",
+      "observedAt": "2026-12-13T06:30:48Z",
+      "url": "https://www.digikey.com/en/products?keywords=IKW40N120H3",
+      "status": "access_failed_http_403",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": null,
+      "notes": "批次实际请求启动窗口2026-12-13T06:30:48.0366086Z至06:30:50.2911622Z；observedAt为批次开始秒。计划比较USD/1,100,1000件，但未能读取，currency保持null。查询字符串=IKW40N120H3；Infineon查询使用基础型号，未核实搜索结果是否精确匹配完整OPN。403不是无库存、无报价或长期无上架。"
+    },
+    {
+      "mpn": "IKW40N120H3FKSA1",
+      "mfr": "Infineon",
+      "channel": "Mouser",
+      "region": "US/English public search endpoint; delivery country not selected",
+      "observedAt": "2026-12-13T06:30:48Z",
+      "url": "https://www.mouser.com/c/?q=IKW40N120H3",
+      "status": "access_failed_http_403",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": null,
+      "notes": "批次实际请求启动窗口2026-12-13T06:30:48.0366086Z至06:30:50.2911622Z；observedAt为批次开始秒。计划比较USD/1,100,1000件，但未能读取，currency保持null。查询字符串=IKW40N120H3；Infineon查询使用基础型号，未核实搜索结果是否精确匹配完整OPN。403不是无库存、无报价或长期无上架。"
+    },
+    {
+      "mpn": "IKW40N120H3FKSA1",
+      "mfr": "Infineon",
+      "channel": "Future Electronics",
+      "region": "US/English public search endpoint; delivery country not selected",
+      "observedAt": "2026-12-13T06:30:48Z",
+      "url": "https://www.futureelectronics.com/search/?selectedTab=products&q=IKW40N120H3",
+      "status": "access_failed_http_403",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": null,
+      "notes": "批次实际请求启动窗口2026-12-13T06:30:48.0366086Z至06:30:50.2911622Z；observedAt为批次开始秒。计划比较USD/1,100,1000件，但未能读取，currency保持null。查询字符串=IKW40N120H3；Infineon查询使用基础型号，未核实搜索结果是否精确匹配完整OPN。403不是无库存、无报价或长期无上架。"
+    },
+    {
+      "mpn": "C3D10065A",
+      "mfr": "Wolfspeed",
+      "channel": "Manufacturer",
+      "region": "Global public website",
+      "observedAt": "2026-12-13T06:31:21.1391295Z",
+      "url": "https://www.wolfspeed.com/products/power/sic-schottky-diodes/650v-silicon-carbide-schottky-diodes/c3d10065a/",
+      "status": "Active",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": "Tube 50; standard pack 1000; manufacturer MOQ 1000",
+      "notes": "原厂网页HTTP200。未取得具体PCN/PDN编号、发布日期、最后订购或交付日期；不能将未取得解释为无通知。库存、报价、交期未验证。"
+    },
+    {
+      "mpn": "C3D10065A",
+      "mfr": "Wolfspeed",
+      "channel": "DigiKey",
+      "region": "US/English public search endpoint; delivery country not selected",
+      "observedAt": "2026-12-13T06:30:48Z",
+      "url": "https://www.digikey.com/en/products?keywords=C3D10065A",
+      "status": "access_failed_http_403",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": null,
+      "notes": "批次实际请求启动窗口2026-12-13T06:30:48.0366086Z至06:30:50.2911622Z；observedAt为批次开始秒。计划比较USD/1,100,1000件，但未能读取，currency保持null。查询字符串=C3D10065A；Infineon查询使用基础型号，未核实搜索结果是否精确匹配完整OPN。403不是无库存、无报价或长期无上架。"
+    },
+    {
+      "mpn": "C3D10065A",
+      "mfr": "Wolfspeed",
+      "channel": "Mouser",
+      "region": "US/English public search endpoint; delivery country not selected",
+      "observedAt": "2026-12-13T06:30:48Z",
+      "url": "https://www.mouser.com/c/?q=C3D10065A",
+      "status": "access_failed_http_403",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": null,
+      "notes": "批次实际请求启动窗口2026-12-13T06:30:48.0366086Z至06:30:50.2911622Z；observedAt为批次开始秒。计划比较USD/1,100,1000件，但未能读取，currency保持null。查询字符串=C3D10065A；Infineon查询使用基础型号，未核实搜索结果是否精确匹配完整OPN。403不是无库存、无报价或长期无上架。"
+    },
+    {
+      "mpn": "C3D10065A",
+      "mfr": "Wolfspeed",
+      "channel": "Future Electronics",
+      "region": "US/English public search endpoint; delivery country not selected",
+      "observedAt": "2026-12-13T06:30:48Z",
+      "url": "https://www.futureelectronics.com/search/?selectedTab=products&q=C3D10065A",
+      "status": "access_failed_http_403",
+      "stock": null,
+      "leadTime": null,
+      "currency": null,
+      "qtyTiers": [
+        {
+          "unitPrice": null,
+          "qty": 1
+        },
+        {
+          "unitPrice": null,
+          "qty": 100
+        },
+        {
+          "unitPrice": null,
+          "qty": 1000
+        }
+      ],
+      "pack": null,
+      "notes": "批次实际请求启动窗口2026-12-13T06:30:48.0366086Z至06:30:50.2911622Z；observedAt为批次开始秒。计划比较USD/1,100,1000件，但未能读取，currency保持null。查询字符串=C3D10065A；Infineon查询使用基础型号，未核实搜索结果是否精确匹配完整OPN。403不是无库存、无报价或长期无上架。"
+    }
+  ],
+  "industryEvidence": [
+    {
+      "observedAt": "2026-12-13T06:49:24.7716852Z",
+      "status": 200,
+      "url": "https://www.iea.org/reports/renewables-2025/executive-summary",
+      "evidence": "IEA Renewables 2025: forecast renewable power capacity +4600 GW by 2030; solar PV almost 80% of increase. Forecast, not realised orders. Growth forecast revised down 5% versus previous report; China solar module supply glut/prices down >60% since 2023 contradict a blanket shortage claim.",
+      "application": "PV inverter"
+    },
+    {
+      "observedAt": "2026-12-13T06:49:17.9719222Z",
+      "status": 200,
+      "url": "https://www.iea.org/reports/batteries-and-secure-energy-transitions/executive-summary",
+      "evidence": "IEA 2024 report: power-sector battery storage deployment more than doubled in 2023; additions 42 GW. Historical macro evidence, not 2026 growth or PCS semiconductor purchase quantities. 1200 GW by 2030 is NZE scenario, not a forecast orderbook.",
+      "application": "PCS/BESS"
+    },
+    {
+      "observedAt": null,
+      "status": 200,
+      "url": "https://www.iea.org/reports/global-ev-outlook-2025/electric-vehicle-charging",
+      "evidence": "IEA Global EV Outlook 2025: EU fast chargers excluding ultra-fast grew nearly 50% to 71000 in 2024; ultra-fast increased 60%. Observation within 2026-12-13T06:49:17Z~06:49:25Z. Historical infrastructure expansion, not proof any selected MPN is used or scarce.",
+      "application": "EV charging"
+    },
+    {
+      "observedAt": "2026-12-13T06:49:19.0912947Z",
+      "status": 200,
+      "url": "https://www.iea.org/reports/energy-and-ai/executive-summary",
+      "evidence": "IEA Energy and AI 2025: datacentres 415 TWh electricity in 2024; base projection around945 TWh in2030. Supports power-infrastructure research; does not directly measure UPS orders or chosen MPN demand.",
+      "application": "UPS / datacenter power"
+    }
+  ],
+  "limitations": [
+    "18/18 distributor searches returned403; no defensible USD tier comparison or stock/lead-time trend.",
+    "No prior comparable observation for these six exact OPNs.",
+    "Lifecycle EOL is established for IMW120R045M1XKSA1; dated PDN/LTB/LTS evidence remains missing.",
+    "No global-shortage assertion supported."
+  ]
+}

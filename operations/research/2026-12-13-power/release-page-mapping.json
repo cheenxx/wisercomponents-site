@@ -1,0 +1,342 @@
+[
+  {
+    "mpn": "TMS320F28379DPTPT",
+    "mfr": "Texas Instruments",
+    "page": "original-texas-instruments-tms320f28379dptpt.html",
+    "image": "images/package-ic-illustration.svg",
+    "documentUrl": "https://www.ti.com/product/TMS320F28379D/part-details/TMS320F28379DPTPT",
+    "summary": "2 x 200 MHz C28x CPUs; 1024 KB flash; HLQFP-176",
+    "description": "TMS320F28379DPTPT is a dual-core C2000 real-time microcontroller from Texas Instruments for digital power conversion and motor control. Control-loop timing, ADC configuration and firmware require application-specific validation.",
+    "params": [
+      [
+        "CPU cores",
+        "2 x C28x"
+      ],
+      [
+        "CPU clock",
+        "200 MHz per CPU"
+      ],
+      [
+        "Flash memory",
+        "1024 KB"
+      ],
+      [
+        "Package",
+        "HLQFP-176 (PTP)"
+      ],
+      [
+        "Operating temperature",
+        "-40 to +105 C"
+      ]
+    ],
+    "lifecycle": ""
+  },
+  {
+    "mpn": "UCC21750QDWRQ1",
+    "mfr": "Texas Instruments",
+    "page": "original-texas-instruments-ucc21750qdwrq1.html",
+    "image": "images/package-ic-illustration.svg",
+    "documentUrl": "https://www.ti.com/product/UCC21750-Q1/part-details/UCC21750QDWRQ1",
+    "summary": "Single channel; ±10 A peak source/sink; SOIC-16",
+    "description": "UCC21750QDWRQ1 is a reinforced isolated gate driver from Texas Instruments for SiC MOSFETs and IGBTs, with DESAT protection and an internal Miller clamp. Gate-bias and protection timing must be matched to the power switch.",
+    "params": [
+      [
+        "Channels",
+        "1"
+      ],
+      [
+        "Peak output current",
+        "±10 A"
+      ],
+      [
+        "Package",
+        "SOIC-16 (DW)"
+      ],
+      [
+        "Operating temperature",
+        "-40 to +125 C"
+      ],
+      [
+        "Isolation test rating",
+        "5.7 kVrms (test rating; not continuous working voltage)"
+      ],
+      [
+        "Isolation working voltage",
+        "Up to 1.5 kVrms (application insulation requirements apply)"
+      ]
+    ],
+    "lifecycle": ""
+  },
+  {
+    "mpn": "AMC1301DWVR",
+    "mfr": "Texas Instruments",
+    "page": "original-texas-instruments-amc1301dwvr.html",
+    "image": "images/package-ic-illustration.svg",
+    "documentUrl": "https://www.ti.com/product/AMC1301/part-details/AMC1301DWVR",
+    "summary": "±250 mV input; SOIC-8 (DWV); -40 to +125 C",
+    "description": "AMC1301DWVR is a reinforced isolated amplifier from Texas Instruments for shunt-based current sensing in power converters and motor drives. Input range, bandwidth and isolation requirements must match the target circuit.",
+    "params": [
+      [
+        "Input range",
+        "±250 mV"
+      ],
+      [
+        "Package",
+        "SOIC-8 (DWV)"
+      ],
+      [
+        "Operating temperature",
+        "-40 to +125 C"
+      ]
+    ],
+    "lifecycle": ""
+  },
+  {
+    "mpn": "IKW40N120H3FKSA1",
+    "mfr": "Infineon",
+    "page": "original-infineon-ikw40n120h3fksa1.html",
+    "image": "images/package-power-illustration.svg",
+    "documentUrl": "https://www.infineon.com/part/IKW40N120H3",
+    "summary": "1200 V; 40 A at Tc = 100 °C; TO-247-3",
+    "description": "IKW40N120H3FKSA1 is a 1200 V IGBT with an antiparallel diode from Infineon in a TO-247-3 package. Switching losses, short-circuit behavior and case-temperature limits must be evaluated in the target inverter.",
+    "params": [
+      [
+        "Collector-emitter voltage",
+        "1200 V"
+      ],
+      [
+        "Collector current",
+        "40 A at Tc = 100 °C"
+      ],
+      [
+        "Package",
+        "TO-247-3"
+      ],
+      [
+        "Co-pack diode",
+        "Antiparallel diode"
+      ]
+    ],
+    "lifecycle": ""
+  },
+  {
+    "mpn": "UCC28180DR",
+    "mfr": "Texas Instruments",
+    "page": "original-texas-instruments-ucc28180dr.html",
+    "image": "images/package-ic-illustration.svg",
+    "documentUrl": "https://www.ti.com/product/UCC28180/part-details/UCC28180DR",
+    "summary": "18–250 kHz programmable; SOIC-8; -40 to +125 C",
+    "description": "UCC28180DR is a continuous-conduction-mode boost PFC controller from Texas Instruments for power-factor-corrected power supplies. It is not a general-purpose bidirectional inverter or totem-pole controller.",
+    "params": [
+      [
+        "Switching frequency",
+        "18–250 kHz"
+      ],
+      [
+        "Control topology",
+        "CCM boost PFC"
+      ],
+      [
+        "Package",
+        "SOIC-8 (D)"
+      ],
+      [
+        "Operating temperature",
+        "-40 to +125 C"
+      ]
+    ],
+    "lifecycle": ""
+  },
+  {
+    "mpn": "C3M0030090K",
+    "mfr": "Wolfspeed",
+    "page": "original-wolfspeed-c3m0030090k.html",
+    "image": "images/package-power-illustration.svg",
+    "documentUrl": "https://www.wolfspeed.com/products/power/sic-mosfets/900v-silicon-carbide-mosfets/c3m0030090k/",
+    "summary": "900 V; TO-247-4",
+    "description": "C3M0030090K is a silicon carbide MOSFET from Wolfspeed in a TO-247-4 package, listed in a TI bidirectional DAB reference BOM. Switching, thermal and gate-drive conditions require verification for each design.",
+    "params": [
+      [
+        "Drain-source voltage",
+        "900 V"
+      ],
+      [
+        "Package",
+        "TO-247-4"
+      ]
+    ],
+    "lifecycle": "The manufacturer lists this part as obsolete. This page supports lifecycle review of existing designs, not selection for new designs."
+  },
+  {
+    "mpn": "C3M0075120K",
+    "mfr": "Wolfspeed",
+    "page": "original-wolfspeed-c3m0075120k.html",
+    "image": "images/package-power-illustration.svg",
+    "documentUrl": "https://www.wolfspeed.com/products/power/sic-mosfets/1200v-silicon-carbide-mosfets/c3m0075120k/",
+    "summary": "1200 V; TO-247-4",
+    "description": "C3M0075120K is a silicon carbide MOSFET from Wolfspeed in a TO-247-4 package, listed in a TI bidirectional DAB reference BOM. Its use in other inverter stages requires circuit and thermal validation.",
+    "params": [
+      [
+        "Drain-source voltage",
+        "1200 V"
+      ],
+      [
+        "Package",
+        "TO-247-4"
+      ]
+    ],
+    "lifecycle": "The manufacturer lists this part as active. Lifecycle status was checked on 13 December 2026."
+  },
+  {
+    "mpn": "IMW120R045M1XKSA1",
+    "mfr": "Infineon",
+    "page": "original-infineon-imw120r045m1xksa1.html",
+    "image": "images/package-power-illustration.svg",
+    "documentUrl": "https://www.infineon.com/part/IMW120R045M1",
+    "summary": "1200 V; TO-247-3; discontinued",
+    "description": "IMW120R045M1XKSA1 is a 1200 V silicon carbide MOSFET from Infineon in a TO-247-3 package. The manufacturer lists this ordering code as discontinued; it is retained for legacy-design lifecycle review.",
+    "params": [
+      [
+        "Drain-source voltage",
+        "1200 V"
+      ],
+      [
+        "Package",
+        "TO-247-3"
+      ]
+    ],
+    "lifecycle": ""
+  },
+  {
+    "mpn": "B32716H8306K000",
+    "mfr": "TDK",
+    "page": "original-tdk-b32716h8306k000.html",
+    "image": "images/package-film-illustration.svg",
+    "documentUrl": "https://www.ti.com/lit/pdf/TIDRZW1",
+    "summary": "30 uF; 800 VDC; radial 4-lead",
+    "description": "B32716H8306K000 is a metallized polypropylene film capacitor from TDK for DC-link applications. Selection requires verification of ripple current, temperature and voltage derating.",
+    "params": [
+      [
+        "Capacitance",
+        "30 uF"
+      ],
+      [
+        "Rated DC voltage",
+        "800 V"
+      ],
+      [
+        "Package",
+        "Radial, 4 leads"
+      ]
+    ],
+    "lifecycle": "Identification and nominal values are supported by the TI TIDRZW1 Rev B reference BOM. Current manufacturer lifecycle status, ripple-current limits and detailed dimensions still require confirmation."
+  },
+  {
+    "mpn": "B32716H1156K000",
+    "mfr": "TDK",
+    "page": "original-tdk-b32716h1156k000.html",
+    "image": "images/package-film-illustration.svg",
+    "documentUrl": "https://www.ti.com/lit/pdf/TIDRZW1",
+    "summary": "15 uF; 1100 VDC; ±10%; radial 4-pin",
+    "description": "B32716H1156K000 is a metallized polypropylene film capacitor from TDK for DC-link applications. Ripple current, mounting dimensions and operating voltage must be checked for the target converter.",
+    "params": [
+      [
+        "Capacitance",
+        "15 uF"
+      ],
+      [
+        "Rated DC voltage",
+        "1100 V"
+      ],
+      [
+        "Capacitance tolerance",
+        "±10%"
+      ],
+      [
+        "Package",
+        "Radial box, 4 pins"
+      ]
+    ],
+    "lifecycle": "Identification and nominal values are supported by the TI TIDRZW1 Rev B reference BOM. Current manufacturer lifecycle status, ripple-current limits and detailed dimensions still require confirmation."
+  },
+  {
+    "mpn": "AMC1306M05DWVR",
+    "mfr": "Texas Instruments",
+    "page": "original-texas-instruments-amc1306m05dwvr.html",
+    "image": "images/package-ic-illustration.svg",
+    "documentUrl": "https://www.ti.com/product/AMC1306M05/part-details/AMC1306M05DWVR",
+    "summary": "±50 mV input; SOIC-8 (DWV); -40 to 125 C",
+    "description": "AMC1306M05DWVR is a reinforced isolated delta-sigma modulator from Texas Instruments for shunt-based current sensing in power converters and motor drives. Requires external digital filtering; filter configuration affects measurement bandwidth and control-loop delay.",
+    "params": [
+      [
+        "Input range",
+        "±50 mV"
+      ],
+      [
+        "Package",
+        "SOIC-8 (DWV)"
+      ],
+      [
+        "Operating temperature",
+        "-40 to +125 C"
+      ]
+    ],
+    "lifecycle": ""
+  },
+  {
+    "mpn": "UCC14141QDWNRQ1",
+    "mfr": "Texas Instruments",
+    "page": "original-texas-instruments-ucc14141qdwnrq1.html",
+    "image": "images/package-ic-illustration.svg",
+    "documentUrl": "https://www.ti.com/product/UCC14141-Q1/part-details/UCC14141QDWNRQ1",
+    "summary": "8–18 V input; adjustable 15–25 V output span; SO-MOD-36",
+    "description": "UCC14141QDWNRQ1 is an isolated DC/DC power module from Texas Instruments for IGBT and SiC gate-driver bias supplies. Output-power limits depend on input voltage and ambient temperature.",
+    "params": [
+      [
+        "Input voltage range",
+        "8–18 V"
+      ],
+      [
+        "Output voltage span",
+        "15–25 V adjustable"
+      ],
+      [
+        "Output power",
+        "1.5 W (10.8–13.2 V input; ambient ≤85 C)"
+      ],
+      [
+        "Wide-input output power",
+        "1 W (8–18 V input; ambient ≤85 C)"
+      ],
+      [
+        "Package",
+        "SO-MOD-36 (DWN)"
+      ]
+    ],
+    "lifecycle": ""
+  },
+  {
+    "mpn": "UCC256404DDBR",
+    "mfr": "Texas Instruments",
+    "page": "original-texas-instruments-ucc256404ddbr.html",
+    "image": "images/package-ic-illustration.svg",
+    "documentUrl": "https://www.ti.com/product/UCC256404/part-details/UCC256404DDBR",
+    "summary": "SOIC-14 (DDB); integrated high-voltage startup",
+    "description": "UCC256404DDBR is an LLC resonant controller from Texas Instruments with an integrated high-voltage gate driver and startup function for resonant power supplies.",
+    "params": [
+      [
+        "Package",
+        "SOIC-14 (DDB)"
+      ],
+      [
+        "Operating temperature",
+        "-40 to +125 C"
+      ],
+      [
+        "Gate drive current",
+        "0.6 A source / 1.2 A sink"
+      ]
+    ],
+    "lifecycle": ""
+  }
+]
