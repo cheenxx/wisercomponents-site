@@ -1,0 +1,227 @@
+[
+  {
+    "mpn": "TMS320F28379DPTPT",
+    "image": "images/power-source/tms320f28379dptpt.png",
+    "imageUrl": "https://dam.ti.com/transform/a55a1e41-7975-45d1-bba3-53a76f515b6c/ptp0176e-png",
+    "sourcePage": "https://www.ti.com/product/TMS320F28379D/part-details/TMS320F28379DPTPT",
+    "imageKind": "manufacturer package rendering",
+    "caption": "Texas Instruments HLQFP (PTP) package rendering; not a photograph of this exact ordering code.",
+    "datasheetUrl": "https://www.ti.com/lit/gpn/TMS320F28379D",
+    "verifiedAt": "2026-12-13T07:47:52.300335+00:00",
+    "evidence": {
+      "sourceStatus": 200,
+      "imageStatus": 200,
+      "imageBytes": 693343,
+      "partDescription": "TMS320F28379DPTPT - C2000™ 32-bit MCU with 800 MIPS, 2xCPU, 2xCLA, FPU, TMU, 1024 KB flash, CLB, EMIF, 16b ADC | PTP | 176 | -40 to 105 in a HLQFP (PTP) package with 176 pins",
+      "datasheetStatus": 200,
+      "datasheetPages": 257,
+      "datasheetFirstPage": "TMS320F2837xD Dual-Core Real-Time Microcontrollers\n1 Features\n• Dual-core architecture\n– Two TMS320C28x 32-bit CPUs\n– 200MHz\n– IEEE 754 single-precision Floating-Point Unit \n(FPU)\n– Trigonometric Math Unit (TMU)\n– Viterbi/Complex Math Unit (VCU-II)\n• Two programmable Control Law Accelerators \n(CLAs)\n– 200MHz\n– IEEE 754 single-precision floating-point \ninstructions\n– Executes code independently of main CPU\n• On-chip memory\n– 512KB (256KW) or 1MB (512KW) of flash \n(ECC-protected)\n– 172KB (86KW) or 204KB (102KW) of RAM \n(ECC-protected or parity-protected)\n– Dual-zone security supporting third-party \ndevelopment\n– Unique identification number\n• Clock and system control\n– Two internal zero-pin 10MHz oscillators\n– On-chip crystal oscillator\n– Windowed watchdog timer module\n– Missing clock detection circuitry\n• 1.2V core, 3.3V I/O design\n• System peripherals\n– Two External Memory Interfaces (EMIFs) with \nASRAM and SDRAM support\n– Dual 6-channel Direct Memory Access (DMA) \ncontrollers\n– Up to 169 individually programmable, \nmultiplexed General-Purpose Input/Output \n(GPIO) pins with input filtering\n– Expanded Peripheral Interrupt controller (ePIE)\n– Multiple Low-Power Mode (LPM) support with \nexternal wakeup\n• Communications peripherals\n– USB 2.0 (MAC + PHY)\n– Support for 12-pin 3.3V-compatible Universal \nParallel Port (uPP) interface\n– Two Controller Area Network (CAN) modules \n(pin-bootable)\n– Three high-speed (up to 50MHz) SPI ports (pin-\nbootable)\n– Two Multichannel Buffered Serial Ports \n(McBSPs)\n– Four Serial Communications Interfaces (SCI/\nUART) (pin-bootable)\n– Two I2C interfaces (pin-bootable)\n• Analog subsystem\n– Up to four Analog-to-Digital Converters (ADCs)\n• 16-bit mode\n– 1.1MSPS each (up to 4.4MSPS system \nthroughput)\n– Differential inputs\n– Up to 12 external channels\n• 12-bit mode\n– 3.5MSPS each (up to 14MSPS system \nthroughput)\n– Single-ended inputs\n– Up to 24 external channels\n• Single Sample-and-Hold (S/H) on each ADC\n• Hardware-integrated post-processing of \nADC conversions\n– Saturating offset calibration\n– Error from setpoint calculation\n– High, low, and zero-crossing compare, \nwith interrupt capability\n– Trigger-to-sample delay capture\n– Eight windowed comparators with 12-bit Digital-\nto-Analog Converter (DAC) references\n– Three 12-bit buffered DAC outputs\n• Enhanced control peripherals\n– 24 Pulse Width Modulator (PWM) channels with \nenhanced features\n– 16 High-Resolution Pulse Width Modulator \n(HRPWM) channels\n• High resolution on both A and B channels of \n8 PWM modules\n• Dead-band support (on both standard and \nhigh resolution)\n– Six Enhanced Capture (eCAP) modules\n– Three Enhanced Quadrature Encoder Pulse \n(eQEP) modules\n– Eight Sigma-Delta Filter Module (SDFM) input \nchannels, 2 parallel filters per channel\n• Standard SDFM data filtering\n• Comparator filter for fast action for out of \nrange\n• Configurable Logic Block (CLB)\n– Augments existing peripheral capability\n– Supports position manager solutions\nTMS320F28379D, TMS320F28379D-Q1, TMS320F28378D, TMS320F28377D\nTMS320F28377D-Q1, TMS320F28376D, TMS320F28375D, TMS320F28374D\nSPRS880P – DECEMBER 2013 – REVISED FEBRUARY 2024\nAn IMPORTANT NOTICE at the end of this data sheet addresses availability, warranty, changes, use in safety-critical applications, \nintellectual property matters and other important disclaimers. PRODUCTION DATA.",
+      "exactOrderingCodePdfPages": [
+        248,
+        252,
+        253
+      ],
+      "visualVerification": "Contact sheet reviewed: TI package renderings match exact part-page package code and lead count; generic TI markings, not exact-device photographs."
+    },
+    "datasheetLocal": "operations/research/2026-12-13-power/TMS320F28379DPTPT-datasheet.pdf",
+    "revisionPage": {
+      "pdfPage": 1,
+      "revisionLines": [
+        "SPRS880P – DECEMBER 2013 – REVISED FEBRUARY 2024"
+      ]
+    }
+  },
+  {
+    "mpn": "UCC21750QDWRQ1",
+    "image": "images/power-source/ucc21750qdwrq1.png",
+    "imageUrl": "https://dam.ti.com/transform/e7a06635-66c4-48d1-ba46-201086aa8647/dw0016b-png",
+    "sourcePage": "https://www.ti.com/product/UCC21750-Q1/part-details/UCC21750QDWRQ1",
+    "imageKind": "manufacturer package rendering",
+    "caption": "Texas Instruments SOIC (DW) package rendering; not a photograph of this exact ordering code.",
+    "datasheetUrl": "https://www.ti.com/lit/gpn/UCC21750-Q1",
+    "verifiedAt": "2026-12-13T07:47:36.649574+00:00",
+    "evidence": {
+      "sourceStatus": 200,
+      "imageStatus": 200,
+      "imageBytes": 385027,
+      "partDescription": "UCC21750QDWRQ1 - Automotive 5.7kVrms, ±10A single-channel isolated gate driver w/ DESAT &amp; internal clamp for IGBT/SiC | DW | 16 | -40 to 125 in a SOIC (DW) package with 16 pins",
+      "datasheetStatus": 200,
+      "datasheetPages": 56,
+      "datasheetFirstPage": "UCC21750-Q1 10-A Source/Sink Reinforced Isolated Single Channel Gate Driver\nfor SiC/IGBT with Active Protection, Isolated Analog Sensing and High-CMTI\n1 Features\n• 5.7-kVRMS single channel isolated gate driver\n• AEC-Q100 qualified for automotive applications\n– Device temperature grade 1: -40°C to +125°C \nambient operating temperature range\n– Device HBM ESD classification level 3A\n– Device CDM ESD classification level C3\n• SiC MOSFETs and IGBTs up to 2121Vpk\n• 33-V maximum output drive voltage (VDD – VEE)\n• ±10-A drive strength and split output\n• 150-V/ns minimum CMTI\n• 200-ns response time fast DESAT protection\n• 4-A Internal active miller clamp\n• 400-mA soft turn-off when fault happens\n• Isolated analog sensor with PWM output for\n– Temperature sensing with NTC, PTC or thermal \ndiode\n– High voltage DC-link or phase voltage\n• Alarm FLT on overcurrent and reset from RST/EN\n• Fast enable and disable response on RST/EN\n• Reject < 40-ns noise transient and pulse on input \npins\n• 12-V VDD UVLO with power good on RDY\n• Inputs/outputs with over/under-shoot transient \nvoltage immunity up to 5 V\n• 130-ns (maximum) propagation delay and 30-ns \n(maximum) pulse/part skew\n• SOIC-16 DW package with creepage and \nclearance distance > 8 mm\n• Operating junction temperature –40°C to 150°C\n• Safety-related certifications:\n– Reinforced insulation per DIN EN IEC 60747-17 \n(VDE 0884-17)\n– UL 1577 component recognition program\n2 Applications\n• Traction inverter for EVs\n• On-board charger and charging pile\n• DC/DC converter for HEV/EVs\n3 Description\nThe UCC21750-Q1 is a galvanic isolated single \nchannel gate driver designed for SiC MOSFETs \nand IGBTs up to 2121-V DC operating voltage with \nadvanced protection features, best-in-class dynamic \nperformance and robustness. The UCC21750-Q1 has \nup to ±10-A peak source and sink current.\nThe input side is isolated from the output side with \nSiO2 capacitive isolation technology, supporting up to \n1.5-kVRMS working voltage, 12.8-kV PK surge immunity \nwith longer than 40 years Isolation barrier life, as well \nas providing low part-to-part skew , and > 150-V/ns \ncommon mode noise immunity (CMTI).\nThe UCC21750-Q1 includes the state-of-art protection \nfeatures, such as fast overcurrent and short circuit \ndetection, shunt current sensing support, fault \nreporting, active miller clamp, and input and output \nside power supply UVLO to optimize SiC and IGBT \nswitching behavior and robustness. The isolated \nanalog to PWM sensor can be used for easier \ntemperature or voltage sensing, further increasing the \ndrivers' versatility and simplifying the system design \neffort, size, and cost.\nDevice Information\nPART NUMBER PACKAGE(1) BODY SIZE (NOM)\nUCC21750-Q1 DW SOIC-16 10.3 mm × 7.5 mm\n(1) For all available packages, see the orderable addendum at \nthe end of the data sheet.\nDevice Pin Configuration\n1\nVDD\n16\n,1¯\n2\nCLMPI\n3\nOUTH 4\nCOM\n5\nAIN\n12\n6\nDESAT\n11\nGND\n7 10\n8 9\nVCC\nNot to scale\nOUTL\nVEE\nRDY\n13\n14 RST/EN\n15\nIN+\nFLT\nISOLATION BARRIER\nAPWM\nUCC21750-Q1\nSLUSDH9D – SEPTEMBER 2019 – REVISED NOVEMBER 2023\nAn IMPORTANT NOTICE at the end of this data sheet addresses availability, warranty, changes, use in safety-critical applications, \nintellectual property matters and other important disclaimers. PRODUCTION DATA.",
+      "exactOrderingCodePdfPages": [
+        48,
+        50,
+        51
+      ],
+      "visualVerification": "Contact sheet reviewed: TI package renderings match exact part-page package code and lead count; generic TI markings, not exact-device photographs."
+    },
+    "datasheetLocal": "operations/research/2026-12-13-power/UCC21750QDWRQ1-datasheet.pdf",
+    "revisionPage": {
+      "pdfPage": 1,
+      "revisionLines": [
+        "SLUSDH9D – SEPTEMBER 2019 – REVISED NOVEMBER 2023"
+      ]
+    }
+  },
+  {
+    "mpn": "AMC1301DWVR",
+    "image": "images/power-source/amc1301dwvr.png",
+    "imageUrl": "https://dam.ti.com/transform/e872c6ab-bd51-4842-97c6-dec87935ef31/dwv0008a-png",
+    "sourcePage": "https://www.ti.com/product/AMC1301/part-details/AMC1301DWVR",
+    "imageKind": "manufacturer package rendering",
+    "caption": "Texas Instruments SOIC (DWV) package rendering; not a photograph of this exact ordering code.",
+    "datasheetUrl": "https://www.ti.com/lit/gpn/AMC1301",
+    "verifiedAt": "2026-12-13T07:47:31.855899+00:00",
+    "evidence": {
+      "sourceStatus": 200,
+      "imageStatus": 200,
+      "imageBytes": 338304,
+      "partDescription": "AMC1301DWVR - ±250 mV-Input Precision Reinforced Isolated Amplifier for Current Sensing | DWV | 8 | -40 to 125 in a SOIC (DWV) package with 8 pins",
+      "datasheetStatus": 200,
+      "datasheetPages": 36,
+      "datasheetFirstPage": "AMC1301 Precision, ±250-mV Input, Reinforced Isolated Amplifier\n1 Features\n• ±250-mV input voltage range optimized for current \nmeasurements using shunt resistors\n• Fixed gain: 8.2 V/V\n• Low DC errors:\n– Offset error: ±0.2 mV (max)\n– Offset drift: ±3 µV/°C (max)\n– Gain error: ±0.3% (max)\n– Gain drift: ±50 ppm/°C (max)\n– Nonlinearity: 0.03% (max)\n• 3.3-V operation on high-side and low-side\n• System-level diagnostic features\n• Safety-related certifications:\n– 7070-VPK reinforced isolation per DIN EN IEC \n60747-17 (VDE 0884-17)\n– 5000-VRMS isolation for 1 minute per UL1577\n• Fully specified over the extended industrial \ntemperature range: –40°C to +125°C\n2 Applications\n• Shunt-resistor-based current sensing in:\n– Motor drives\n– Frequency inverters\n– Uninterruptible power supplies\n3 Description\nThe AMC1301 is a precision, isolated amplifier with \nan output separated from the input circuitry by an \nisolation barrier that is highly resistant to magnetic \ninterference. This barrier is certified to provide \nreinforced isolation of up to 7070 V PEAK according \nto the DIN EN IEC 60747-17 (VDE 0884-17) and \nUL1577 standards, and supports a working voltage up \nto 1 kVRMS.\nThe isolation barrier separates parts of the system \nthat operate on different common-mode voltage levels \nand protects the low-side from voltage levels that can \ncause electrical damage and are potentially harmful to \nan operator.\nThe input of the AMC1301 is optimized for \ndirect connection to shunt resistors or other \nlow voltage-level signal sources. The excellent \nDC accuracy and low temperature drift supports \naccurate current control in onboard chargers (OBC), \nDC/DC converters, frequency inverters, or other high-\nvoltage applications. The integrated common-mode \novervoltage and missing high-side supply voltage \ndetection features of the AMC1301 simplify system-\nlevel design and diagnostics.\nThe AMC1301 is fully specified over the extended \nindustrial temperature range of –40°C to +125°C \nand is available in a wide-body 8-pin SOIC (DWV) \npackage. The AMC1301S is specified over the \ntemperature range of –55°C to +125°C.\nPackage Information\nPART NUMBER PACKAGE(1) BODY SIZE (NOM)\nAMC1301 DWV (SOIC, 8) 5.85 mm × 7.50 mm\n(1) For all available packages, see the orderable addendum at \nthe end of the data sheet.\nVDD2\nLow-side supply\n(3.3 V or 5 V)\nAMC1301\nReinforced Isolation\nOUTP\nOUTN\nGND2GND1\nINP\nINN\nVDD1\nADC±2.05 VVCMout\nRSHUNT\nI\nHigh-side supply\n(3.3 V or 5 V)\n+250 mV\n0 V\n–250 mV\nSimplified Schematic\nAMC1301\nSBAS667G – APRIL 2016 – REVISED APRIL 2023\nAn IMPORTANT NOTICE at the end of this data sheet addresses availability, warranty, changes, use in safety-critical applications, \nintellectual property matters and other important disclaimers. PRODUCTION DATA.",
+      "exactOrderingCodePdfPages": [
+        28,
+        30,
+        31
+      ],
+      "visualVerification": "Contact sheet reviewed: TI package renderings match exact part-page package code and lead count; generic TI markings, not exact-device photographs."
+    },
+    "datasheetLocal": "operations/research/2026-12-13-power/AMC1301DWVR-datasheet.pdf",
+    "revisionPage": {
+      "pdfPage": 1,
+      "revisionLines": [
+        "SBAS667G – APRIL 2016 – REVISED APRIL 2023"
+      ]
+    }
+  },
+  {
+    "mpn": "UCC28180DR",
+    "image": "images/power-source/ucc28180dr.png",
+    "imageUrl": "https://dam.ti.com/transform/20d618b7-f52c-4017-b585-21bb3e0f90e6/d0008a-png",
+    "sourcePage": "https://www.ti.com/product/UCC28180/part-details/UCC28180DR",
+    "imageKind": "manufacturer package rendering",
+    "caption": "Texas Instruments SOIC (D) package rendering; not a photograph of this exact ordering code.",
+    "datasheetUrl": "https://www.ti.com/lit/gpn/UCC28180",
+    "verifiedAt": "2026-12-13T07:47:31.858286+00:00",
+    "evidence": {
+      "sourceStatus": 200,
+      "imageStatus": 200,
+      "imageBytes": 487645,
+      "partDescription": "UCC28180DR - 18-kHz-250-kHz CCM PFC controller with enhanced startup &amp; transient response | D | 8 | -40 to 125 in a SOIC (D) package with 8 pins",
+      "datasheetStatus": 200,
+      "datasheetPages": 48,
+      "datasheetFirstPage": "Copyright © 2016, Texas Instruments Incorporated\n+–\nBridge\nRectifier\nLINE\nINPUT\nVOUTEMI Filter\nRload\nGND\nICOMP\nISENSE\nGATE\nVCC\nVSENSE\nVCOMPFREQ\n1\n2\n3\n4\n8\n7\n6\n5\nAuxilary\nSupply\nProduct\nFolder\nSample &\nBuy\nT echnical\nDocuments\nTools &\nSoftware\nSupport &\nCommunity\nAn IMPORTANT NOTICE at the end of this data sheet addresses availability, warranty, changes, use in safety-critical applications,\nintellectual property matters and other important disclaimers. PRODUCTION DATA.\nUCC28180\nSLUSBQ5D – NOVEMBER 2013 – REVISED JULY 2016\nUCC28180ProgrammableFrequency,ContinuousConductionMode(CCM),BoostPower\nFactorCorrection(PFC)Controller\n1\n1 Features\n1• 8-Pin Solution (No AC Line Sensing Needed)\n• Wide Range Programmable Switching Frequency\n(18 kHz to 250 kHz for MOSFET and IGBT-based\nPFC Converters)\n• Trimmed Current Loop Circuits for Low iTHD\n• Reduced Current Sense Threshold (Minimizes\nPower Dissipation in Shunt)\n• Average Current-Mode Control\n• Soft Over Current and Cycle-by-Cycle Peak\nCurrent Limit Protection\n• Output Overvoltage Protection With Hysteresis\nRecovery\n• Audible Noise Minimization Circuitry\n• Open Loop Detection\n• Enhance Dynamic Response During Output\nOvervoltage and Undervoltage Conditions\n• Maximum Duty Cycle of 96% (Typical)\n• Burst Mode for No Load Regulation\n• VCC UVLO, Low ICC Start-Up (< 75 µA)\n2 Applications\n• Universal AC Input, CCM Boost PFC Converters\nin 100-W to Few-kW Range\n• Server and Desktop Power Supplies\n• White Good Appliances (Air Conditioners,\nRefrigerators)\n• Industrial Power Supplies (DIN Rail)\n• Flat Panel (PDP, LCD, and LED) TVs\n3 Description\nThe UCC28180 is a flexible and easy-to-use, 8-pin,\nactive Power-Factor Correction (PFC) controller that\noperates under Continuous Conduction Mode (CCM)\nto achieve high Power Factor, low current distortion\nand excellent voltage regulation of boost pre-\nregulators in AC - DC front-ends. The controller is\nsuitable for universal AC input systems operating in\n100-W to few-kW range with the switching frequency\nprogrammable between 18 kHz to 250 kHz, to\nconveniently support both power MOSFET and IGBT\nswitches. An integrated 1.5-A and 2-A (SRC-SNK)\npeak gate drive output, clamped internally at 15.2 V\n(typical), enables fast turn-on, turn-off, and easy\nmanagement of the external power switch without the\nneed for buffer circuits.\nLow-distortion wave shaping of the input current\nusing average current mode control is achieved\nwithout input line sensing, reducing the external\ncomponent count. In addition, the controller features\nreduced current sense thresholds to facilitate the use\nof small-value shunt resistors for reduced power\ndissipation, especially important in high-power\nsystems. To enable low current distortion, the\ncontroller also features trimmed internal current loop\nregulation circuits for eliminating associated\ninaccuracies.\nDevice Information(1)\nPART NUMBER PACKAGE BODY SIZE (NOM)\nUCC28180 SOIC (8) 4.90 mm × 3.91 mm\n(1) For all available packages, see the orderable addendum at\nthe end of the datasheet.\nspace\nspace\nspace\nTypical Application Schematic",
+      "exactOrderingCodePdfPages": [
+        40,
+        42,
+        43
+      ],
+      "visualVerification": "Contact sheet reviewed: TI package renderings match exact part-page package code and lead count; generic TI markings, not exact-device photographs."
+    },
+    "datasheetLocal": "operations/research/2026-12-13-power/UCC28180DR-datasheet.pdf",
+    "revisionPage": {
+      "pdfPage": 1,
+      "revisionLines": [
+        "SLUSBQ5D – NOVEMBER 2013 – REVISED JULY 2016"
+      ]
+    }
+  },
+  {
+    "mpn": "AMC1306M05DWVR",
+    "image": "images/power-source/amc1306m05dwvr.png",
+    "imageUrl": "https://dam.ti.com/transform/e872c6ab-bd51-4842-97c6-dec87935ef31/dwv0008a-png",
+    "sourcePage": "https://www.ti.com/product/AMC1306M05/part-details/AMC1306M05DWVR",
+    "imageKind": "manufacturer package rendering",
+    "caption": "Texas Instruments SOIC (DWV) package rendering; not a photograph of this exact ordering code.",
+    "datasheetUrl": "https://www.ti.com/lit/gpn/AMC1306M05",
+    "verifiedAt": "2026-12-13T07:47:30.529903+00:00",
+    "evidence": {
+      "sourceStatus": 200,
+      "imageStatus": 200,
+      "imageBytes": 338304,
+      "partDescription": "AMC1306M05DWVR - &amp;plusmn;50-mV input, precision current sensing reinforced isolated modulator | DWV | 8 | -40 to 125 in a SOIC (DWV) package with 8 pins",
+      "datasheetStatus": 200,
+      "datasheetPages": 44,
+      "datasheetFirstPage": "AMC1306x Small, High-Precision,\nReinforced Isolated Delta-Sigma Modulators With High CMTI\n1 Features\n• Pin-compatible family optimized for shunt-resistor-\nbased current measurements:\n– ±50mV or ±250mV input voltage ranges\n– Manchester coded or uncoded bitstream \noptions\n• Excellent DC performance:\n– Offset error: ±50µV or ±100µV (max)\n– Offset drift: 1µV/°C (max)\n– Gain error: ±0.2% (max)\n– Gain drift: ±40ppm/°C (max)\n• Transient immunity: 100kV/µs (typ)\n• System-level diagnostic features\n• Safety-related certifications:\n– 7000VPEAK reinforced isolation per DIN EN IEC \n60747-17 (VDE 0884-17)\n– 5000VRMS isolation for 1 minute per UL1577\n– CAN/CSA no. 5A-component acceptance \nservice notice and IEC 62368-1 end equipment \nstandard\n• Fully specified over the extended industrial \ntemperature range: –40°C to +125°C\n2 Applications\n• Shunt-resistor-based current sensing and isolated \nvoltage measurements in:\n– Industrial motor drives\n– Photovoltaic inverters\n– Uninterruptable power supplies\n3 Description\nThe AMC1306 is a precision, delta-sigma ( ΔΣ) \nmodulator with the output separated from the input \ncircuitry by a capacitive double isolation barrier that \nis highly resistant to magnetic interference. This \nbarrier is certified to provide reinforced isolation of \nup to 7000V PEAK according to the DIN EN IEC \n60747-17 (VDE 0884-17)  and UL1577 standards. \nUsed in conjunction with isolated power supplies, this \nisolated modulator separates parts of the system that \noperate on different common-mode voltage levels and \nprotects lower-voltage parts from damage.\nThe input of the AMC1306 is optimized for direct \nconnection to shunt resistors or other low voltage-\nlevel signal sources. The output bitstream of the \nAMC1306 is Manchester coded (AMC1306Ex) or \nuncoded (AMC1306Mx), depending on the derivate. \nCombined with a digital filter (such as those in the \nTMS320F2807x or TMS320F2837x microcontroller \nfamilies), the device achieves 16 bits of resolution \nwith a dynamic range of 85dB at a data rate of 78 \nkSPS.\nThe bitstream output of the Manchester coded \nAMC1306Ex versions support single-wire data and \nclock transfer without having to consider the setup \nand hold time requirements of the receiving device.\nDevice Information\nPART NUMBER PACKAGE(1) PACKAGE SIZE(2)\nAMC1306x DWV (SOIC, 8) 5.85mm × 11.5mm\n(1) For more information, see Mechanical, Packaging, and \nOrderable Information.\n(2) The package size (length × width) is a nominal value and \nincludes pins, where applicable.\nDOUT\nCLKIN\nDVDD\nDGNDAGND\nAINP\nAINN\nAVDD\nAMC1306Mx\nHV+\nHV-\nTo Load\nFloating\nPower Supply\n3.0 V, 3.3 V, or 5.0 V\nRSHUNT\n3.3 V or 5.0 V\nReinforced Isolation\nSD-Cx\nSD-Dx\nTMS320F28x7x\nPWMx\nOptional\nOptional Optional\nSimplified Schematic\nAMC1306E05, AMC1306E25, AMC1306M05, AMC1306M25\nSBAS734D – MARCH 2017 – REVISED AUGUST 2026\nAn IMPORTANT NOTICE at the end of this data sheet addresses availability, warranty, changes, use in safety-critical applications, \nintellectual property matters and other important disclaimers. PRODUCTION DATA.",
+      "exactOrderingCodePdfPages": [
+        36,
+        38,
+        39
+      ],
+      "visualVerification": "Contact sheet reviewed: TI package renderings match exact part-page package code and lead count; generic TI markings, not exact-device photographs."
+    },
+    "datasheetLocal": "operations/research/2026-12-13-power/AMC1306M05DWVR-datasheet.pdf",
+    "revisionPage": {
+      "pdfPage": 1,
+      "revisionLines": [
+        "SBAS734D – MARCH 2017 – REVISED AUGUST 2026"
+      ]
+    }
+  },
+  {
+    "mpn": "UCC14141QDWNRQ1",
+    "image": "images/power-source/ucc14141qdwnrq1.png",
+    "imageUrl": "https://dam.ti.com/transform/5942f908-0223-4734-b736-2f889a4b5857/dwn0036a-png",
+    "sourcePage": "https://www.ti.com/product/UCC14141-Q1/part-details/UCC14141QDWNRQ1",
+    "imageKind": "manufacturer package rendering",
+    "caption": "Texas Instruments SO-MOD (DWN) package rendering; not a photograph of this exact ordering code.",
+    "datasheetUrl": "https://www.ti.com/lit/gpn/UCC14141-Q1",
+    "verifiedAt": "2026-12-13T07:47:30.562250+00:00",
+    "evidence": {
+      "sourceStatus": 200,
+      "imageStatus": 200,
+      "imageBytes": 524328,
+      "partDescription": "UCC14141QDWNRQ1 - Automotive, 1.5-W, 12-V VIN, 25-V VOUT high-density &amp;gt;5-kVRMS&amp;nbsp;isolated DC/DC module | DWN | 36 | -40 to 125 in a SO-MOD (DWN) package with 36 pins",
+      "datasheetStatus": 200,
+      "datasheetPages": 56,
+      "datasheetFirstPage": "UCC14141-Q1 Automotive 1.5-W, 12-V VIN, 25-V VOUT, High-Density,\n> 5 kVRMS, Isolated DC/DC Module\n1 Features\n• Fully integrated high-density isolated DC/DC \nmodule with isolation transformer\n• Isolated DC/DC for driving: IGBTs, SiC FETs\n• Input voltage range: 8 V to 18 V with 32-V absolute \nmaximum\n• 1.5-W output power for 10.8 V < VVIN < 13.2 V, at \nTA ≤ 85 °C\n• 1-W output power for 8 V < VVIN < 18 V, at TA ≤ 85 \n°C\n• Adjustable (VDD – VEE) output voltage (with \nexternal resistors): 15 V to 25 V, ±1.3 % regulation \naccuracy over full temperature range\n• Adjustable (COM – VEE) output voltage (with \nexternal resistors): 2.5 V to (VDD – VEE), ±1.3 % \nregulation accuracy over full temperature range\n• Low electromagnetic emission with spread \nspectrum modulation and integrated transformer\n• Enable, Power Good, UVLO, OVLO, soft-\nstart, short-circuit, power-limit, under-voltage, \novervoltage, and over-temperature protection\n• CMTI > 150 kV/µs\n• AEC-Q100 qualified for automotive applications\n– Temperature grade 1: –40°C ≤ TJ ≤ 150°C\n– Temperature grade 1:–40 °C ≤ TA ≤ 125°C\n• Functional Safety-Capable\n– Documentation available to aid functional safety \nsystem design\n• Planned safety-related certifications:\n– 7071-VPK reinforce isolation per DIN EN IEC \n60747-17 (VDE 0884-17)\n– 5000-VRMS isolation for 1 minute per UL 1577\n– Reinforce insulation per CQC GB4943.1\n• 36-pin, wide SSOP package\n2 Applications\n• Hybrid, electric and power train system (EV/HEV)\n– Inverter and motor control\n– On-board (OBC) and wireless charger\n– DC/DC converter\n• Grid infrastructure\n– EV charging station power module\n– DC charging (pile) station\n– String inverter\n• Motor drive\n– AC inverter and VF drive, robot servo drive\n• Industrial transport\n– Off-highway vehicle electric drive\n3 Description\nUCC14141-Q1 is an automotive qualified high \nisolation voltage DC/DC power module designed \nto provide power to IGBT or SiC gate drivers. \nThe UCC14141-Q1 integrates a transformer and \nDC/DC controller with a proprietary architecture to \nachieve high density with very low emissions. The \nhigh-accuracy output voltages provide better channel \nenhancement for higher system efficiency without \nover-stressing the power device gate. The input \nvoltage of UCC14141-Q1 supports both wide LiFePO4 \nbattery voltage of electric vehicle (8 V-18 V) and \nregulated 12-V rail (10.8 V-13.2 V), with different \noutput power.\nThe fully integrated module with on-chip device \nprotection requires a minimum of external \ncomponents, and provides extra features such as \ninput under-voltage lockout, over-voltage lockout, \noutput voltage power-good comparators, over-\ntemperature shutdown, soft-start time-out, adjustable \nisolated positive and negative output voltage, an \nenable pin, and an open-drain output power-good pin.\nDevice Information\nORDERABLE PART \nNUMBER(1) PACKAGE BODY SIZE (NOM)\nUCC14141QDWNRQ1 SSOP 12.83 mm × 7.50 mm\n(1) For all available packages, see the orderable addendum at \nthe end of the data sheet.\nPG\nENA\nVIN\nGNDP\nVDD\nRLIM\nFBVDD\nFBVEE\nVEE\nRLIM\nPG\nENA\nCIN\nVIN\nCOUT2\nCOUT3\nR1\nR2\nR3\nR4\nCOUT1\nCOM\nVDD\nSource/\nemitter\nVEE\nIsolation barrier\nSimplified Application\nVIN = 12V\n(VDD-COM) = 18V\n(VEE-COM) = -4V\nTypical Power-up Sequence\nUCC14141-Q1\nSLUSF10B – FEBRUARY 2023 – REVISED JUNE 2023\nAn IMPORTANT NOTICE at the end of this data sheet addresses availability, warranty, changes, use in safety-critical applications, \nintellectual property matters and other important disclaimers. PRODUCTION DATA.",
+      "exactOrderingCodePdfPages": [
+        1,
+        49,
+        51,
+        52
+      ],
+      "visualVerification": "Contact sheet reviewed: TI package renderings match exact part-page package code and lead count; generic TI markings, not exact-device photographs."
+    },
+    "datasheetLocal": "operations/research/2026-12-13-power/UCC14141QDWNRQ1-datasheet.pdf",
+    "revisionPage": {
+      "pdfPage": 1,
+      "revisionLines": [
+        "SLUSF10B – FEBRUARY 2023 – REVISED JUNE 2023"
+      ]
+    }
+  },
+  {
+    "mpn": "UCC256404DDBR",
+    "image": "images/power-source/ucc256404ddbr.png",
+    "imageUrl": "https://dam.ti.com/transform/53d6a705-c4e3-499e-9359-bff5cc9df361/ddb0014a-png",
+    "sourcePage": "https://www.ti.com/product/UCC256404/part-details/UCC256404DDBR",
+    "imageKind": "manufacturer package rendering",
+    "caption": "Texas Instruments SOIC (DDB) package rendering; not a photograph of this exact ordering code.",
+    "datasheetUrl": "https://www.ti.com/lit/gpn/UCC256404",
+    "verifiedAt": "2026-12-13T07:47:35.242439+00:00",
+    "evidence": {
+      "sourceStatus": 200,
+      "imageStatus": 200,
+      "imageBytes": 280995,
+      "partDescription": "UCC256404DDBR - LLC resonant controller with ultra-low power, ultra-quiet standby operation and high voltage startup | DDB | 14 | -40 to 125 in a SOIC (DDB) package with 14 pins",
+      "datasheetStatus": 200,
+      "datasheetPages": 66,
+      "datasheetFirstPage": "UCC25640x LLC Resonant Controller with Ultra-Low Audible Noise and Standby \nPower\n1 Features\n• Optimized low-power mode and burst mode \nalgorithm\n– Burst mode with Soft-ON and Soft-OFF periods\n– Minimized audible noise at no load and standby\n– User option to disable burst mode\n– Opto-coupler low-power operation\n– Efficiency performance exceeds DoE Level VI \nand EU CoC Tier-2 External Power Supply \nStandards\n• Hybrid hysteretic control (HHC)\n– Best-in-class transient response\n– Fast exit from burst mode\n• Robust adaptive dead-time control\n• Integrated high-voltage gate driver with 0.6A \nsource and 1.2A sink capability\n• Robust capacitive region (ZCS) avoidance scheme\n• Over temperature, output over voltage, input \nundervoltage protection, three levels of overcurrent \nprotection\n• Integrated high voltage startup function\n• Active X-capacitor discharge function\n2 Applications\n• SMPS power supply for TV\n• Lighting\n• AC-DC adapter\n• Power tools\n• Medical power supply\n• Multi-functional printer\n• Enterprise and cinema projector\n• PC power supply\n• Gaming console power supply\n3 Description\nThe UCC25640x is a fully featured LLC controller \nwith integrated high-voltage gate driver. UCC25640x \nis designed to pair with a PFC controller to provide a \ncomplete power system using a minimum of external \ncomponents. The resulting power system is designed \nto meet the most stringent requirements for standby \npower without the need for a separate standby power \nconverter.\nUCC25640x provides a highly efficient burst mode \nwith soft-on and soft-off periods to minimize audible \nnoise at standby operation. The burst power level \nand hysteresis are programmable, simplifying the \noptimization of efficiency and burst mode operation. \nDisable burst mode through the pin configuration. \nUCC25640x uses hybrid hysteretic control to provide \nbest in class line and load transient response.\nUCC25640x includes a range of features designed \nto make LLC converter operation well controlled \nand protected. Use UCC25640x with UCC28056 or \nUCC28064A PFC controllers, along with a UCC24624 \nsynchronous rectifier controller to offer a complete \npower supply option.\nPackage Information\nPART NUMBER PACKAGE(1) PACKAGE SIZE(2)\nUCC256402\nSOIC 9.9mm × 3.9mmUCC256403\nUCC256404\n(1) For all available packages, see the orderable addendum at \nthe end of the datasheet.\n(2) The package size (length × width) is a nominal value and \nincludes pins, where applicable.\nUCC256402, UCC256403, UCC256404\nSLUSD90F – JUNE 2019 – REVISED AUGUST 2026\nAn IMPORTANT NOTICE at the end of this data sheet addresses availability, warranty, changes, use in safety-critical applications, \nintellectual property matters and other important disclaimers. PRODUCTION DATA.",
+      "exactOrderingCodePdfPages": [
+        59,
+        61,
+        62
+      ],
+      "visualVerification": "Contact sheet reviewed: TI package renderings match exact part-page package code and lead count; generic TI markings, not exact-device photographs."
+    },
+    "datasheetLocal": "operations/research/2026-12-13-power/UCC256404DDBR-datasheet.pdf",
+    "revisionPage": {
+      "pdfPage": 1,
+      "revisionLines": [
+        "SLUSD90F – JUNE 2019 – REVISED AUGUST 2026"
+      ]
+    }
+  }
+]

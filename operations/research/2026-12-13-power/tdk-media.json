@@ -1,0 +1,88 @@
+[
+  {
+    "mpn": "B32716H8306K000",
+    "image": "images/power-source/tdk-b32716h-4pin-series.jpg",
+    "imageUrl": "https://www.tdk-electronics.tdk.com/inf/20/20/ds/mkp_b32714h_718h.pdf#page=4",
+    "sourcePage": "https://www.tdk-electronics.tdk.com/en/3191478/products/product-catalog/film-capacitors/capacitors-for-dc-link",
+    "imageKind": "manufacturer_series_photo_extracted_from_datasheet",
+    "caption": "TDK B32716H/B32718H four-pin series photo; representative package, not exact part marking.",
+    "imageWidth": 89,
+    "imageHeight": 109,
+    "imageVerification": "Visually verified blue rectangular capacitor with four terminals; not a logo. PDF page 4 labels B32716H/B32718H four-pin versions.",
+    "datasheetUrl": "https://www.tdk-electronics.tdk.com/inf/20/20/ds/mkp_b32714h_718h.pdf",
+    "datasheetLocal": "public/documents/power-source/tdk-b3271h.pdf",
+    "revision": "June 2026 (6/26), B3271*H, 72 PDF pages",
+    "datasheetNote": "TDK B3271*H, June 2026; ordering table p.13, four-pin drawing p.4, derating p.21. Rated voltage specified at 85 C; observe voltage derating at higher body temperatures.",
+    "pages": {
+      "ordering": 13,
+      "package": 4,
+      "derating": 21
+    },
+    "checkedAt": "2026-12-13T07:51:45.081Z",
+    "verifiedSpecs": {
+      "capacitance": "30 uF",
+      "tolerance": "±10% (K)",
+      "ratedDCVoltage": "800 V at 85 C",
+      "operatingDCVoltageAt100C": "640 V",
+      "dimensionsMax": "w x h x l = 30.0 x 45.0 x 42.0 mm",
+      "leadSpacing": "37.5 mm ±0.4; P1 20.3 mm",
+      "leadDiameter": "1.2 mm ±0.05",
+      "terminals": "4-pin",
+      "packingCode": "000 untaped, lead length 6 -1 mm",
+      "rippleCurrent85C10kHz": "18.7 A",
+      "rippleConditions": "At 85 C, 10 kHz, delta T <=15 C; observe capacitor body temperature and voltage derating."
+    },
+    "limitations": [
+      "Low-resolution series photo; exact MPN marking not verified.",
+      "Current lifecycle/availability not established by datasheet.",
+      "Exact product.tdk.com pages and DigiKey searches returned HTTP403; tdk-electronics directory/PDF succeeded.",
+      "No higher-resolution photo explicitly matched to B32716H found in inspected manufacturer catalog; unrelated series pictures not used."
+    ],
+    "removePriorLimitations": [
+      "Nominal capacitance, voltage, tolerance, dimensions and ripple conditions now manufacturer-datasheet verified; application suitability still requires validation."
+    ]
+  },
+  {
+    "mpn": "B32716H1156K000",
+    "image": "images/power-source/tdk-b32716h-4pin-series.jpg",
+    "imageUrl": "https://www.tdk-electronics.tdk.com/inf/20/20/ds/mkp_b32714h_718h.pdf#page=4",
+    "sourcePage": "https://www.tdk-electronics.tdk.com/en/3191478/products/product-catalog/film-capacitors/capacitors-for-dc-link",
+    "imageKind": "manufacturer_series_photo_extracted_from_datasheet",
+    "caption": "TDK B32716H/B32718H four-pin series photo; representative package, not exact part marking.",
+    "imageWidth": 89,
+    "imageHeight": 109,
+    "imageVerification": "Visually verified blue rectangular capacitor with four terminals; not a logo. PDF page 4 labels B32716H/B32718H four-pin versions.",
+    "datasheetUrl": "https://www.tdk-electronics.tdk.com/inf/20/20/ds/mkp_b32714h_718h.pdf",
+    "datasheetLocal": "public/documents/power-source/tdk-b3271h.pdf",
+    "revision": "June 2026 (6/26), B3271*H, 72 PDF pages",
+    "datasheetNote": "TDK B3271*H, June 2026; ordering table p.14, four-pin drawing p.4, derating p.21. Rated voltage specified at 85 C; observe voltage derating at higher body temperatures.",
+    "pages": {
+      "ordering": 14,
+      "package": 4,
+      "derating": 21
+    },
+    "checkedAt": "2026-12-13T07:51:45.083Z",
+    "verifiedSpecs": {
+      "capacitance": "15 uF",
+      "tolerance": "±10% (K)",
+      "ratedDCVoltage": "1100 V at 85 C",
+      "operatingDCVoltageAt100C": "880 V",
+      "dimensionsMax": "w x h x l = 30.0 x 45.0 x 42.0 mm",
+      "leadSpacing": "37.5 mm ±0.4; P1 20.3 mm",
+      "leadDiameter": "1.2 mm ±0.05",
+      "terminals": "4-pin",
+      "packingCode": "000 untaped, lead length 6 -1 mm",
+      "rippleCurrent85C10kHz": "16.0 A",
+      "rippleConditions": "At 85 C, 10 kHz, delta T <=15 C; observe capacitor body temperature and voltage derating."
+    },
+    "limitations": [
+      "Low-resolution series photo; exact MPN marking not verified.",
+      "Current lifecycle/availability not established by datasheet.",
+      "Exact product.tdk.com pages and DigiKey searches returned HTTP403; tdk-electronics directory/PDF succeeded.",
+      "No higher-resolution photo explicitly matched to B32716H found in inspected manufacturer catalog; unrelated series pictures not used."
+    ],
+    "removePriorLimitations": [
+      "Nominal capacitance, voltage, tolerance, dimensions and ripple conditions now manufacturer-datasheet verified; application suitability still requires validation."
+    ]
+  }
+]

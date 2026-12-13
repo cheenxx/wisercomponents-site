@@ -231,3 +231,6 @@ footer .legal-row {padding-block: 14px 20px; border-top: 1px solid #8886;}
 .product-card[hidden],.product-group[hidden],#empty[hidden] {display:none!important;}
 .product-group,#empty {scroll-margin-top:90px;}
 #lookup-status:empty {display:none;}
+
+.device-media{min-width:0}.source-caption{font-size:12px;line-height:1.5;color:var(--muted);margin:8px 0 0}.source-caption a{white-space:normal}.document-note{font-size:14px;color:var(--muted)}
+.device-hero .source-caption{font-size:12px;line-height:1.5} img[src*="tdk-b32716h-4pin-series"]{object-fit:scale-down}
