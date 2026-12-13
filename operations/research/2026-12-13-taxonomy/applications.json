@@ -1,0 +1,927 @@
+{
+  "applications": [
+    {
+      "id": "server-power",
+      "label": "Server power supplies"
+    },
+    {
+      "id": "power-conversion",
+      "label": "Power conversion"
+    },
+    {
+      "id": "motor-drives",
+      "label": "Motor drives"
+    },
+    {
+      "id": "industrial-control",
+      "label": "Industrial control"
+    },
+    {
+      "id": "industrial-communication",
+      "label": "Industrial communication"
+    }
+  ],
+  "industries": [
+    {
+      "id": "ai",
+      "label": "AI & data centers"
+    },
+    {
+      "id": "energy",
+      "label": "Power electronics"
+    },
+    {
+      "id": "industrial",
+      "label": "Industrial electronics"
+    }
+  ],
+  "products": [
+    {
+      "manufacturer": "KYOCERA AVX",
+      "mpn": "TAJB226K016RNJ",
+      "applications": [],
+      "industries": [],
+      "basis": "通用有极性MnO2钽电容（CASE-B-3528-21(mm) · 22uF · 16V），仅支持电源滤波功能；现有ESR较高且缺实际纹波/浪涌及降额工况，不把它标为AI处理器核心去耦或工业应用专用料。需明确电压、温度、上电浪涌后再分配具体应用。",
+      "sourceUrl": "https://wisercomponents.com/documents/C8020.pdf",
+      "publicNote": "Check voltage derating, surge current, ESR and ripple limits for the target rail."
+    },
+    {
+      "manufacturer": "KYOCERA AVX",
+      "mpn": "TAJD476K025RNJ",
+      "applications": [],
+      "industries": [],
+      "basis": "通用有极性MnO2钽电容（CASE-D-7343-31(mm) · 47uF · 25V），仅支持电源滤波功能；现有ESR较高且缺实际纹波/浪涌及降额工况，不把它标为AI处理器核心去耦或工业应用专用料。需明确电压、温度、上电浪涌后再分配具体应用。",
+      "sourceUrl": "https://wisercomponents.com/documents/C7228.pdf",
+      "publicNote": "Check voltage derating, surge current, ESR and ripple limits for the target rail."
+    },
+    {
+      "manufacturer": "Analog Devices Inc./Maxim Integrated",
+      "mpn": "MAX485ESA+T",
+      "applications": [
+        "industrial-communication"
+      ],
+      "industries": [
+        "industrial"
+      ],
+      "basis": "原厂MAX485产品页明确Industrial-Control/RS-485，完整ESA+T为SOIC工业温度订货号；用于UART与差分总线接口，仍需匹配5V供电、终端、总线负载和保护。",
+      "sourceUrl": "https://www.analog.com/en/products/max485.html",
+      "publicNote": "Check supply voltage, bus loading, termination and transient protection for the RS-485 interface."
+    },
+    {
+      "manufacturer": "Diodes Incorporated",
+      "mpn": "SMAJ12A-13-F",
+      "applications": [
+        "industrial-control"
+      ],
+      "industries": [
+        "industrial"
+      ],
+      "basis": "条件式功能筛选：工业控制电源/低速I/O端口瞬态保护；Polarity: Unidirectional; Reverse Stand-Off Voltage (Vrwm): 12V; Clamping Voltage: 19.9V。必须使Vrwm覆盖正常电压最大值、钳位低于被保护器件耐受并核对脉冲波形/功率；不默认适用24V母线，缺电容与总线验证不标RS485数据线保护。",
+      "sourceUrl": "https://wisercomponents.com/documents/C134947.pdf",
+      "publicNote": "Match standoff voltage, clamping voltage and pulse waveform to the protected power or low-speed I/O port."
+    },
+    {
+      "manufacturer": "Diodes Incorporated",
+      "mpn": "SMBJ12CA-13-F",
+      "applications": [
+        "industrial-control"
+      ],
+      "industries": [
+        "industrial"
+      ],
+      "basis": "条件式功能筛选：工业控制电源/低速I/O端口瞬态保护；Polarity: Bidirectional; Reverse Stand-Off Voltage (Vrwm): 12V; Clamping Voltage: 19.9V。必须使Vrwm覆盖正常电压最大值、钳位低于被保护器件耐受并核对脉冲波形/功率；不默认适用24V母线，缺电容与总线验证不标RS485数据线保护。",
+      "sourceUrl": "https://wisercomponents.com/documents/C135039.pdf",
+      "publicNote": "Match standoff voltage, clamping voltage and pulse waveform to the protected power or low-speed I/O port."
+    },
+    {
+      "manufacturer": "Diodes Incorporated",
+      "mpn": "SMBJ18A-13-F",
+      "applications": [
+        "industrial-control"
+      ],
+      "industries": [
+        "industrial"
+      ],
+      "basis": "条件式功能筛选：工业控制电源/低速I/O端口瞬态保护；Polarity: Unidirectional; Reverse Stand-Off Voltage (Vrwm): 18V; Clamping Voltage: 29.2V。必须使Vrwm覆盖正常电压最大值、钳位低于被保护器件耐受并核对脉冲波形/功率；不默认适用24V母线，缺电容与总线验证不标RS485数据线保护。",
+      "sourceUrl": "https://wisercomponents.com/documents/C135055.pdf",
+      "publicNote": "Match standoff voltage, clamping voltage and pulse waveform to the protected power or low-speed I/O port."
+    },
+    {
+      "manufacturer": "Diodes Incorporated",
+      "mpn": "SMBJ24A-13-F",
+      "applications": [
+        "industrial-control"
+      ],
+      "industries": [
+        "industrial"
+      ],
+      "basis": "条件式功能筛选：工业控制电源/低速I/O端口瞬态保护；Polarity: Unidirectional; Reverse Stand-Off Voltage (Vrwm): 24V; Clamping Voltage: 38.9V。必须使Vrwm覆盖正常电压最大值、钳位低于被保护器件耐受并核对脉冲波形/功率；不默认适用24V母线，缺电容与总线验证不标RS485数据线保护。",
+      "sourceUrl": "https://wisercomponents.com/documents/C135060.pdf",
+      "publicNote": "Match standoff voltage, clamping voltage and pulse waveform to the protected power or low-speed I/O port."
+    },
+    {
+      "manufacturer": "Diodes Incorporated",
+      "mpn": "SMBJ36A-13-F",
+      "applications": [
+        "industrial-control"
+      ],
+      "industries": [
+        "industrial"
+      ],
+      "basis": "条件式功能筛选：工业控制电源/低速I/O端口瞬态保护；Polarity: Unidirectional; Reverse Stand-Off Voltage (Vrwm): 36V; Clamping Voltage: 58.1V。必须使Vrwm覆盖正常电压最大值、钳位低于被保护器件耐受并核对脉冲波形/功率；不默认适用24V母线，缺电容与总线验证不标RS485数据线保护。",
+      "sourceUrl": "https://wisercomponents.com/documents/C135070.pdf",
+      "publicNote": "Match standoff voltage, clamping voltage and pulse waveform to the protected power or low-speed I/O port."
+    },
+    {
+      "manufacturer": "Diodes Incorporated",
+      "mpn": "SMCJ24A-13-F",
+      "applications": [
+        "industrial-control"
+      ],
+      "industries": [
+        "industrial"
+      ],
+      "basis": "条件式功能筛选：工业控制电源/低速I/O端口瞬态保护；Polarity: Unidirectional; Reverse Stand-Off Voltage (Vrwm): 24V; Clamping Voltage: 38.9V。必须使Vrwm覆盖正常电压最大值、钳位低于被保护器件耐受并核对脉冲波形/功率；不默认适用24V母线，缺电容与总线验证不标RS485数据线保护。",
+      "sourceUrl": "https://wisercomponents.com/documents/C135154.pdf",
+      "publicNote": "Match standoff voltage, clamping voltage and pulse waveform to the protected power or low-speed I/O port."
+    },
+    {
+      "manufacturer": "Diodes Incorporated",
+      "mpn": "SMCJ28A-13-F",
+      "applications": [
+        "industrial-control"
+      ],
+      "industries": [
+        "industrial"
+      ],
+      "basis": "条件式功能筛选：工业控制电源/低速I/O端口瞬态保护；Polarity: Unidirectional; Reverse Stand-Off Voltage (Vrwm): 28V; Clamping Voltage: 45.4V。必须使Vrwm覆盖正常电压最大值、钳位低于被保护器件耐受并核对脉冲波形/功率；不默认适用24V母线，缺电容与总线验证不标RS485数据线保护。",
+      "sourceUrl": "https://wisercomponents.com/documents/C135158.pdf",
+      "publicNote": "Match standoff voltage, clamping voltage and pulse waveform to the protected power or low-speed I/O port."
+    },
+    {
+      "manufacturer": "Diodes Incorporated",
+      "mpn": "SMCJ33A-13-F",
+      "applications": [
+        "industrial-control"
+      ],
+      "industries": [
+        "industrial"
+      ],
+      "basis": "条件式功能筛选：工业控制电源/低速I/O端口瞬态保护；Polarity: Unidirectional; Reverse Stand-Off Voltage (Vrwm): 33V; Clamping Voltage: 53.3V。必须使Vrwm覆盖正常电压最大值、钳位低于被保护器件耐受并核对脉冲波形/功率；不默认适用24V母线，缺电容与总线验证不标RS485数据线保护。",
+      "sourceUrl": "https://wisercomponents.com/documents/C135162.pdf",
+      "publicNote": "Match standoff voltage, clamping voltage and pulse waveform to the protected power or low-speed I/O port."
+    },
+    {
+      "manufacturer": "Diodes Incorporated",
+      "mpn": "SMCJ36A-13-F",
+      "applications": [
+        "industrial-control"
+      ],
+      "industries": [
+        "industrial"
+      ],
+      "basis": "条件式功能筛选：工业控制电源/低速I/O端口瞬态保护；Polarity: Unidirectional; Reverse Stand-Off Voltage (Vrwm): 36V; Clamping Voltage: 58.1V。必须使Vrwm覆盖正常电压最大值、钳位低于被保护器件耐受并核对脉冲波形/功率；不默认适用24V母线，缺电容与总线验证不标RS485数据线保护。",
+      "sourceUrl": "https://wisercomponents.com/documents/C135164.pdf",
+      "publicNote": "Match standoff voltage, clamping voltage and pulse waveform to the protected power or low-speed I/O port."
+    },
+    {
+      "manufacturer": "Infineon",
+      "mpn": "BSC010N04LSI",
+      "applications": [
+        "power-conversion"
+      ],
+      "industries": [
+        "energy"
+      ],
+      "basis": "本地Infineon手册C534280.pdf第1页Rev2.4明确40V、Optimized for synchronous rectification；映射低压DC/DC同步整流。不作为高压逆变开关或48V直连器件，不据封装/电流推定服务器采用。",
+      "sourceUrl": "https://wisercomponents.com/documents/C534280.pdf",
+      "publicNote": "Evaluate for low-voltage synchronous rectification; keep peak drain voltage within the 40 V rating."
+    },
+    {
+      "manufacturer": "KEMET",
+      "mpn": "T491B226K016AT",
+      "applications": [],
+      "industries": [],
+      "basis": "通用有极性MnO2钽电容（CASE-B-3528-21(mm) · 22uF · 16V），仅支持电源滤波功能；现有ESR较高且缺实际纹波/浪涌及降额工况，不把它标为AI处理器核心去耦或工业应用专用料。需明确电压、温度、上电浪涌后再分配具体应用。",
+      "sourceUrl": "https://wisercomponents.com/documents/C110051.pdf",
+      "publicNote": "Check voltage derating, surge current, ESR and ripple limits for the target rail."
+    },
+    {
+      "manufacturer": "KEMET",
+      "mpn": "T491C106K035AT",
+      "applications": [],
+      "industries": [],
+      "basis": "通用有极性MnO2钽电容（CASE-C-6032-28(mm) · 10uF · 35V），仅支持电源滤波功能；现有ESR较高且缺实际纹波/浪涌及降额工况，不把它标为AI处理器核心去耦或工业应用专用料。需明确电压、温度、上电浪涌后再分配具体应用。",
+      "sourceUrl": "https://wisercomponents.com/documents/C117033.pdf",
+      "publicNote": "Check voltage derating, surge current, ESR and ripple limits for the target rail."
+    },
+    {
+      "manufacturer": "KEMET",
+      "mpn": "T491D106K035AT",
+      "applications": [],
+      "industries": [],
+      "basis": "通用有极性MnO2钽电容（CASE-D-7343-31(mm) · 10uF · 35V），仅支持电源滤波功能；现有ESR较高且缺实际纹波/浪涌及降额工况，不把它标为AI处理器核心去耦或工业应用专用料。需明确电压、温度、上电浪涌后再分配具体应用。",
+      "sourceUrl": "https://wisercomponents.com/documents/C122299.pdf",
+      "publicNote": "Check voltage derating, surge current, ESR and ripple limits for the target rail."
+    },
+    {
+      "manufacturer": "KEMET",
+      "mpn": "T491D107K016AT",
+      "applications": [],
+      "industries": [],
+      "basis": "通用有极性MnO2钽电容（CASE-D-7343-31(mm) · 100uF · 16V），仅支持电源滤波功能；现有ESR较高且缺实际纹波/浪涌及降额工况，不把它标为AI处理器核心去耦或工业应用专用料。需明确电压、温度、上电浪涌后再分配具体应用。",
+      "sourceUrl": "https://wisercomponents.com/documents/C110548.pdf",
+      "publicNote": "Check voltage derating, surge current, ESR and ripple limits for the target rail."
+    },
+    {
+      "manufacturer": "KEMET",
+      "mpn": "T491D227K010AT",
+      "applications": [],
+      "industries": [],
+      "basis": "通用有极性MnO2钽电容（CASE-D-7343-31(mm) · 220uF · 10V），仅支持电源滤波功能；现有ESR较高且缺实际纹波/浪涌及降额工况，不把它标为AI处理器核心去耦或工业应用专用料。需明确电压、温度、上电浪涌后再分配具体应用。",
+      "sourceUrl": "https://wisercomponents.com/documents/C116577.pdf",
+      "publicNote": "Check voltage derating, surge current, ESR and ripple limits for the target rail."
+    },
+    {
+      "manufacturer": "KEMET",
+      "mpn": "T491D476K025AT",
+      "applications": [],
+      "industries": [],
+      "basis": "通用有极性MnO2钽电容（CASE-D-7343-31(mm) · 47uF · 25V），仅支持电源滤波功能；现有ESR较高且缺实际纹波/浪涌及降额工况，不把它标为AI处理器核心去耦或工业应用专用料。需明确电压、温度、上电浪涌后再分配具体应用。",
+      "sourceUrl": "https://wisercomponents.com/documents/C117039.pdf",
+      "publicNote": "Check voltage derating, surge current, ESR and ripple limits for the target rail."
+    },
+    {
+      "manufacturer": "MCC(Micro Commercial Components)",
+      "mpn": "US1M-TP",
+      "applications": [
+        "power-conversion"
+      ],
+      "industries": [
+        "energy"
+      ],
+      "basis": "整流器的器件功能支持开关电源/辅助DC/DC整流筛选；SMA(DO-214AC) · 1kV。实际须核对反压裕量、电流、Vf、恢复与热条件；不从整流功能泛化为服务器或电机主桥适用。",
+      "sourceUrl": "https://wisercomponents.com/documents/C78739.pdf",
+      "publicNote": "Check reverse-voltage margin, recovery losses, current and temperature for the rectification stage."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM155R60J155ME80D",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（0402 · 1.5µF · 6.3V；Temperature Coefficient: X5R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7206/D09014-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM15XR61A223KA86D",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（0402 · 22nF · 10V；Temperature Coefficient: X5R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7206/D09014-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM15XR71C103KA86D",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（0402 · 10nF · 16V；Temperature Coefficient: X7R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7206/D09014-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM15XR71C332KA86D",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（0402 · 3.3nF · 16V；Temperature Coefficient: X7R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7206/D09014-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM15XR71C472KA86D",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（0402 · 4.7nF · 16V；Temperature Coefficient: X7R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7206/D09014-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM15XR71C562KA86D",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（0402 · 5.6nF · 16V；Temperature Coefficient: X7R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7206/D09014-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM15XR71E222KA86D",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（0402 · 2.2nF · 25V；Temperature Coefficient: X7R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7206/D09014-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM15XR71H102KA86D",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（0402 · 1nF · 50V；Temperature Coefficient: X7R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7206/D09014-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM15XR71H152KA86D",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（0402 · 1.5nF · 50V；Temperature Coefficient: X7R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7206/D09014-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM15XR71H471KA86D",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（0402 · 470pF · 50V；Temperature Coefficient: X7R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7206/D09014-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM15XR71H681KA86D",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（0402 · 680pF · 50V；Temperature Coefficient: X7R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7206/D09014-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM188R61C225KE15D",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（0603 · 2.2uF · 16V；Temperature Coefficient: X5R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://wisercomponents.com/documents/C77183.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM21BR60G336ME15L",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（0805 · 33µF · 4V；Temperature Coefficient: X5R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7206/D09014-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM21BR61E106KA73L",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（0805 · 10uF · 25V；Temperature Coefficient: X5R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://wisercomponents.com/documents/C84416.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM319R61C335KA12D",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（1206 · 3.3µF · 16V；Temperature Coefficient: X5R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7206/D09014-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM32CR72A105KA35L",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（1210 · 1µF · 100V；Temperature Coefficient: X7R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM32CR72A684KA01L",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（1210 · 680nF · 100V；Temperature Coefficient: X7R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM32CR72A684MA01L",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（1210 · 680nF · 100V；Temperature Coefficient: X7R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM32MR71H474KA01L",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（1210 · 470nF · 50V；Temperature Coefficient: X7R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM32MR72A474KA01L",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（1210 · 470nF · 100V；Temperature Coefficient: X7R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM32NC81C226KE15L",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（1210 · 22µF · 16V；Temperature Coefficient: X6S）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM32NC81C226ME15L",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（1210 · 22µF · 16V；Temperature Coefficient: X6S）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM32NR61A226KE19L",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（1210 · 22µF · 10V；Temperature Coefficient: X5R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM32NR71H564KA01L",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（1210 · 560nF · 50V；Temperature Coefficient: X7R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM32NR71H684KA01L",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（1210 · 680nF · 50V；Temperature Coefficient: X7R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM32NR72A104KA01L",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（1210 · 100nF · 100V；Temperature Coefficient: X7R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM32NR72A104MA01L",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（1210 · 100nF · 100V；Temperature Coefficient: X7R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM32NR72A563KA01L",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（1210 · 56nF · 100V；Temperature Coefficient: X7R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM32NR72A683KA01L",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（1210 · 68nF · 100V；Temperature Coefficient: X7R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM43ER61C226KE01L",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（1812 · 22µF · 16V；Temperature Coefficient: X5R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Murata Electronics",
+      "mpn": "GRM55ER72A475KA01L",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（2220 · 4.7µF · 100V；Temperature Coefficient: X7R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "onsemi",
+      "mpn": "ES3J",
+      "applications": [
+        "power-conversion"
+      ],
+      "industries": [
+        "energy"
+      ],
+      "basis": "整流器的器件功能支持开关电源/辅助DC/DC整流筛选；SMC(DO-214AB) · 600V。实际须核对反压裕量、电流、Vf、恢复与热条件；不从整流功能泛化为服务器或电机主桥适用。",
+      "sourceUrl": "https://wisercomponents.com/documents/C241736.pdf",
+      "publicNote": "Check reverse-voltage margin, recovery losses, current and temperature for the rectification stage."
+    },
+    {
+      "manufacturer": "onsemi",
+      "mpn": "MUR860G",
+      "applications": [
+        "power-conversion"
+      ],
+      "industries": [
+        "energy"
+      ],
+      "basis": "整流器的器件功能支持开关电源/辅助DC/DC整流筛选；TO-220-2 · 600V。实际须核对反压裕量、电流、Vf、恢复与热条件；不从整流功能泛化为服务器或电机主桥适用。",
+      "sourceUrl": "https://wisercomponents.com/documents/C22389971.pdf",
+      "publicNote": "Check reverse-voltage margin, recovery losses, current and temperature for the rectification stage."
+    },
+    {
+      "manufacturer": "STMicroelectronics",
+      "mpn": "STM32F103C8T6",
+      "applications": [
+        "industrial-control"
+      ],
+      "industries": [
+        "industrial"
+      ],
+      "basis": "MCU的I/O、计时和外设支持工业控制逻辑筛选，工业温度规格见物料参数；需确认引脚、固件、采样及认证。本次不因存在PWM就自动标电机驱动或功率主控。",
+      "sourceUrl": "https://wisercomponents.com/documents/C8734.pdf",
+      "publicNote": "Match I/O, peripherals, temperature range and production firmware to the controller design."
+    },
+    {
+      "manufacturer": "STMicroelectronics",
+      "mpn": "STM32F103RBT6",
+      "applications": [
+        "industrial-control"
+      ],
+      "industries": [
+        "industrial"
+      ],
+      "basis": "MCU的I/O、计时和外设支持工业控制逻辑筛选，工业温度规格见物料参数；需确认引脚、固件、采样及认证。本次不因存在PWM就自动标电机驱动或功率主控。",
+      "sourceUrl": "https://wisercomponents.com/documents/C8735.pdf",
+      "publicNote": "Match I/O, peripherals, temperature range and production firmware to the controller design."
+    },
+    {
+      "manufacturer": "STMicroelectronics",
+      "mpn": "STM32F407VGT6",
+      "applications": [
+        "industrial-control"
+      ],
+      "industries": [
+        "industrial"
+      ],
+      "basis": "MCU的I/O、计时和外设支持工业控制逻辑筛选，工业温度规格见物料参数；需确认引脚、固件、采样及认证。本次不因存在PWM就自动标电机驱动或功率主控。",
+      "sourceUrl": "https://wisercomponents.com/documents/C12345.pdf",
+      "publicNote": "Match I/O, peripherals, temperature range and production firmware to the controller design."
+    },
+    {
+      "manufacturer": "TDK",
+      "mpn": "C3216X5R1V226MTJ00E",
+      "applications": [],
+      "industries": [],
+      "basis": "仅有通用MLCC规格（1206 · 22uF · 35V；Temperature Coefficient: X5R）。未取得该完整料号的目标电路/有效容值/偏压与温升证据，不能仅因通用去耦就全标工业或服务器；本批没有C0G，不能标高压C0G谐振。小信号耦合/滤波仍需信号幅度、频响和失真要求。applications为空不是不可使用。",
+      "sourceUrl": "https://wisercomponents.com/documents/C342620.pdf",
+      "publicNote": "Select for the actual signal or rail voltage; check effective capacitance, DC bias, temperature and frequency."
+    },
+    {
+      "manufacturer": "Texas Instruments",
+      "mpn": "LM2596S-5.0/NOPB",
+      "applications": [
+        "power-conversion",
+        "industrial-control"
+      ],
+      "industries": [
+        "energy",
+        "industrial"
+      ],
+      "basis": "LM2596原厂手册支持on-card step-down switching regulator；可筛选为控制板辅助降压供电，不代表整个PCS/服务器主电源适用。需核对输入最大值、负载、外部电感/二极管与热条件。",
+      "sourceUrl": "https://wisercomponents.com/documents/C116713.pdf",
+      "publicNote": "Check input range, load, external components and thermal limits for the auxiliary buck supply."
+    },
+    {
+      "manufacturer": "Texas Instruments",
+      "mpn": "LM2596S-ADJ/NOPB",
+      "applications": [
+        "power-conversion",
+        "industrial-control"
+      ],
+      "industries": [
+        "energy",
+        "industrial"
+      ],
+      "basis": "LM2596原厂手册支持on-card step-down switching regulator；可筛选为控制板辅助降压供电，不代表整个PCS/服务器主电源适用。需核对输入最大值、负载、外部电感/二极管与热条件。",
+      "sourceUrl": "https://wisercomponents.com/documents/C1355333.pdf",
+      "publicNote": "Check input range, load, external components and thermal limits for the auxiliary buck supply."
+    },
+    {
+      "manufacturer": "Texas Instruments",
+      "mpn": "OPA335AIDBVR",
+      "applications": [
+        "industrial-control"
+      ],
+      "industries": [
+        "industrial"
+      ],
+      "basis": "OPA335本地TI手册C364887.pdf第1页列TRANSDUCER APPLICATIONS、TEMPERATURE MEASUREMENT和测试仪器，支持工业传感信号调理；低压供电、输入范围及带宽须匹配，不具高压隔离能力。",
+      "sourceUrl": "https://wisercomponents.com/documents/C364887.pdf",
+      "publicNote": "Match supply voltage, signal range, accuracy and bandwidth to the sensor interface."
+    },
+    {
+      "manufacturer": "Vishay Intertech",
+      "mpn": "SMAJ24A-E3/61",
+      "applications": [
+        "industrial-control"
+      ],
+      "industries": [
+        "industrial"
+      ],
+      "basis": "条件式功能筛选：工业控制电源/低速I/O端口瞬态保护；Polarity: Unidirectional; Reverse Stand-Off Voltage (Vrwm): 24V; Clamping Voltage: 38.9V。必须使Vrwm覆盖正常电压最大值、钳位低于被保护器件耐受并核对脉冲波形/功率；不默认适用24V母线，缺电容与总线验证不标RS485数据线保护。",
+      "sourceUrl": "https://wisercomponents.com/documents/C89612.pdf",
+      "publicNote": "Match standoff voltage, clamping voltage and pulse waveform to the protected power or low-speed I/O port."
+    },
+    {
+      "manufacturer": "Vishay Intertech",
+      "mpn": "SMBJ33CA-E3/52",
+      "applications": [
+        "industrial-control"
+      ],
+      "industries": [
+        "industrial"
+      ],
+      "basis": "条件式功能筛选：工业控制电源/低速I/O端口瞬态保护；Polarity: Bidirectional; Reverse Stand-Off Voltage (Vrwm): 33V; Clamping Voltage: 53.3V。必须使Vrwm覆盖正常电压最大值、钳位低于被保护器件耐受并核对脉冲波形/功率；不默认适用24V母线，缺电容与总线验证不标RS485数据线保护。",
+      "sourceUrl": "https://wisercomponents.com/documents/C50669.pdf",
+      "publicNote": "Match standoff voltage, clamping voltage and pulse waveform to the protected power or low-speed I/O port."
+    },
+    {
+      "manufacturer": "Vishay Intertech",
+      "mpn": "SS14-E3/61T",
+      "applications": [
+        "power-conversion"
+      ],
+      "industries": [
+        "energy"
+      ],
+      "basis": "整流器的器件功能支持开关电源/辅助DC/DC整流筛选；SMA(DO-214AC) · 40V。实际须核对反压裕量、电流、Vf、恢复与热条件；不从整流功能泛化为服务器或电机主桥适用。",
+      "sourceUrl": "https://wisercomponents.com/documents/C47460.pdf",
+      "publicNote": "Check reverse-voltage margin, forward losses and thermal limits for the low-voltage converter."
+    },
+    {
+      "manufacturer": "Vishay Intertech",
+      "mpn": "SS34-E3/57T",
+      "applications": [
+        "power-conversion"
+      ],
+      "industries": [
+        "energy"
+      ],
+      "basis": "整流器的器件功能支持开关电源/辅助DC/DC整流筛选；SMC(DO-214AB) · 40V。实际须核对反压裕量、电流、Vf、恢复与热条件；不从整流功能泛化为服务器或电机主桥适用。",
+      "sourceUrl": "https://wisercomponents.com/documents/C13354.pdf",
+      "publicNote": "Check reverse-voltage margin, forward losses and thermal limits for the low-voltage converter."
+    },
+    {
+      "manufacturer": "Winbond Elec",
+      "mpn": "W25Q64JVSSIQ",
+      "applications": [
+        "industrial-control"
+      ],
+      "industries": [
+        "industrial"
+      ],
+      "basis": "W25Q64JV为3V 64Mbit SPI NOR，完整订货号参数为-40至85C，可筛选为控制板代码/配置存储；需核对SPI模式、上电时序、擦写寿命和固件，不以此宣称任何客户采用。",
+      "sourceUrl": "https://wisercomponents.com/documents/C83140.pdf",
+      "publicNote": "Verify SPI operation, power-up timing, endurance and firmware compatibility for code or configuration storage."
+    },
+    {
+      "manufacturer": "Wolfspeed",
+      "mpn": "C3D10065A",
+      "applications": [
+        "server-power",
+        "power-conversion"
+      ],
+      "industries": [
+        "ai",
+        "energy"
+      ],
+      "basis": "C3D10065A原厂页明确Server/Telecom、Industrial Power Supplies、UPS、EV Charging等典型应用；650V SiC整流可用于适合的boost PFC，不适用于所有图腾柱/双向架构。电流温度和损耗须核算。",
+      "sourceUrl": "https://www.wolfspeed.com/products/power/sic-schottky-diodes/650v-silicon-carbide-schottky-diodes/c3d10065a/",
+      "publicNote": "Evaluate for suitable power-supply rectification; check topology, reverse-voltage margin and thermal losses."
+    },
+    {
+      "manufacturer": "Texas Instruments",
+      "mpn": "TMS320F28379DPTPT",
+      "applications": [
+        "power-conversion",
+        "motor-drives"
+      ],
+      "industries": [
+        "energy",
+        "industrial"
+      ],
+      "basis": "TI原厂明确digital power/solar inverter与motor control；C28x实时控制/ADC/PWM支持功能筛选，仍需控制时序、固件和保护验证。",
+      "sourceUrl": "https://www.ti.com/product/TMS320F28379D/part-details/TMS320F28379DPTPT",
+      "publicNote": "Validate ADC and PWM timing, control firmware and protection response for the converter or motor drive."
+    },
+    {
+      "manufacturer": "Texas Instruments",
+      "mpn": "UCC21750QDWRQ1",
+      "applications": [
+        "power-conversion",
+        "motor-drives"
+      ],
+      "industries": [
+        "energy",
+        "industrial"
+      ],
+      "basis": "UCC21750为SiC/IGBT隔离驱动，DESAT与Miller clamp用于功率桥驱动筛选；匹配VDD/VEE、Qg、开关频率、保护时序、隔离工作电压和温度降额。应用为条件选型，不表示各系统BOM均使用。",
+      "sourceUrl": "https://www.ti.com/product/UCC21750-Q1/part-details/UCC21750QDWRQ1",
+      "publicNote": "Match gate bias, drive current, DESAT timing and isolation requirements to the selected power switch."
+    },
+    {
+      "manufacturer": "Texas Instruments",
+      "mpn": "AMC1301DWVR",
+      "applications": [
+        "power-conversion",
+        "motor-drives"
+      ],
+      "industries": [
+        "energy",
+        "industrial"
+      ],
+      "basis": "AMC1301模拟输出、±250mV输入，原厂功率转换/驱动电流采样用途支持此功能标签；采样带宽、滤波延迟、共模与隔离需验证，二者非直接互换。",
+      "sourceUrl": "https://www.ti.com/product/AMC1301/part-details/AMC1301DWVR",
+      "publicNote": "Match the analog output, input range, bandwidth and isolation ratings to the current-sensing circuit."
+    },
+    {
+      "manufacturer": "Infineon",
+      "mpn": "IKW40N120H3FKSA1",
+      "applications": [
+        "power-conversion",
+        "motor-drives"
+      ],
+      "industries": [
+        "energy",
+        "industrial"
+      ],
+      "basis": "1200V带反并联二极管IGBT，原厂列UPS/高频转换；电机桥为按功能推导的候选场景，需按母线、开关频率、短路及热条件复核，40A@Tc100C不是整机输出电流。",
+      "sourceUrl": "https://www.infineon.com/part/IKW40N120H3",
+      "publicNote": "Check DC-link voltage, switching losses, short-circuit behavior and case temperature for the inverter stage."
+    },
+    {
+      "manufacturer": "Texas Instruments",
+      "mpn": "UCC28180DR",
+      "applications": [
+        "server-power",
+        "power-conversion"
+      ],
+      "industries": [
+        "ai",
+        "energy"
+      ],
+      "basis": "UCC28180为CCM boost PFC控制器，匹配服务器AC/DC电源及工业开关电源对应级的功能；server-power为架构推导，不是客户采用证据。不得套用双向DAB或任意图腾柱控制。",
+      "sourceUrl": "https://www.ti.com/product/UCC28180/part-details/UCC28180DR",
+      "publicNote": "For conventional CCM boost PFC stages; validate power level, sensing and control-loop compensation."
+    },
+    {
+      "manufacturer": "Wolfspeed",
+      "mpn": "C3M0030090K",
+      "applications": [],
+      "industries": [],
+      "basis": "原厂分别标Obsolete/Discontinued；虽曾支持功率转换，现保留一般目录和遗留BOM生命周期审查，不加入新设计应用筛选；不表示没有库存，也不批准任何替代。",
+      "sourceUrl": "https://www.wolfspeed.com/products/power/sic-mosfets/900v-silicon-carbide-mosfets/c3m0030090k/",
+      "publicNote": "Retained for legacy-design lifecycle review; the manufacturer lists this device as obsolete or discontinued."
+    },
+    {
+      "manufacturer": "Wolfspeed",
+      "mpn": "C3M0075120K",
+      "applications": [
+        "power-conversion",
+        "motor-drives"
+      ],
+      "industries": [
+        "energy",
+        "industrial"
+      ],
+      "basis": "C3M0075120K原厂列renewable energy、EV battery chargers、high-voltage DC/DC和SMPS；motor-drives为1200V开关功能推导的条件场景，需复核母线、驱动、短路耐受、损耗及热设计。",
+      "sourceUrl": "https://www.wolfspeed.com/products/power/sic-mosfets/1200v-silicon-carbide-mosfets/c3m0075120k/",
+      "publicNote": "Match DC-link voltage, gate drive, dynamic losses and thermal limits to the switching stage."
+    },
+    {
+      "manufacturer": "Infineon",
+      "mpn": "IMW120R045M1XKSA1",
+      "applications": [],
+      "industries": [],
+      "basis": "原厂分别标Obsolete/Discontinued；虽曾支持功率转换，现保留一般目录和遗留BOM生命周期审查，不加入新设计应用筛选；不表示没有库存，也不批准任何替代。",
+      "sourceUrl": "https://www.infineon.com/part/IMW120R045M1",
+      "publicNote": "Retained for legacy-design lifecycle review; the manufacturer lists this device as obsolete or discontinued."
+    },
+    {
+      "manufacturer": "TDK",
+      "mpn": "B32716H8306K000",
+      "applications": [
+        "power-conversion",
+        "motor-drives"
+      ],
+      "industries": [
+        "energy",
+        "industrial"
+      ],
+      "basis": "TDK B3271H为DC-link薄膜电容，原厂数据与TI DAB参考BOM支持功率转换直流链路功能；驱动DC-link为条件选型，需核对额定电压随温度降额、纹波、寿命及引脚尺寸。不是谐振或安全电容通用替换。",
+      "sourceUrl": "https://www.ti.com/lit/pdf/TIDRZW1",
+      "publicNote": "Check DC-link voltage, temperature derating, ripple current, lifetime and mounting dimensions."
+    },
+    {
+      "manufacturer": "TDK",
+      "mpn": "B32716H1156K000",
+      "applications": [
+        "power-conversion",
+        "motor-drives"
+      ],
+      "industries": [
+        "energy",
+        "industrial"
+      ],
+      "basis": "TDK B3271H为DC-link薄膜电容，原厂数据与TI DAB参考BOM支持功率转换直流链路功能；驱动DC-link为条件选型，需核对额定电压随温度降额、纹波、寿命及引脚尺寸。不是谐振或安全电容通用替换。",
+      "sourceUrl": "https://www.ti.com/lit/pdf/TIDRZW1",
+      "publicNote": "Check DC-link voltage, temperature derating, ripple current, lifetime and mounting dimensions."
+    },
+    {
+      "manufacturer": "Texas Instruments",
+      "mpn": "AMC1306M05DWVR",
+      "applications": [
+        "power-conversion",
+        "motor-drives"
+      ],
+      "industries": [
+        "energy",
+        "industrial"
+      ],
+      "basis": "AMC1306M05为±50mV隔离delta-sigma调制器，需要外部数字滤波，原厂功率转换/驱动电流采样用途支持此功能标签；采样带宽、滤波延迟、共模与隔离需验证，二者非直接互换。",
+      "sourceUrl": "https://www.ti.com/product/AMC1306M05/part-details/AMC1306M05DWVR",
+      "publicNote": "Provide digital filtering and validate measurement bandwidth, latency and isolation for the current-control loop."
+    },
+    {
+      "manufacturer": "Texas Instruments",
+      "mpn": "UCC14141QDWNRQ1",
+      "applications": [
+        "power-conversion",
+        "motor-drives"
+      ],
+      "industries": [
+        "energy",
+        "industrial"
+      ],
+      "basis": "UCC14141为隔离栅极偏置电源，不是信号驱动器；匹配VDD/VEE、Qg、开关频率、保护时序、隔离工作电压和温度降额。应用为条件选型，不表示各系统BOM均使用。",
+      "sourceUrl": "https://www.ti.com/product/UCC14141-Q1/part-details/UCC14141QDWNRQ1",
+      "publicNote": "Size gate-bias power for gate charge, switching frequency and driver consumption, including temperature derating."
+    },
+    {
+      "manufacturer": "Texas Instruments",
+      "mpn": "UCC256404DDBR",
+      "applications": [
+        "server-power",
+        "power-conversion"
+      ],
+      "industries": [
+        "ai",
+        "energy"
+      ],
+      "basis": "UCC256404为LLC谐振半桥控制器，匹配服务器AC/DC电源及工业开关电源对应级的功能；server-power为架构推导，不是客户采用证据。不得套用双向DAB或任意图腾柱控制。",
+      "sourceUrl": "https://www.ti.com/product/UCC256404/part-details/UCC256404DDBR",
+      "publicNote": "For LLC resonant half-bridge supplies; verify resonant-tank design, operating range and protection."
+    }
+  ]
+}

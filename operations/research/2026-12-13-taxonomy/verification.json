@@ -1,0 +1,21 @@
+{
+  "errors": [],
+  "originals": 79,
+  "candidates": 51,
+  "relations": 54,
+  "categories": 6,
+  "types": 21,
+  "industries": {
+    "industrial": 28,
+    "energy": 20,
+    "ai": 3
+  },
+  "applications": {
+    "industrial-communication": 1,
+    "industrial-control": 18,
+    "power-conversion": 20,
+    "server-power": 3,
+    "motor-drives": 9
+  },
+  "taggedOriginals": 37
+}

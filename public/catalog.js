@@ -1,39 +1,76 @@
 const search = document.getElementById('lookup');
 if(search){
- const family=document.getElementById('family'),industry=document.getElementById('industry');
- const params=new URLSearchParams(location.search);
- let category=params.get('category')||'';
- industry.value=params.get('industry')||'';
- const sections=[...document.querySelectorAll('.product-group')], buttons=[...document.querySelectorAll('[data-cat]')];
- function apply(){
-  for(const section of sections){
-   let visible=false;
-   for(const card of section.querySelectorAll('.product-card')){
-    card.hidden=Boolean((category&&section.dataset.section!==category)||(family.value&&card.dataset.family!==family.value)||(industry.value&&!card.dataset.apps.split(' ').includes(industry.value))||!card.dataset.search.includes(search.value.trim().toLowerCase()));
-    if(!card.hidden)visible=true;
-   }
-   section.hidden=!visible;
-  }
-  for(const b of buttons)b.setAttribute('aria-pressed',String(b.dataset.cat===category));
-  document.getElementById('empty').hidden=sections.some(s=>!s.hidden);
-  const status=document.getElementById('lookup-status');
-  if(status) status.textContent=search.value.trim()
-    ? (sections.some(s=>!s.hidden) ? 'Matching components below.' : 'No matching components.')
-    : '';
+ const config=JSON.parse(document.getElementById('catalog-config').textContent);
+ const controls={type:document.getElementById('family'),industry:document.getElementById('industry'),application:document.getElementById('application')};
+ const lists={category:config.categories,type:config.types,industry:config.industries,application:config.applications};
+ const sections=[...document.querySelectorAll('.product-group')],buttons=[...document.querySelectorAll('[data-cat]')];
+ const cards=sections.flatMap(section=>[...section.querySelectorAll('.product-card')].map(element=>{
+  let candidates=[];try{candidates=JSON.parse(element.dataset.candidates||'[]')}catch{}
+  return {element,section,category:section.dataset.section,type:element.dataset.type,industry:(element.dataset.apps||'').split(/\s+/),application:(element.dataset.applications||'').split(/\s+/),search:(element.dataset.search||'').toLowerCase(),candidates:Array.isArray(candidates)?candidates:[]};
+ }));
+ const state={category:'',type:'',industry:'',application:'',q:''};
+ const find=(key,value)=>lists[key].find(item=>item.id===value||item.label===value||(item.aliases||[]).includes(value));
+ function normalize(){
+  for(const key of Object.keys(lists))state[key]=find(key,state[key])?.id||'';
+  if(state.category&&state.type&&find('type',state.type).categoryId!==state.category)state.type='';
  }
- const searchForm=document.getElementById('component-search');
- if(searchForm) searchForm.addEventListener('submit',event=>{
-  event.preventDefault();
-  apply();
-  const target=sections.find(section=>!section.hidden)||document.getElementById('empty');
-  target.tabIndex=-1;
-  target.focus({preventScroll:true});
-  target.scrollIntoView({block:'start'});
- });
- for(const b of buttons)b.onclick=()=>{category=b.dataset.cat;family.value='';apply()};
- for(const f of [search,family,industry])f.addEventListener('input',apply);
- document.getElementById('clear').onclick=()=>{search.value=family.value=industry.value=category='';apply()};
- apply();
+ function readURL(){
+  const params=new URLSearchParams(location.search);
+  for(const key of ['category','industry','application','q'])state[key]=params.get(key)||'';
+  state.type=params.get('type')||params.get('family')||'';
+  // An old category can have split: preserve the more specific legacy family.
+  const legacyCategory=state.category&&!lists.category.some(item=>item.id===state.category);
+  const resolvedType=find('type',state.type),resolvedCategory=find('category',state.category);
+  if(resolvedType&&resolvedCategory&&(params.has('family')||legacyCategory)&&resolvedType.categoryId!==resolvedCategory.id)state.category=resolvedType.categoryId;
+  normalize();search.value=state.q;
+ }
+ function candidateMatches(card){const q=state.q.trim().toLowerCase();return q?card.candidates.filter(c=>String(c.mpn||'').toLowerCase().includes(q)):[];}
+ function matches(card,except=''){
+  return ['category','type','industry','application'].every(key=>key===except||!state[key]||(Array.isArray(card[key])?card[key].includes(state[key]):card[key]===state[key]))&&(!state.q.trim()||card.search.includes(state.q.trim().toLowerCase())||candidateMatches(card).length>0);
+ }
+ function syncURL(){
+  const url=new URL(location.href);for(const key of ['category','type','family','industry','application','q'])url.searchParams.delete(key);
+  for(const key of ['category','type','industry','application','q'])if(state[key])url.searchParams.set(key,state[key]);
+  if(url.href!==location.href)history.replaceState(null,'',url);
+ }
+ function render(){
+  normalize();
+  for(const [key,select] of Object.entries(controls)){
+   const all=document.createElement('option');all.value='';all.textContent=key==='type'?'All product types':key==='industry'?'All industries':'All applications';select.replaceChildren(all);
+   for(const item of lists[key].filter(item=>key!=='type'||!state.category||item.categoryId===state.category)){
+    const count=cards.filter(card=>matches(card,key)&&(Array.isArray(card[key])?card[key].includes(item.id):card[key]===item.id)).length;
+    const option=document.createElement('option');option.value=item.id;option.textContent=item.label+' ('+count+')';option.disabled=count===0&&state[key]!==item.id;select.append(option);
+   }select.value=state[key];
+  }
+  let count=0;
+  for(const card of cards){
+   const visible=matches(card);card.element.hidden=!visible;if(visible)count++;card.element.querySelector('.candidate-match')?.remove();
+   const candidates=visible?candidateMatches(card):[];
+   if(candidates.length){
+    const note=document.createElement('div');note.className='candidate-match';note.append('Related candidate: ');
+    candidates.forEach((candidate,index)=>{
+     if(index)note.append(', ');const label=[candidate.manufacturer,candidate.mpn].filter(Boolean).join(' ');
+     try{const url=new URL(candidate.url,location.href);if(url.origin!==location.origin||!url.pathname.split('/').pop().startsWith('candidate-'))throw new Error('Invalid candidate path');const anchor=document.createElement('a');anchor.href=url.pathname;anchor.textContent=label;note.append(anchor);}catch{note.append(label);}
+    });card.element.append(note);
+   }
+  }
+  for(const section of sections)section.hidden=![...section.querySelectorAll('.product-card')].some(card=>!card.hidden);
+  for(const button of buttons)button.setAttribute('aria-pressed',String(button.dataset.cat===state.category));
+  document.getElementById('empty').hidden=count>0;
+  document.getElementById('lookup-status').textContent=count+' original '+(count===1?'part':'parts')+(count?' found.':'. Try clearing a filter.');
+  const chips=document.getElementById('active-filters');chips.replaceChildren();
+  for(const key of ['category','type','industry','application','q']){
+   if(!state[key])continue;const label=key==='q'?'Search: '+state.q:find(key,state[key]).label;
+   const chip=document.createElement('button');chip.type='button';chip.className='filter-chip';chip.textContent=label+' ×';chip.setAttribute('aria-label','Clear '+label);
+   chip.addEventListener('click',()=>{state[key]='';if(key==='q')search.value='';render();});chips.append(chip);
+  }syncURL();
+ }
+ for(const button of buttons)button.addEventListener('click',()=>{state.category=button.dataset.cat;normalize();render();});
+ for(const [key,control] of Object.entries(controls))control.addEventListener('change',()=>{state[key]=control.value;render();});
+ search.addEventListener('input',()=>{state.q=search.value;render();});
+ document.getElementById('clear').addEventListener('click',()=>{for(const key of Object.keys(state))state[key]='';search.value='';render();});
+ document.getElementById('component-search').addEventListener('submit',event=>{event.preventDefault();state.q=search.value;render();const target=sections.find(section=>!section.hidden)||document.getElementById('empty');target.tabIndex=-1;target.focus({preventScroll:true});target.scrollIntoView({block:'start'});});
+ window.addEventListener('popstate',()=>{readURL();render();});readURL();render();
 }
 
 document.addEventListener('click', event => {

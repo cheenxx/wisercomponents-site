@@ -234,3 +234,9 @@ footer .legal-row {padding-block: 14px 20px; border-top: 1px solid #8886;}
 
 .device-media{min-width:0}.source-caption{font-size:12px;line-height:1.5;color:var(--muted);margin:8px 0 0}.source-caption a{white-space:normal}.document-note{font-size:14px;color:var(--muted)}
 .device-hero .source-caption{font-size:12px;line-height:1.5} img[src*="tdk-b32716h-4pin-series"]{object-fit:scale-down}
+
+/* Catalog taxonomy and application filters */
+.browse label{display:block;margin-top:18px}.browse select{width:100%;max-width:100%}.filter-help,.application-note,.catalog-scope{font-size:14px;line-height:1.55;color:var(--muted)}
+#active-filters{display:flex;flex-wrap:wrap;gap:8px;margin-block:12px}.filter-chip{font:inherit;font-size:13px;border:1px solid var(--line);border-radius:16px;padding:5px 10px;background:#f4f7f8;cursor:pointer}.candidate-match{padding:10px 14px;border-top:1px solid var(--line);font-size:13px;overflow-wrap:anywhere}.application-tags{display:flex;flex-wrap:wrap;gap:6px}
+
+.browse .clear-filters{display:block;margin-top:16px}.filter-chip:focus-visible,.clear-filters:focus-visible{outline:2px solid #2563eb;outline-offset:3px}
