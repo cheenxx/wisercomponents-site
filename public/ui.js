@@ -30,8 +30,10 @@ if (submission) {
         method: 'POST', headers: {'Content-Type':'application/json'},
         body: JSON.stringify({...values, type: submission.id, id})
       });
-      if (!response.ok || (await response.json()).ok !== true) throw new Error('Submission failed');
-      status.textContent = 'Thank you. Your enquiry has been submitted to our sales team.';
+      const result=await response.json();
+      if (!response.ok || result.ok !== true) throw new Error('Submission failed');
+      status.textContent = 'Thank you. Reference: '+result.reference+'. We reply within one business day (GMT+8, Mon–Fri). Line down? WhatsApp +86 137 02312171. Please keep this reference.';
+      if(submission.id==='request')window.dispatchEvent(new Event('rfq-success'));
       submission.reset();
       lastPayload = undefined;
     } catch {
