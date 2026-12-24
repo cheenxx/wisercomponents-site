@@ -1,0 +1,589 @@
+[
+  {
+    "mpn": "UCC28070PWR",
+    "mfr": "Texas Instruments",
+    "name": "Two-phase interleaved CCM PFC controller",
+    "summary": "Two-phase interleaved CCM; 30–300 kHz; 20-pin TSSOP (PW)",
+    "description": "Interleaved boost PFC control for AC/DC power shelves, UPS and industrial power supplies.",
+    "categoryId": "power-management",
+    "typeId": "pfc-controllers",
+    "typeLabel": "PFC controllers",
+    "params": [
+      [
+        "Control",
+        "Two-phase interleaved CCM"
+      ],
+      [
+        "Switching frequency",
+        "30–300 kHz"
+      ],
+      [
+        "Package",
+        "20-pin TSSOP (PW)"
+      ],
+      [
+        "Operating temperature",
+        "−40 to +125 °C"
+      ]
+    ],
+    "url": "https://www.ti.com/product/UCC28070/part-details/UCC28070PWR",
+    "datasheet": "https://www.ti.com/lit/ds/symlink/ucc28070.pdf",
+    "imageSource": "https://dam.ti.com/transform/29d73fe1-3128-4679-8284-c2babb4911a9/pw0020a-png",
+    "industries": [
+      "ai",
+      "energy",
+      "lighting"
+    ],
+    "applications": [
+      "server-power",
+      "power-conversion",
+      "led-power"
+    ],
+    "limits": "Requires external switches, magnetics, sensing and protection. Verify topology, power rating and control-loop design; not a complete power stage.",
+    "image": "images/alignment/ucc28070.webp",
+    "imageCaption": "Texas Instruments package rendering for this ordering-code package; not a photograph of supplied stock.",
+    "page": "original-texas-instruments-ucc28070pwr.html"
+  },
+  {
+    "mpn": "LM5069MM-2/NOPB",
+    "mfr": "Texas Instruments",
+    "name": "9–80 V hot-swap controller",
+    "summary": "9–80 V; Automatic restart; 10-pin VSSOP (DGS)",
+    "description": "Inrush, current and external MOSFET power limiting for DC distribution and removable power boards.",
+    "categoryId": "power-management",
+    "typeId": "hot-swap-controllers",
+    "typeLabel": "Hot-swap controllers",
+    "params": [
+      [
+        "Input voltage",
+        "9–80 V"
+      ],
+      [
+        "Fault response",
+        "Automatic restart"
+      ],
+      [
+        "Package",
+        "10-pin VSSOP (DGS)"
+      ],
+      [
+        "Operating temperature",
+        "−40 to +125 °C"
+      ]
+    ],
+    "url": "https://www.ti.com/product/LM5069/part-details/LM5069MM-2/NOPB",
+    "datasheet": "https://www.ti.com/lit/ds/symlink/lm5069.pdf",
+    "imageSource": "https://dam.ti.com/transform/fa3b7f77-969d-4cbf-a0b9-79e52577ec9a/dgs0010a-png",
+    "industries": [
+      "ai",
+      "energy",
+      "industrial"
+    ],
+    "applications": [
+      "server-power",
+      "power-conversion",
+      "industrial-control"
+    ],
+    "limits": "External pass-MOSFET SOA, transient clamping, retry timing and thermal design must be verified. Not a battery charger, battery protector or mains PDU switch.",
+    "image": "images/alignment/lm5069.webp",
+    "imageCaption": "Texas Instruments package rendering for this ordering-code package; not a photograph of supplied stock.",
+    "page": "original-texas-instruments-lm5069mm-2-nopb.html"
+  },
+  {
+    "mpn": "INA240A1PWR",
+    "mfr": "Texas Instruments",
+    "name": "PWM-rejecting current-sense amplifier",
+    "summary": "−4 to +80 V; 20 V/V; 2.7–5.5 V",
+    "description": "Bidirectional shunt-current sensing for motor drives, industrial power conversion and low-voltage power distribution.",
+    "categoryId": "analog-interface",
+    "typeId": "current-sense-amplifiers",
+    "typeLabel": "Current-sense amplifiers",
+    "params": [
+      [
+        "Common-mode voltage",
+        "−4 to +80 V"
+      ],
+      [
+        "Gain",
+        "20 V/V"
+      ],
+      [
+        "Supply voltage",
+        "2.7–5.5 V"
+      ],
+      [
+        "Package",
+        "8-pin TSSOP (PW)"
+      ],
+      [
+        "Operating temperature",
+        "−40 to +125 °C"
+      ]
+    ],
+    "url": "https://www.ti.com/product/INA240/part-details/INA240A1PWR",
+    "datasheet": "https://www.ti.com/lit/ds/symlink/ina240.pdf",
+    "imageSource": "https://dam.ti.com/transform/7b4db786-ef04-4e18-8b54-54531d9a31d9/pw0008a-png",
+    "industries": [
+      "ai",
+      "energy",
+      "industrial",
+      "metering"
+    ],
+    "applications": [
+      "server-power",
+      "power-conversion",
+      "industrial-control",
+      "protection-metering"
+    ],
+    "limits": "Non-isolated amplifier. Check shunt dissipation, bandwidth, output swing and safety isolation at system level.",
+    "image": "images/alignment/ina240.webp",
+    "imageCaption": "Texas Instruments package rendering for this ordering-code package; not a photograph of supplied stock.",
+    "page": "original-texas-instruments-ina240a1pwr.html"
+  },
+  {
+    "mpn": "ADS131M04IPWR",
+    "mfr": "Texas Instruments",
+    "name": "Four-channel simultaneous-sampling ADC",
+    "summary": "4 simultaneous differential inputs; 24 bit; 64 kSPS",
+    "description": "24-bit delta-sigma conversion with energy-measurement features for meters, power monitors and industrial instrumentation.",
+    "categoryId": "analog-interface",
+    "typeId": "precision-adcs",
+    "typeLabel": "Precision ADCs",
+    "params": [
+      [
+        "Channels",
+        "4 simultaneous differential inputs"
+      ],
+      [
+        "Resolution",
+        "24 bit"
+      ],
+      [
+        "Maximum data rate",
+        "64 kSPS"
+      ],
+      [
+        "Analog / digital supply",
+        "2.7–3.6 V"
+      ],
+      [
+        "Package",
+        "20-pin TSSOP (PW)"
+      ],
+      [
+        "Operating temperature",
+        "−40 to +125 °C"
+      ]
+    ],
+    "url": "https://www.ti.com/product/ADS131M04/part-details/ADS131M04IPWR",
+    "datasheet": "https://www.ti.com/lit/ds/symlink/ads131m04.pdf",
+    "imageSource": "https://dam.ti.com/transform/29d73fe1-3128-4679-8284-c2babb4911a9/pw0020a-png",
+    "industries": [
+      "industrial",
+      "metering",
+      "ai"
+    ],
+    "applications": [
+      "industrial-control",
+      "protection-metering",
+      "server-power"
+    ],
+    "limits": "ADC does not provide galvanic isolation or certify meter accuracy. Verify sensors, reference, phase calibration, firmware and protection requirements.",
+    "image": "images/alignment/ads131m04.webp",
+    "imageCaption": "Texas Instruments package rendering for this ordering-code package; not a photograph of supplied stock.",
+    "page": "original-texas-instruments-ads131m04ipwr.html"
+  },
+  {
+    "mpn": "TPS92512DGQR",
+    "mfr": "Texas Instruments",
+    "name": "42 V buck LED driver",
+    "summary": "4.5–42 V; Up to 2.5 A; 100 kHz–2 MHz",
+    "description": "2.5 A step-down LED current regulation with analog current setting and PWM dimming.",
+    "categoryId": "power-management",
+    "typeId": "led-drivers",
+    "typeLabel": "LED drivers",
+    "params": [
+      [
+        "Input voltage",
+        "4.5–42 V"
+      ],
+      [
+        "Output current",
+        "Up to 2.5 A"
+      ],
+      [
+        "Switching frequency",
+        "100 kHz–2 MHz"
+      ],
+      [
+        "Package",
+        "10-pin HVSSOP PowerPAD (DGQ)"
+      ],
+      [
+        "Operating temperature",
+        "−40 to +125 °C"
+      ]
+    ],
+    "url": "https://www.ti.com/product/TPS92512/part-details/TPS92512DGQR",
+    "datasheet": "https://www.ti.com/lit/ds/symlink/tps92512.pdf",
+    "imageSource": "https://dam.ti.com/transform/231096d9-1fba-4848-9e35-410b497c5068/dgq0010d-png",
+    "industries": [
+      "lighting",
+      "industrial"
+    ],
+    "applications": [
+      "led-power",
+      "industrial-control"
+    ],
+    "limits": "Non-isolated DC buck stage; not a direct mains driver. Verify LED string headroom, inductor, thermal performance and dimming compatibility.",
+    "image": "images/alignment/tps92512.webp",
+    "imageCaption": "Texas Instruments package rendering for this ordering-code package; not a photograph of supplied stock.",
+    "page": "original-texas-instruments-tps92512dgqr.html"
+  },
+  {
+    "mpn": "UCC28740D",
+    "mfr": "Texas Instruments",
+    "name": "Optocoupled CV/CC flyback controller",
+    "summary": "CV / CC; 700 V; 100 kHz",
+    "description": "Flyback control with optocoupled constant-voltage feedback and primary-side constant-current regulation for auxiliary power.",
+    "categoryId": "power-management",
+    "typeId": "flyback-controllers",
+    "typeLabel": "Flyback controllers",
+    "params": [
+      [
+        "Regulation",
+        "CV / CC"
+      ],
+      [
+        "Startup switch rating",
+        "700 V"
+      ],
+      [
+        "Maximum switching frequency",
+        "100 kHz"
+      ],
+      [
+        "Package",
+        "7-pin SOIC (D)"
+      ],
+      [
+        "Operating temperature",
+        "−40 to +125 °C"
+      ]
+    ],
+    "url": "https://www.ti.com/product/UCC28740/part-details/UCC28740D",
+    "datasheet": "https://www.ti.com/lit/ds/symlink/ucc28740.pdf",
+    "imageSource": "https://dam.ti.com/transform/c094a638-e2d8-499d-b7a7-331831551cde/d0007a-png",
+    "industries": [
+      "energy",
+      "industrial",
+      "lighting",
+      "ai"
+    ],
+    "applications": [
+      "power-conversion",
+      "industrial-control",
+      "led-power",
+      "server-power"
+    ],
+    "limits": "700 V is the internal startup-switch rating, not a guaranteed input-voltage rating. External transformer, MOSFET, isolation and safety design are required.",
+    "image": "images/alignment/ucc28740.webp",
+    "imageCaption": "Texas Instruments package rendering for this ordering-code package; not a photograph of supplied stock.",
+    "page": "original-texas-instruments-ucc28740d.html"
+  },
+  {
+    "mpn": "W25Q256JVFIQ",
+    "mfr": "Winbond",
+    "name": "256 Mbit Quad-SPI NOR flash",
+    "summary": "256 Mbit (32 MB); 2.7–3.6 V; Standard / Dual / Quad SPI",
+    "description": "Standard, Dual and Quad SPI serial NOR. Two package choices support different PCB layouts; this is not Octal SPI memory.",
+    "categoryId": "embedded-memory",
+    "typeId": "spi-nor-flash",
+    "typeLabel": "SPI NOR flash",
+    "params": [
+      [
+        "Density",
+        "256 Mbit (32 MB)"
+      ],
+      [
+        "Supply voltage",
+        "2.7–3.6 V"
+      ],
+      [
+        "Interface",
+        "Standard / Dual / Quad SPI"
+      ],
+      [
+        "Clock frequency",
+        "Up to 133 MHz"
+      ],
+      [
+        "Package",
+        "16-pin SOIC, 300 mil"
+      ],
+      [
+        "Operating temperature",
+        "−40 to +85 °C"
+      ]
+    ],
+    "url": "https://www.winbond.com/hq/product/code-storage-flash-memory/serial-nor-flash/?__locale=en&partNo=W25Q256JV",
+    "datasheet": "https://www.mouser.com/datasheet/2/949/w25q256jv_spi_revg_08032017-1489574.pdf",
+    "imageSource": "https://www.mouser.com/datasheet/2/949/w25q256jv_spi_revg_08032017-1489574.pdf#page=87",
+    "industries": [
+      "industrial",
+      "energy",
+      "metering"
+    ],
+    "applications": [
+      "industrial-control",
+      "power-conversion",
+      "protection-metering"
+    ],
+    "limits": "Package variants are not footprint-compatible. Verify 4-byte addressing, boot-ROM support, instruction set and QE behavior; IQ has QE fixed to 1. Not an Octal-SPI part, automotive qualification or guaranteed replacement for 64 Mbit devices. Evidence: Winbond Rev. G, 2017-08-03, printed pages 89–90.",
+    "image": "images/alignment/w25q256jvfiq.webp",
+    "imageCaption": "Winbond manufacturer package drawing, Rev. G, printed page 86. Diagram only; use the linked data sheet for dimensions.",
+    "page": "original-winbond-w25q256jvfiq.html"
+  },
+  {
+    "mpn": "W25Q256JVEIQ",
+    "mfr": "Winbond",
+    "name": "256 Mbit Quad-SPI NOR flash",
+    "summary": "256 Mbit (32 MB); 2.7–3.6 V; Standard / Dual / Quad SPI",
+    "description": "Standard, Dual and Quad SPI serial NOR. Two package choices support different PCB layouts; this is not Octal SPI memory.",
+    "categoryId": "embedded-memory",
+    "typeId": "spi-nor-flash",
+    "typeLabel": "SPI NOR flash",
+    "params": [
+      [
+        "Density",
+        "256 Mbit (32 MB)"
+      ],
+      [
+        "Supply voltage",
+        "2.7–3.6 V"
+      ],
+      [
+        "Interface",
+        "Standard / Dual / Quad SPI"
+      ],
+      [
+        "Clock frequency",
+        "Up to 133 MHz"
+      ],
+      [
+        "Package",
+        "8-pad WSON, 8 × 6 mm"
+      ],
+      [
+        "Operating temperature",
+        "−40 to +85 °C"
+      ]
+    ],
+    "url": "https://www.winbond.com/hq/product/code-storage-flash-memory/serial-nor-flash/?__locale=en&partNo=W25Q256JV",
+    "datasheet": "https://www.mouser.com/datasheet/2/949/w25q256jv_spi_revg_08032017-1489574.pdf",
+    "imageSource": "https://www.mouser.com/datasheet/2/949/w25q256jv_spi_revg_08032017-1489574.pdf#page=86",
+    "industries": [
+      "industrial",
+      "energy",
+      "metering"
+    ],
+    "applications": [
+      "industrial-control",
+      "power-conversion",
+      "protection-metering"
+    ],
+    "limits": "Package variants are not footprint-compatible. Verify 4-byte addressing, boot-ROM support, instruction set and QE behavior; IQ has QE fixed to 1. Not an Octal-SPI part, automotive qualification or guaranteed replacement for 64 Mbit devices. Evidence: Winbond Rev. G, 2017-08-03, printed pages 89–90.",
+    "image": "images/alignment/w25q256jveiq.webp",
+    "imageCaption": "Winbond manufacturer package drawing, Rev. G, printed page 85. Diagram only; use the linked data sheet for dimensions.",
+    "page": "original-winbond-w25q256jveiq.html"
+  },
+  {
+    "mpn": "TCJD107M025R0040E",
+    "mfr": "KYOCERA AVX",
+    "name": "100 µF 25 V polymer tantalum capacitor",
+    "summary": "100 µF; ±20%; 25 V",
+    "description": "TCJ series, D case, 100 µF ±20%, 25 V rated, 40 mΩ maximum ESR at 100 kHz. The R packaging code specifies a lead-free 7-inch reel.",
+    "categoryId": "capacitors",
+    "typeId": "polymer-tantalum-capacitors",
+    "typeLabel": "Polymer tantalum capacitors",
+    "params": [
+      [
+        "Capacitance",
+        "100 µF"
+      ],
+      [
+        "Tolerance",
+        "±20%"
+      ],
+      [
+        "Rated voltage",
+        "25 V"
+      ],
+      [
+        "Maximum ESR",
+        "40 mΩ at 100 kHz"
+      ],
+      [
+        "Case",
+        "D / 7343-31"
+      ],
+      [
+        "Nominal body size",
+        "7.3 × 4.3 × 2.9 mm"
+      ],
+      [
+        "Maximum operating temperature",
+        "125 °C; apply voltage and ripple derating"
+      ]
+    ],
+    "url": "https://datasheets.kyocera-avx.com/TCJ.pdf",
+    "datasheet": "https://datasheets.kyocera-avx.com/TCJ.pdf",
+    "imageSource": "https://datasheets.kyocera-avx.com/TCJ.pdf",
+    "industries": [
+      "ai",
+      "energy",
+      "industrial",
+      "metering"
+    ],
+    "applications": [
+      "server-power",
+      "power-conversion",
+      "industrial-control",
+      "protection-metering"
+    ],
+    "limits": "Polarized component. Not suitable directly across 48/54 V rails. Verify surge, DC voltage and temperature derating, ripple current, humidity and regulator stability. Not a drop-in replacement for MnO₂ tantalum. Evidence: TDS-PTNO-0027 Rev.19, PDF pages 1 and 7.",
+    "image": "images/alignment/tcj-series.webp",
+    "imageCaption": "KYOCERA AVX TCJ series package rendering from the manufacturer data sheet; marking is illustrative, not this exact ordering code.",
+    "page": "original-kyocera-avx-tcjd107m025r0040e.html"
+  },
+  {
+    "mpn": "22201C226MAT2A",
+    "mfr": "KYOCERA AVX",
+    "name": "22 µF 100 V X7R MLCC",
+    "summary": "22 µF; 100 V; ±20%",
+    "description": "General-purpose X7R multilayer ceramic capacitor in 2220 case. Standard plated nickel/tin terminations and 7-inch reel ordering option.",
+    "categoryId": "capacitors",
+    "typeId": "mlcc",
+    "typeLabel": "Multilayer ceramic capacitors (MLCC)",
+    "params": [
+      [
+        "Capacitance",
+        "22 µF"
+      ],
+      [
+        "Rated voltage",
+        "100 V"
+      ],
+      [
+        "Tolerance",
+        "±20%"
+      ],
+      [
+        "Dielectric",
+        "X7R"
+      ],
+      [
+        "Package",
+        "2220"
+      ],
+      [
+        "Nominal length × width",
+        "5.70 × 5.00 mm"
+      ],
+      [
+        "Thickness",
+        "3.30 mm maximum"
+      ],
+      [
+        "Dielectric temperature range",
+        "−55 to +125 °C"
+      ]
+    ],
+    "url": "https://datasheets.kyocera-avx.com/X7RDielectric.pdf",
+    "datasheet": "https://datasheets.kyocera-avx.com/X7RDielectric.pdf",
+    "imageSource": "https://datasheets.kyocera-avx.com/X7RDielectric.pdf",
+    "industries": [
+      "ai",
+      "energy",
+      "industrial",
+      "metering",
+      "lighting"
+    ],
+    "applications": [
+      "server-power",
+      "power-conversion",
+      "industrial-control",
+      "protection-metering",
+      "led-power"
+    ],
+    "limits": "Effective capacitance falls with DC bias; verify manufacturer bias curves, ripple, board flex, pad pattern and temperature. Nominal capacitance is not guaranteed operating capacitance. Not asserted to be server-qualified. Factory confirmation of exact termination/tolerance and availability is required. Evidence: TDS-SMDMLCC-0028 Rev.6, PDF p1 ordering key and p4 rating matrix.",
+    "image": "images/alignment/avx-x7r-series.webp",
+    "imageCaption": "KYOCERA AVX X7R MLCC series rendering; not to scale or a photograph of the exact ordering code.",
+    "page": "original-kyocera-avx-22201c226mat2a.html"
+  },
+  {
+    "mpn": "12105C106MAT2A",
+    "mfr": "KYOCERA AVX",
+    "name": "10 µF 50 V X7R MLCC",
+    "summary": "10 µF; 50 V; ±20%",
+    "description": "General-purpose X7R multilayer ceramic capacitor in 1210 case. Standard plated nickel/tin terminations and 7-inch reel ordering option.",
+    "categoryId": "capacitors",
+    "typeId": "mlcc",
+    "typeLabel": "Multilayer ceramic capacitors (MLCC)",
+    "params": [
+      [
+        "Capacitance",
+        "10 µF"
+      ],
+      [
+        "Rated voltage",
+        "50 V"
+      ],
+      [
+        "Tolerance",
+        "±20%"
+      ],
+      [
+        "Dielectric",
+        "X7R"
+      ],
+      [
+        "Package",
+        "1210"
+      ],
+      [
+        "Nominal length × width",
+        "3.30 × 2.50 mm"
+      ],
+      [
+        "Thickness",
+        "2.79 mm maximum"
+      ],
+      [
+        "Dielectric temperature range",
+        "−55 to +125 °C"
+      ]
+    ],
+    "url": "https://datasheets.kyocera-avx.com/X7RDielectric.pdf",
+    "datasheet": "https://datasheets.kyocera-avx.com/X7RDielectric.pdf",
+    "imageSource": "https://datasheets.kyocera-avx.com/X7RDielectric.pdf",
+    "industries": [
+      "ai",
+      "energy",
+      "industrial",
+      "metering",
+      "lighting"
+    ],
+    "applications": [
+      "server-power",
+      "power-conversion",
+      "industrial-control",
+      "protection-metering",
+      "led-power"
+    ],
+    "limits": "Effective capacitance falls with DC bias; verify manufacturer bias curves, ripple, board flex, pad pattern and temperature. Nominal capacitance is not guaranteed operating capacitance. Not asserted to be server-qualified. Factory confirmation of exact termination/tolerance and availability is required. Evidence: TDS-SMDMLCC-0028 Rev.6, PDF p1 ordering key and p4 rating matrix.",
+    "image": "images/alignment/avx-x7r-series.webp",
+    "imageCaption": "KYOCERA AVX X7R MLCC series rendering; not to scale or a photograph of the exact ordering code.",
+    "page": "original-kyocera-avx-12105c106mat2a.html"
+  }
+]

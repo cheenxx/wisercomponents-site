@@ -13,7 +13,7 @@ MARK = re.compile(r'<!-- search metadata -->.*?<!-- /search metadata -->', re.S)
 descriptions = {
     "index": "Source original electronic components for urgent OEM builds and compare Asian second sources by manufacturer part number, package and electrical specifications.",
     "components": "Search manufacturer part numbers for semiconductors, capacitors and protection devices. Review specifications, technical documents and Asian second-source candidates.",
-    "industries": "Explore component applications and second-source options for AI data centers, power electronics and industrial controls.",
+    "industries": "Explore power electronics, industrial automation, protection and metering, LED power, and the AI data center power chain.",
     "about": "Meet WiserComponents and explore manufacturers represented in our OEM component sourcing and second-source catalog.",
     "contact": "Contact the WiserComponents sourcing team about an urgent component requirement or a second-source review.",
     "rfq": "Request a component quotation using the full ordering code, required quantity, destination and delivery date.",

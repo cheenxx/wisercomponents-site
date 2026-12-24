@@ -1,0 +1,52 @@
+{
+  "UCC28070": {
+    "image": "images/alignment/ucc28070.webp",
+    "imageSource": "https://dam.ti.com/transform/29d73fe1-3128-4679-8284-c2babb4911a9/pw0020a-png",
+    "imageCaption": "Texas Instruments package rendering for this ordering-code package; not a photograph of supplied stock."
+  },
+  "LM5069": {
+    "image": "images/alignment/lm5069.webp",
+    "imageSource": "https://dam.ti.com/transform/fa3b7f77-969d-4cbf-a0b9-79e52577ec9a/dgs0010a-png",
+    "imageCaption": "Texas Instruments package rendering for this ordering-code package; not a photograph of supplied stock."
+  },
+  "INA240": {
+    "image": "images/alignment/ina240.webp",
+    "imageSource": "https://dam.ti.com/transform/7b4db786-ef04-4e18-8b54-54531d9a31d9/pw0008a-png",
+    "imageCaption": "Texas Instruments package rendering for this ordering-code package; not a photograph of supplied stock."
+  },
+  "ADS131M04": {
+    "image": "images/alignment/ads131m04.webp",
+    "imageSource": "https://dam.ti.com/transform/29d73fe1-3128-4679-8284-c2babb4911a9/pw0020a-png",
+    "imageCaption": "Texas Instruments package rendering for this ordering-code package; not a photograph of supplied stock."
+  },
+  "TPS92512": {
+    "image": "images/alignment/tps92512.webp",
+    "imageSource": "https://dam.ti.com/transform/231096d9-1fba-4848-9e35-410b497c5068/dgq0010d-png",
+    "imageCaption": "Texas Instruments package rendering for this ordering-code package; not a photograph of supplied stock."
+  },
+  "UCC28740": {
+    "image": "images/alignment/ucc28740.webp",
+    "imageSource": "https://dam.ti.com/transform/c094a638-e2d8-499d-b7a7-331831551cde/d0007a-png",
+    "imageCaption": "Texas Instruments package rendering for this ordering-code package; not a photograph of supplied stock."
+  },
+  "TCJ": {
+    "image": "images/alignment/tcj-series.webp",
+    "imageSource": "https://datasheets.kyocera-avx.com/TCJ.pdf",
+    "imageCaption": "KYOCERA AVX TCJ series package rendering from the manufacturer data sheet; marking is illustrative, not this exact ordering code."
+  },
+  "MLCC_AVX": {
+    "image": "images/alignment/avx-x7r-series.webp",
+    "imageSource": "https://datasheets.kyocera-avx.com/X7RDielectric.pdf",
+    "imageCaption": "KYOCERA AVX X7R MLCC series rendering; not to scale or a photograph of the exact ordering code."
+  },
+  "W25Q256JVEIQ": {
+    "image": "images/alignment/w25q256jveiq.webp",
+    "imageSource": "https://www.mouser.com/datasheet/2/949/w25q256jv_spi_revg_08032017-1489574.pdf#page=86",
+    "imageCaption": "Winbond manufacturer package drawing, Rev. G, printed page 85. Diagram only; use the linked data sheet for dimensions."
+  },
+  "W25Q256JVFIQ": {
+    "image": "images/alignment/w25q256jvfiq.webp",
+    "imageSource": "https://www.mouser.com/datasheet/2/949/w25q256jv_spi_revg_08032017-1489574.pdf#page=87",
+    "imageCaption": "Winbond manufacturer package drawing, Rev. G, printed page 86. Diagram only; use the linked data sheet for dimensions."
+  }
+}
