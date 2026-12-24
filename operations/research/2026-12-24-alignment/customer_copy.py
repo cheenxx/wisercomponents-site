@@ -63,6 +63,10 @@ def apply_cleanup():
   if h1 in limits:
    for el in tree.xpath('//*[@id="overview"]//p[@class="application-note"]'):replace(el,limits[h1]);modified=True
   if path.name=='index.html':
+   for el in tree.xpath('//section[@class="hero"]//p[@class="lead"]'):
+    if el.text_content().startswith('WiserComponents helps overseas OEMs source hard-to-find'):
+     replace(el,'Find original parts for urgent builds and compare Asian second sources for your production BOM.');modified=True
+   for el in tree.xpath('//*[@id="stock-scope"]'):el.getparent().remove(el);modified=True
    for el in tree.xpath('//*[@id="supply-watch"]//small'):
     if 'checked' in el.text_content():replace(el,'Support for existing equipment and production BOMs');modified=True
    for el in tree.xpath('//*[@id="watch-link"]/a'):replace(el,'Explore sourcing support for hard-to-find and end-of-life components →');modified=True
