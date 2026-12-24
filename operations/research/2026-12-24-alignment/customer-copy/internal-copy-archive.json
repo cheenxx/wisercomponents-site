@@ -1,0 +1,38 @@
+[
+  {
+    "page": "collection-stm32f103.html",
+    "text": "Sources: ST DS5319 Rev 18, March 2022, pp. 1, 10, 26, 101–107; GigaDevice GD32F103xx Rev 3.1, Dec 2024, pp. 7–8, 43–45, 58, 101–109; Geehy APM32F103x4x6x8 V1.4, June 2025, pp. 1, 5, 7–11, 43–44, 51–53. Page references are printed document pages. Reviewed 24 December 2026."
+  },
+  {
+    "page": "industry-energy.html",
+    "text": "Sourcing review, 24 Dec 2026: review exact power-stage and control references. Manufacturer references support function; a current MPN shortage has not been established. Sources and lifecycle notes."
+  },
+  {
+    "page": "industry-energy.html",
+    "text": "Sourcing review, 24 Dec 2026: review exact power-stage and control references. Manufacturer references support function; a current MPN shortage has not been established. Sources and lifecycle notes."
+  },
+  {
+    "page": "industry-energy.html",
+    "text": "Sourcing review, 24 Dec 2026: review exact power-stage and control references. Manufacturer references support function; a current MPN shortage has not been established. Sources and lifecycle notes."
+  },
+  {
+    "page": "industry-energy.html",
+    "text": "Sourcing review, 24 Dec 2026: review exact power-stage and control references. Manufacturer references support function; a current MPN shortage has not been established. Sources and lifecycle notes."
+  },
+  {
+    "page": "industry-energy.html",
+    "text": "Sourcing review, 24 Dec 2026: review exact power-stage and control references. Manufacturer references support function; a current MPN shortage has not been established. Sources and lifecycle notes."
+  },
+  {
+    "page": "industry-energy.html",
+    "text": "Sourcing review, 24 Dec 2026: review exact power-stage and control references. Manufacturer references support function; a current MPN shortage has not been established. Sources and lifecycle notes."
+  },
+  {
+    "page": "industry-industrial.html",
+    "text": "Sources: ST DS5319 Rev 18, March 2022, pp. 1, 10, 26, 101–107; GigaDevice GD32F103xx Rev 3.1, Dec 2024, pp. 7–8, 43–45, 58, 101–109; Geehy APM32F103x4x6x8 V1.4, June 2025, pp. 1, 5, 7–11, 43–44, 51–53. Page references are printed document pages. Reviewed 24 December 2026."
+  },
+  {
+    "page": "shortage-watch.html",
+    "text": "SOURCING NOTES / 24 DECEMBER 2026Power & industrial component sourcing watchSelective market pressure, exact-part checks and lifecycle sourcing.This watch separates dated industry reporting from manufacturer lifecycle facts and component-selection references. We do not publish stock guarantees or infer a global shortage from a distributor search result. Confirm current availability for the exact ordering code, destination and required date.MLCC: capacitance, voltage and case size matterReports distinguish high-capacitance and high-voltage parts from standard MLCCs. Check the exact capacitance, case, dielectric and voltage code. Our collection covers power and auxiliary-rail references, not a blanket AI-server qualification.Explore relevant component references →Industry sources: Sourceability (14 October 2026); TrendForce (18 August 2026). Sources reviewed 24 December 2026; reported category trends are not part-level commitments.Tantalum: distinguish the technologyMarket reporting identifies pressure on selected tantalum supply. This does not establish the same status for KYOCERA AVX, KEMET or Asian candidates. Compare MnO₂ and polymer parts by full code, ESR, ripple, surge and derating.Explore relevant component references →Industry sources: Fusion Worldwide, The Greensheet (22 December 2026). Sources reviewed 24 December 2026; reported category trends are not part-level commitments.Power switches and rectifiersSelected power-discrete supply and manufacturer routes warrant enquiry-specific checks. Device lifecycle and immediate stock are different questions. Separate legacy SiC requests from active-design references.Explore relevant component references →Industry sources: Sourceability (14 October 2026); Fusion Worldwide, The Greensheet (22 December 2026). Sources reviewed 24 December 2026; reported category trends are not part-level commitments.Power control and analog signal chainsPFC, LLC, gate drive and sensing ICs serve different power-stage functions. Industry reports describe selective pressure, not a shortage of every TI or analog part. Obtain exact-code sourcing evidence for the target region.Explore relevant component references →Industry sources: Sourceability (14 October 2026); Fusion Worldwide, The Greensheet (22 December 2026). Sources reviewed 24 December 2026; reported category trends are not part-level commitments.MCUs and serial NORMCU availability depends on family and ordering suffix. Higher-density serial NOR is a separate selection from existing 64 Mb devices. Newly listed 256 Mb Quad-SPI references are sourcing enquiries, not an Octal-SPI claim.Explore relevant component references →Industry sources: Sourceability (14 October 2026); Fusion Worldwide, The Greensheet (22 December 2026). Sources reviewed 24 December 2026; reported category trends are not part-level commitments.Protection, interfaces and general passivesTVS, RS-485 and general passive references support industrial and power boards. Their inclusion in the catalog establishes a component function, not a current shortage.Explore relevant component references →Industry sources: Sourceability (14 October 2026). Sources reviewed 24 December 2026; reported category trends are not part-level commitments.Lifecycle sourcing for existing designsC3M0030090K and IMW120R045M1XKSA1 remain legacy lifecycle references. The manufacturer status checks recorded on 13 December 2026 identify obsolete/discontinued status; this is not evidence of stock or a current last-time-buy window. For new enquiries, recheck the current notice and lot traceability.Manufacturer references: Wolfspeed; Infineon.800 V DC: an architecture topicHigher-voltage data center distribution changes converter topology, isolation, protection and switch-voltage requirements. Existing SiC, film-capacitor and control references cover selected functions; they are not a complete 800 V solution. GaN and 1500/1700 V power modules remain enquiry-led topics.Technical reading: Infineon: Scaling AI Data Center Power Delivery with Si, SiC and GaN (publication date not independently confirmed here; provided as architecture reading, not supply evidence).Explore the AI data center power chain →Need a specific part?Send an MPN and required build date for current stock, traceability and sourcing checks.Send a shortage list ↗"
+  }
+]
