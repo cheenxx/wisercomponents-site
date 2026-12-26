@@ -1,0 +1,53 @@
+[
+  {
+    "source": "sourceability",
+    "url": "https://sourceability.com/post/q3-2026-lead-time-report-highlights",
+    "observedAt": "2026-12-26T13:40:34.366Z",
+    "region": "US/global English website",
+    "currency": null,
+    "quantityTier": null,
+    "packSize": null,
+    "stock": null,
+    "leadTime": null,
+    "price": null,
+    "comparison": "No current comparable quote established",
+    "httpStatus": 200,
+    "finalUrl": "https://sourceability.com/post/q3-2026-lead-time-report-highlights",
+    "text": "Q3 2026 Electronics Lead Times | Sourceability Search for components Powered by Sourcengine Upload a BOM Powered by Quotengine Send a RFQ Powered by Quotengine Get data &amp; analytics Powered by Datalynq Company Company About us Leadership Partnerships Services Services Distribution QC + Logistics Tools Tools Sourcengine Quotengine Datalynq Franchise lines News Contact us Services  Distribution QC + Logistics Tools  Sourcengine Search for components Datalynq Get data + analytics Franchise Company News  Connect with us +1-888-952-9225 info@sourceability.com Celebrating 10 years of Sourceability! See what’s next → Upload a BOM Uncover Supply Risks Search for components Powered by Sourcengine Upload a BOM Powered by Quotengine Send a RFQ Powered by Quotengine Get data &amp; analytics Powered by Datalynq Services Services Distribution QC + Logistics Digital Tools Tools Sourcengine Datalynq Franchise Company Company Careers Events Certifications + memberships About us News Connect with ",
+    "access": "Page returned; numeric stock/quote not established"
+  },
+  {
+    "source": "fusion",
+    "url": "https://info.fusionww.com/blog/the-greensheet-december-2026",
+    "observedAt": "2026-12-26T13:40:34.387Z",
+    "region": "US/global English website",
+    "currency": null,
+    "quantityTier": null,
+    "packSize": null,
+    "stock": null,
+    "leadTime": null,
+    "price": null,
+    "comparison": "No current comparable quote established",
+    "httpStatus": 200,
+    "finalUrl": "https://info.fusionww.com/blog/the-greensheet-december-2026",
+    "text": "The Greensheet | December 2026 Part Search Contact EN DE FR KO CN JP TWITTER LINKEDIN FACEBOOK INSTAGRAM What We Do Solutions Products Line Card Fusion Advantage Locations Quality Certifications Process Facilities News + Insights Resources Company Mission, Vision, Values Leadership Careers Contact Search Part Search Contact EN DE FR KO CN JP Close Close SEARCH BY PART name, number or keyword Submit 12.22.2026 The Greensheet | December 2026 Andrew Czuczwa &nbsp; Key Takeaways Analog and MCU prices could rise in January . Texas Instruments, NXP, STMicroelectronics and Diodes reportedly plan to raise prices on select analog, microcontroller (MCU) and power management components in January 2027. Microchip and Monolithic Power Systems (MPS) have also signaled possible increases. Confirm whether current quotes cover orders scheduled to ship in the new year. Memory spot prices ease as contract prices hold firm. Large buyers are releasing excess DDR5 memory and SSD inventory into the open mark",
+    "access": "Page returned; numeric stock/quote not established"
+  },
+  {
+    "source": "trendforce",
+    "url": "https://www.trendforce.com/news/2026/08/18/news-mlcc-lead-times-diverge-as-high-end-products-stretch-to-5-10-months-on-ai-demand-tightness-may-extend-into-2027/",
+    "observedAt": "2026-12-26T13:40:34.396Z",
+    "region": "US/global English website",
+    "currency": null,
+    "quantityTier": null,
+    "packSize": null,
+    "stock": null,
+    "leadTime": null,
+    "price": null,
+    "comparison": "No current comparable quote established",
+    "httpStatus": 403,
+    "finalUrl": "https://www.trendforce.com/news/2026/08/18/news-mlcc-lead-times-diverge-as-high-end-products-stretch-to-5-10-months-on-ai-demand-tightness-may-extend-into-2027/",
+    "text": "403 Forbidden 403 Forbidden nginx",
+    "access": "Access denied/challenge"
+  }
+]

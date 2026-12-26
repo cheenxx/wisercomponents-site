@@ -1,0 +1,1002 @@
+{
+  "reviewedAt": "2026-12-26T13:46:33.754998+00:00",
+  "uniqueOriginalCount": 20,
+  "relationshipCount": 21,
+  "limitations": [
+    "No new manufacturer freshness check; no customer approval.",
+    "PDF extraction is not full visual/table verification. pypdf emitted font/duplicate dictionary warnings; uncertain values not used.",
+    "Six Murata/Fenghua relations have no dual-side local PDF review."
+  ],
+  "records": [
+    {
+      "caseId": "BSC010N04LSI__NCEP40T15AGU",
+      "originalMpn": "BSC010N04LSI",
+      "originalManufacturer": "Infineon",
+      "candidateMpn": "NCEP40T15AGU",
+      "candidateManufacturer": "NCE Power",
+      "originalDatasheetUrls": [
+        "https://wisercomponents.com/documents/C534280.pdf"
+      ],
+      "candidateDatasheetUrls": [
+        "https://wisercomponents.com/documents/C5119012.pdf"
+      ],
+      "sourceType": "existing local library; freshness not reconfirmed with manufacturer",
+      "newReviewFindings": [
+        "本次读取双方PDF第1页：原厂Rev2.4 (2019-09-27) 40V、RDS(on)max 1.05mΩ；候选V3.0 40V、RDS(on)typ 1.2mΩ@VGS10V。max与typ不能直接比较或判等效。",
+        "原厂TDSON-8 FL enlarged source interconnection；候选DFN5X6-8L。不能据5x6名义封装判断焊盘兼容。"
+      ],
+      "historicalFindings": [],
+      "checks": {
+        "pinout": "未完成全引脚/极性对应验证",
+        "packageDimensions": "未完成尺寸容差、端子几何与目标PCB焊盘验证",
+        "ratings": "仅上述明确列出的首页/历史值，其他额定值与测试条件待补",
+        "temperature": "仅上述明确列出温度，其余后缀及温度降额待补",
+        "dynamicCharacteristics": "未完成开关/模拟/数字时序、曲线与板级动态验证",
+        "certifications": "未取得精确订货号认证与目标应用适用证据",
+        "customerApplication": "无客户BOM、工况、样品测试或批准证据"
+      },
+      "caseState": "S0",
+      "customerApproval": "none",
+      "signedApproval": false,
+      "verdict": "candidate_only_not_approved",
+      "shortageStatus": "not_established_by_engineering_review",
+      "localPdfExtraction": [
+        {
+          "side": "original",
+          "url": "https://wisercomponents.com/documents/C534280.pdf",
+          "pageCount": 13,
+          "textFile": "C534280.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        },
+        {
+          "side": "candidate",
+          "url": "https://wisercomponents.com/documents/C5119012.pdf",
+          "pageCount": 6,
+          "textFile": "C5119012.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        }
+      ]
+    },
+    {
+      "caseId": "C3216X5R1V226MTJ00E__HGC1206R5226M350NSPJ",
+      "originalMpn": "C3216X5R1V226MTJ00E",
+      "originalManufacturer": "TDK",
+      "candidateMpn": "HGC1206R5226M350NSPJ",
+      "candidateManufacturer": "Chinocera",
+      "originalDatasheetUrls": [
+        "https://wisercomponents.com/documents/C342620.pdf"
+      ],
+      "candidateDatasheetUrls": [
+        "https://wisercomponents.com/documents/C22367834.pdf"
+      ],
+      "sourceType": "existing local library; freshness not reconfirmed with manufacturer",
+      "newReviewFindings": [
+        "本次读取原厂C342620为2018-10 TDK C系列通用MLCC目录，候选C22367834为遂宁宏明华瓷HC202002、2020-11-16通用系列承认书；不是双方本期完整订货号单料采购规格。候选文件客户许可栏空白，不能解释为客户批准。"
+      ],
+      "historicalFindings": [],
+      "checks": {
+        "pinout": "未完成全引脚/极性对应验证",
+        "packageDimensions": "未完成尺寸容差、端子几何与目标PCB焊盘验证",
+        "ratings": "仅上述明确列出的首页/历史值，其他额定值与测试条件待补",
+        "temperature": "仅上述明确列出温度，其余后缀及温度降额待补",
+        "dynamicCharacteristics": "未完成开关/模拟/数字时序、曲线与板级动态验证",
+        "certifications": "未取得精确订货号认证与目标应用适用证据",
+        "customerApplication": "无客户BOM、工况、样品测试或批准证据"
+      },
+      "caseState": "S0",
+      "customerApproval": "none",
+      "signedApproval": false,
+      "verdict": "candidate_only_not_approved",
+      "shortageStatus": "not_established_by_engineering_review",
+      "localPdfExtraction": [
+        {
+          "side": "original",
+          "url": "https://wisercomponents.com/documents/C342620.pdf",
+          "pageCount": 57,
+          "textFile": "C342620.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        },
+        {
+          "side": "candidate",
+          "url": "https://wisercomponents.com/documents/C22367834.pdf",
+          "pageCount": 22,
+          "textFile": "C22367834.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        }
+      ]
+    },
+    {
+      "caseId": "C3D10065A__GC3D10065A",
+      "originalMpn": "C3D10065A",
+      "originalManufacturer": "Wolfspeed",
+      "candidateMpn": "GC3D10065A",
+      "candidateManufacturer": "SUPSiC",
+      "originalDatasheetUrls": [
+        "https://www.wolfspeed.com/products/power/sic-schottky-diodes/650v-silicon-carbide-schottky-diodes/c3d10065a/",
+        "https://wisercomponents.com/documents/C6802702.pdf"
+      ],
+      "candidateDatasheetUrls": [
+        "https://wisercomponents.com/documents/C7435068.pdf"
+      ],
+      "sourceType": "existing local library; freshness not reconfirmed with manufacturer",
+      "newReviewFindings": [
+        "本次读取原厂C6802702第1页为Wolfspeed Rev6 March2023；候选C7435068全文页脚为Copyright2015 Wuxi Gwok Semiconductor Co.,Ltd，型号GC3D10065A RevC12-2015。目录厂家SUPSiC与PDF署名冲突，未解决，不能作为SUPSiC候选合格证据。"
+      ],
+      "historicalFindings": [
+        "12-13报告已经记载此厂家/PDF归属冲突，本次重新确认，不算新发现或已修正。"
+      ],
+      "checks": {
+        "pinout": "未完成全引脚/极性对应验证",
+        "packageDimensions": "未完成尺寸容差、端子几何与目标PCB焊盘验证",
+        "ratings": "仅上述明确列出的首页/历史值，其他额定值与测试条件待补",
+        "temperature": "仅上述明确列出温度，其余后缀及温度降额待补",
+        "dynamicCharacteristics": "未完成开关/模拟/数字时序、曲线与板级动态验证",
+        "certifications": "未取得精确订货号认证与目标应用适用证据",
+        "customerApplication": "无客户BOM、工况、样品测试或批准证据"
+      },
+      "caseState": "S0",
+      "customerApproval": "none",
+      "signedApproval": false,
+      "verdict": "candidate_only_not_approved",
+      "shortageStatus": "not_established_by_engineering_review",
+      "localPdfExtraction": [
+        {
+          "side": "original",
+          "url": "https://wisercomponents.com/documents/C6802702.pdf",
+          "pageCount": 9,
+          "textFile": "C6802702.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        },
+        {
+          "side": "candidate",
+          "url": "https://wisercomponents.com/documents/C7435068.pdf",
+          "pageCount": 6,
+          "textFile": "C7435068.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        }
+      ]
+    },
+    {
+      "caseId": "GRM32CR72A105KA35L__1210B105K101ND",
+      "originalMpn": "GRM32CR72A105KA35L",
+      "originalManufacturer": "Murata Electronics",
+      "candidateMpn": "1210B105K101ND",
+      "candidateManufacturer": "FH (Guangdong Fenghua Advanced Tech)",
+      "originalDatasheetUrls": [
+        "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf"
+      ],
+      "candidateDatasheetUrls": [
+        "https://www.fhcomp.com/en/product_info/?prod_code=1210B105K101ND"
+      ],
+      "sourceType": "existing local library; freshness not reconfirmed with manufacturer",
+      "newReviewFindings": [
+        "原厂页面仅链接DigiKey托管系列PDF，本次未下载读取；候选页面仅链接Fenghua型号规格网页，未取得本地双方数据手册，不能标记已比对。",
+        "须逐订货码确认电介质、容量/容差、额定电压、尺寸及厚度、DC bias曲线、温度特性与可靠性；不能从名称推断参数全部相同。"
+      ],
+      "historicalFindings": [],
+      "checks": {
+        "pinout": "未完成全引脚/极性对应验证",
+        "packageDimensions": "未完成尺寸容差、端子几何与目标PCB焊盘验证",
+        "ratings": "仅上述明确列出的首页/历史值，其他额定值与测试条件待补",
+        "temperature": "仅上述明确列出温度，其余后缀及温度降额待补",
+        "dynamicCharacteristics": "未完成开关/模拟/数字时序、曲线与板级动态验证",
+        "certifications": "未取得精确订货号认证与目标应用适用证据",
+        "customerApplication": "无客户BOM、工况、样品测试或批准证据"
+      },
+      "caseState": "S0",
+      "customerApproval": "none",
+      "signedApproval": false,
+      "verdict": "candidate_only_not_approved",
+      "shortageStatus": "not_established_by_engineering_review",
+      "localPdfExtraction": [
+        {
+          "side": "original",
+          "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf",
+          "pageCount": null,
+          "textFile": null,
+          "status": "external_link_not_read"
+        }
+      ]
+    },
+    {
+      "caseId": "GRM32MR71H474KA01L__1210B474K500NT",
+      "originalMpn": "GRM32MR71H474KA01L",
+      "originalManufacturer": "Murata Electronics",
+      "candidateMpn": "1210B474K500NT",
+      "candidateManufacturer": "FH (Guangdong Fenghua Advanced Tech)",
+      "originalDatasheetUrls": [
+        "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf"
+      ],
+      "candidateDatasheetUrls": [
+        "https://www.fhcomp.com/en/product_info/?prod_code=1210B474K500NT"
+      ],
+      "sourceType": "existing local library; freshness not reconfirmed with manufacturer",
+      "newReviewFindings": [
+        "原厂页面仅链接DigiKey托管系列PDF，本次未下载读取；候选页面仅链接Fenghua型号规格网页，未取得本地双方数据手册，不能标记已比对。",
+        "须逐订货码确认电介质、容量/容差、额定电压、尺寸及厚度、DC bias曲线、温度特性与可靠性；不能从名称推断参数全部相同。"
+      ],
+      "historicalFindings": [],
+      "checks": {
+        "pinout": "未完成全引脚/极性对应验证",
+        "packageDimensions": "未完成尺寸容差、端子几何与目标PCB焊盘验证",
+        "ratings": "仅上述明确列出的首页/历史值，其他额定值与测试条件待补",
+        "temperature": "仅上述明确列出温度，其余后缀及温度降额待补",
+        "dynamicCharacteristics": "未完成开关/模拟/数字时序、曲线与板级动态验证",
+        "certifications": "未取得精确订货号认证与目标应用适用证据",
+        "customerApplication": "无客户BOM、工况、样品测试或批准证据"
+      },
+      "caseState": "S0",
+      "customerApproval": "none",
+      "signedApproval": false,
+      "verdict": "candidate_only_not_approved",
+      "shortageStatus": "not_established_by_engineering_review",
+      "localPdfExtraction": [
+        {
+          "side": "original",
+          "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf",
+          "pageCount": null,
+          "textFile": null,
+          "status": "external_link_not_read"
+        }
+      ]
+    },
+    {
+      "caseId": "GRM32MR72A474KA01L__AM10B474K101NT",
+      "originalMpn": "GRM32MR72A474KA01L",
+      "originalManufacturer": "Murata Electronics",
+      "candidateMpn": "AM10B474K101NT",
+      "candidateManufacturer": "FH (Guangdong Fenghua Advanced Tech)",
+      "originalDatasheetUrls": [
+        "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf"
+      ],
+      "candidateDatasheetUrls": [
+        "https://www.fhcomp.com/en/product_info/?prod_code=AM10B474K101NT"
+      ],
+      "sourceType": "existing local library; freshness not reconfirmed with manufacturer",
+      "newReviewFindings": [
+        "原厂页面仅链接DigiKey托管系列PDF，本次未下载读取；候选页面仅链接Fenghua型号规格网页，未取得本地双方数据手册，不能标记已比对。",
+        "须逐订货码确认电介质、容量/容差、额定电压、尺寸及厚度、DC bias曲线、温度特性与可靠性；不能从名称推断参数全部相同。"
+      ],
+      "historicalFindings": [],
+      "checks": {
+        "pinout": "未完成全引脚/极性对应验证",
+        "packageDimensions": "未完成尺寸容差、端子几何与目标PCB焊盘验证",
+        "ratings": "仅上述明确列出的首页/历史值，其他额定值与测试条件待补",
+        "temperature": "仅上述明确列出温度，其余后缀及温度降额待补",
+        "dynamicCharacteristics": "未完成开关/模拟/数字时序、曲线与板级动态验证",
+        "certifications": "未取得精确订货号认证与目标应用适用证据",
+        "customerApplication": "无客户BOM、工况、样品测试或批准证据"
+      },
+      "caseState": "S0",
+      "customerApproval": "none",
+      "signedApproval": false,
+      "verdict": "candidate_only_not_approved",
+      "shortageStatus": "not_established_by_engineering_review",
+      "localPdfExtraction": [
+        {
+          "side": "original",
+          "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf",
+          "pageCount": null,
+          "textFile": null,
+          "status": "external_link_not_read"
+        }
+      ]
+    },
+    {
+      "caseId": "GRM32NC81C226KE15L__1210B226K500NT",
+      "originalMpn": "GRM32NC81C226KE15L",
+      "originalManufacturer": "Murata Electronics",
+      "candidateMpn": "1210B226K500NT",
+      "candidateManufacturer": "FH (Guangdong Fenghua Advanced Tech)",
+      "originalDatasheetUrls": [
+        "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf"
+      ],
+      "candidateDatasheetUrls": [
+        "https://www.fhcomp.com/en/product_info/?prod_code=1210B226K500NT"
+      ],
+      "sourceType": "existing local library; freshness not reconfirmed with manufacturer",
+      "newReviewFindings": [
+        "原厂页面仅链接DigiKey托管系列PDF，本次未下载读取；候选页面仅链接Fenghua型号规格网页，未取得本地双方数据手册，不能标记已比对。",
+        "须逐订货码确认电介质、容量/容差、额定电压、尺寸及厚度、DC bias曲线、温度特性与可靠性；不能从名称推断参数全部相同。"
+      ],
+      "historicalFindings": [],
+      "checks": {
+        "pinout": "未完成全引脚/极性对应验证",
+        "packageDimensions": "未完成尺寸容差、端子几何与目标PCB焊盘验证",
+        "ratings": "仅上述明确列出的首页/历史值，其他额定值与测试条件待补",
+        "temperature": "仅上述明确列出温度，其余后缀及温度降额待补",
+        "dynamicCharacteristics": "未完成开关/模拟/数字时序、曲线与板级动态验证",
+        "certifications": "未取得精确订货号认证与目标应用适用证据",
+        "customerApplication": "无客户BOM、工况、样品测试或批准证据"
+      },
+      "caseState": "S0",
+      "customerApproval": "none",
+      "signedApproval": false,
+      "verdict": "candidate_only_not_approved",
+      "shortageStatus": "not_established_by_engineering_review",
+      "localPdfExtraction": [
+        {
+          "side": "original",
+          "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf",
+          "pageCount": null,
+          "textFile": null,
+          "status": "external_link_not_read"
+        }
+      ]
+    },
+    {
+      "caseId": "GRM32NC81C226ME15L__1210B226K500NT",
+      "originalMpn": "GRM32NC81C226ME15L",
+      "originalManufacturer": "Murata Electronics",
+      "candidateMpn": "1210B226K500NT",
+      "candidateManufacturer": "FH (Guangdong Fenghua Advanced Tech)",
+      "originalDatasheetUrls": [
+        "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf"
+      ],
+      "candidateDatasheetUrls": [
+        "https://www.fhcomp.com/en/product_info/?prod_code=1210B226K500NT"
+      ],
+      "sourceType": "existing local library; freshness not reconfirmed with manufacturer",
+      "newReviewFindings": [
+        "原厂页面仅链接DigiKey托管系列PDF，本次未下载读取；候选页面仅链接Fenghua型号规格网页，未取得本地双方数据手册，不能标记已比对。",
+        "须逐订货码确认电介质、容量/容差、额定电压、尺寸及厚度、DC bias曲线、温度特性与可靠性；不能从名称推断参数全部相同。"
+      ],
+      "historicalFindings": [],
+      "checks": {
+        "pinout": "未完成全引脚/极性对应验证",
+        "packageDimensions": "未完成尺寸容差、端子几何与目标PCB焊盘验证",
+        "ratings": "仅上述明确列出的首页/历史值，其他额定值与测试条件待补",
+        "temperature": "仅上述明确列出温度，其余后缀及温度降额待补",
+        "dynamicCharacteristics": "未完成开关/模拟/数字时序、曲线与板级动态验证",
+        "certifications": "未取得精确订货号认证与目标应用适用证据",
+        "customerApplication": "无客户BOM、工况、样品测试或批准证据"
+      },
+      "caseState": "S0",
+      "customerApproval": "none",
+      "signedApproval": false,
+      "verdict": "candidate_only_not_approved",
+      "shortageStatus": "not_established_by_engineering_review",
+      "localPdfExtraction": [
+        {
+          "side": "original",
+          "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf",
+          "pageCount": null,
+          "textFile": null,
+          "status": "external_link_not_read"
+        }
+      ]
+    },
+    {
+      "caseId": "GRM55ER72A475KA01L__2220B475K101NT",
+      "originalMpn": "GRM55ER72A475KA01L",
+      "originalManufacturer": "Murata Electronics",
+      "candidateMpn": "2220B475K101NT",
+      "candidateManufacturer": "FH (Guangdong Fenghua Advanced Tech)",
+      "originalDatasheetUrls": [
+        "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf"
+      ],
+      "candidateDatasheetUrls": [
+        "https://www.fhcomp.com/en/product_info/?prod_code=2220B475K101NT"
+      ],
+      "sourceType": "existing local library; freshness not reconfirmed with manufacturer",
+      "newReviewFindings": [
+        "原厂页面仅链接DigiKey托管系列PDF，本次未下载读取；候选页面仅链接Fenghua型号规格网页，未取得本地双方数据手册，不能标记已比对。",
+        "须逐订货码确认电介质、容量/容差、额定电压、尺寸及厚度、DC bias曲线、温度特性与可靠性；不能从名称推断参数全部相同。"
+      ],
+      "historicalFindings": [],
+      "checks": {
+        "pinout": "未完成全引脚/极性对应验证",
+        "packageDimensions": "未完成尺寸容差、端子几何与目标PCB焊盘验证",
+        "ratings": "仅上述明确列出的首页/历史值，其他额定值与测试条件待补",
+        "temperature": "仅上述明确列出温度，其余后缀及温度降额待补",
+        "dynamicCharacteristics": "未完成开关/模拟/数字时序、曲线与板级动态验证",
+        "certifications": "未取得精确订货号认证与目标应用适用证据",
+        "customerApplication": "无客户BOM、工况、样品测试或批准证据"
+      },
+      "caseState": "S0",
+      "customerApproval": "none",
+      "signedApproval": false,
+      "verdict": "candidate_only_not_approved",
+      "shortageStatus": "not_established_by_engineering_review",
+      "localPdfExtraction": [
+        {
+          "side": "original",
+          "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf",
+          "pageCount": null,
+          "textFile": null,
+          "status": "external_link_not_read"
+        }
+      ]
+    },
+    {
+      "caseId": "LM2596S-5.0-NOPB__LM2596S-5.0-UMW",
+      "originalMpn": "LM2596S-5.0/NOPB",
+      "originalManufacturer": "Texas Instruments",
+      "candidateMpn": "LM2596S-5.0(UMW)",
+      "candidateManufacturer": "UMW(Youtai Semiconductor Co., Ltd.)",
+      "originalDatasheetUrls": [
+        "https://wisercomponents.com/documents/C116713.pdf"
+      ],
+      "candidateDatasheetUrls": [
+        "https://wisercomponents.com/documents/C347421.pdf"
+      ],
+      "sourceType": "existing local library; freshness not reconfirmed with manufacturer",
+      "newReviewFindings": [
+        "本次读取UMW Jun2025 LM2596/LM2596HV系列首页，混列标准型与HV型（首页up to60V），不能把HV耐压套用目录候选LM2596S。原厂TI标准LM2596文档首页为最高40V、150kHz/3A；参数相似不构成电路稳定性与热兼容证明。",
+        "候选目录括号UMW不是完整原厂订货后缀；须确认标准/HV、固定5.0/ADJ、TO-263及包装订货编码。"
+      ],
+      "historicalFindings": [],
+      "checks": {
+        "pinout": "未完成全引脚/极性对应验证",
+        "packageDimensions": "未完成尺寸容差、端子几何与目标PCB焊盘验证",
+        "ratings": "仅上述明确列出的首页/历史值，其他额定值与测试条件待补",
+        "temperature": "仅上述明确列出温度，其余后缀及温度降额待补",
+        "dynamicCharacteristics": "未完成开关/模拟/数字时序、曲线与板级动态验证",
+        "certifications": "未取得精确订货号认证与目标应用适用证据",
+        "customerApplication": "无客户BOM、工况、样品测试或批准证据"
+      },
+      "caseState": "S0",
+      "customerApproval": "none",
+      "signedApproval": false,
+      "verdict": "candidate_only_not_approved",
+      "shortageStatus": "not_established_by_engineering_review",
+      "localPdfExtraction": [
+        {
+          "side": "original",
+          "url": "https://wisercomponents.com/documents/C116713.pdf",
+          "pageCount": 45,
+          "textFile": "C116713.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        },
+        {
+          "side": "candidate",
+          "url": "https://wisercomponents.com/documents/C347421.pdf",
+          "pageCount": 28,
+          "textFile": "C347421.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        }
+      ]
+    },
+    {
+      "caseId": "LM2596S-ADJ-NOPB__LM2596S-ADJ-UMW",
+      "originalMpn": "LM2596S-ADJ/NOPB",
+      "originalManufacturer": "Texas Instruments",
+      "candidateMpn": "LM2596S-ADJ(UMW)",
+      "candidateManufacturer": "UMW(Youtai Semiconductor Co., Ltd.)",
+      "originalDatasheetUrls": [
+        "https://wisercomponents.com/documents/C1355333.pdf"
+      ],
+      "candidateDatasheetUrls": [
+        "https://wisercomponents.com/documents/C347423.pdf"
+      ],
+      "sourceType": "existing local library; freshness not reconfirmed with manufacturer",
+      "newReviewFindings": [
+        "本次读取UMW Jun2025 LM2596/LM2596HV系列首页，混列标准型与HV型（首页up to60V），不能把HV耐压套用目录候选LM2596S。原厂TI标准LM2596文档首页为最高40V、150kHz/3A；参数相似不构成电路稳定性与热兼容证明。",
+        "候选目录括号UMW不是完整原厂订货后缀；须确认标准/HV、固定5.0/ADJ、TO-263及包装订货编码。"
+      ],
+      "historicalFindings": [],
+      "checks": {
+        "pinout": "未完成全引脚/极性对应验证",
+        "packageDimensions": "未完成尺寸容差、端子几何与目标PCB焊盘验证",
+        "ratings": "仅上述明确列出的首页/历史值，其他额定值与测试条件待补",
+        "temperature": "仅上述明确列出温度，其余后缀及温度降额待补",
+        "dynamicCharacteristics": "未完成开关/模拟/数字时序、曲线与板级动态验证",
+        "certifications": "未取得精确订货号认证与目标应用适用证据",
+        "customerApplication": "无客户BOM、工况、样品测试或批准证据"
+      },
+      "caseState": "S0",
+      "customerApproval": "none",
+      "signedApproval": false,
+      "verdict": "candidate_only_not_approved",
+      "shortageStatus": "not_established_by_engineering_review",
+      "localPdfExtraction": [
+        {
+          "side": "original",
+          "url": "https://wisercomponents.com/documents/C1355333.pdf",
+          "pageCount": 48,
+          "textFile": "C1355333.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        },
+        {
+          "side": "candidate",
+          "url": "https://wisercomponents.com/documents/C347423.pdf",
+          "pageCount": 28,
+          "textFile": "C347423.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        }
+      ]
+    },
+    {
+      "caseId": "MAX485ESA-T__MAX485ESA-UMW",
+      "originalMpn": "MAX485ESA+T",
+      "originalManufacturer": "Analog Devices Inc./Maxim Integrated",
+      "candidateMpn": "MAX485ESA(UMW)",
+      "candidateManufacturer": "UMW(Youtai Semiconductor Co., Ltd.)",
+      "originalDatasheetUrls": [
+        "https://www.analog.com/en/products/max485.html",
+        "https://wisercomponents.com/documents/C19738.pdf"
+      ],
+      "candidateDatasheetUrls": [
+        "https://wisercomponents.com/documents/C668206.pdf"
+      ],
+      "sourceType": "existing local library; freshness not reconfirmed with manufacturer",
+      "newReviewFindings": [
+        "本次读取候选C668206 Apr2025首页：UMW MAX485ESA、SOP8、5V、2.5Mbps，RO/RE/DE/DI为1/2/3/4、GND/A/B/VCC为5/6/7/8。候选第2页工作温度-40至105°C；原厂全文已抽取但未完成对应温度后缀、ESD、时序表逐项核对，不能判直替。"
+      ],
+      "historicalFindings": [],
+      "checks": {
+        "pinout": "未完成全引脚/极性对应验证",
+        "packageDimensions": "未完成尺寸容差、端子几何与目标PCB焊盘验证",
+        "ratings": "仅上述明确列出的首页/历史值，其他额定值与测试条件待补",
+        "temperature": "仅上述明确列出温度，其余后缀及温度降额待补",
+        "dynamicCharacteristics": "未完成开关/模拟/数字时序、曲线与板级动态验证",
+        "certifications": "未取得精确订货号认证与目标应用适用证据",
+        "customerApplication": "无客户BOM、工况、样品测试或批准证据"
+      },
+      "caseState": "S0",
+      "customerApproval": "none",
+      "signedApproval": false,
+      "verdict": "candidate_only_not_approved",
+      "shortageStatus": "not_established_by_engineering_review",
+      "localPdfExtraction": [
+        {
+          "side": "original",
+          "url": "https://wisercomponents.com/documents/C19738.pdf",
+          "pageCount": 17,
+          "textFile": "C19738.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        },
+        {
+          "side": "candidate",
+          "url": "https://wisercomponents.com/documents/C668206.pdf",
+          "pageCount": 9,
+          "textFile": "C668206.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        }
+      ]
+    },
+    {
+      "caseId": "OPA335AIDBVR__SGM8551XN5G-TR",
+      "originalMpn": "OPA335AIDBVR",
+      "originalManufacturer": "Texas Instruments",
+      "candidateMpn": "SGM8551XN5G/TR",
+      "candidateManufacturer": "SGMICRO",
+      "originalDatasheetUrls": [
+        "https://wisercomponents.com/documents/C364887.pdf"
+      ],
+      "candidateDatasheetUrls": [
+        "https://wisercomponents.com/documents/C83748.pdf"
+      ],
+      "sourceType": "existing local library; freshness not reconfirmed with manufacturer",
+      "newReviewFindings": [
+        "本次读取双方首页：TI OPA335 SBOS245D July2003为2.7–5.5V、5µV max失调、285µA静态电流；SGM8551XN Jan2013 RevA.4为2.5–5.5V、12µV typ@5V失调、465µA typ供电电流。typ与max不可等同比较，候选不能据零漂/封装标签推定相同精度或功耗。",
+        "双方标-40至125°C；仍需引脚、输入共模、输出摆幅、动态噪声、过载恢复及负载稳定性。"
+      ],
+      "historicalFindings": [],
+      "checks": {
+        "pinout": "未完成全引脚/极性对应验证",
+        "packageDimensions": "未完成尺寸容差、端子几何与目标PCB焊盘验证",
+        "ratings": "仅上述明确列出的首页/历史值，其他额定值与测试条件待补",
+        "temperature": "仅上述明确列出温度，其余后缀及温度降额待补",
+        "dynamicCharacteristics": "未完成开关/模拟/数字时序、曲线与板级动态验证",
+        "certifications": "未取得精确订货号认证与目标应用适用证据",
+        "customerApplication": "无客户BOM、工况、样品测试或批准证据"
+      },
+      "caseState": "S0",
+      "customerApproval": "none",
+      "signedApproval": false,
+      "verdict": "candidate_only_not_approved",
+      "shortageStatus": "not_established_by_engineering_review",
+      "localPdfExtraction": [
+        {
+          "side": "original",
+          "url": "https://wisercomponents.com/documents/C364887.pdf",
+          "pageCount": 36,
+          "textFile": "C364887.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        },
+        {
+          "side": "candidate",
+          "url": "https://wisercomponents.com/documents/C83748.pdf",
+          "pageCount": 12,
+          "textFile": "C83748.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        }
+      ]
+    },
+    {
+      "caseId": "SMBJ24A-13-F__SMBJ24A",
+      "originalMpn": "SMBJ24A-13-F",
+      "originalManufacturer": "Diodes Incorporated",
+      "candidateMpn": "SMBJ24A",
+      "candidateManufacturer": "Shandong Jingdao Microelectronics",
+      "originalDatasheetUrls": [
+        "https://wisercomponents.com/documents/C135060.pdf"
+      ],
+      "candidateDatasheetUrls": [
+        "https://wisercomponents.com/documents/C353373.pdf"
+      ],
+      "sourceType": "existing local library; freshness not reconfirmed with manufacturer",
+      "newReviewFindings": [
+        "本次双方本地PDF成功提取；原厂为Diodes系列文档，候选文档存在对应SMBJ24A或SMCJ33A行。但表格文本行列错位，尚未视觉核实VRWM/VBR/VC/IPPM的对应关系，不能安全写数值等效。",
+        "须核10/1000µs脉冲条件、单向极性、动态钳位、焊盘尺寸、温度、MSL及认证；同名和600W/1500W类别不足以判兼容。"
+      ],
+      "historicalFindings": [],
+      "checks": {
+        "pinout": "未完成全引脚/极性对应验证",
+        "packageDimensions": "未完成尺寸容差、端子几何与目标PCB焊盘验证",
+        "ratings": "仅上述明确列出的首页/历史值，其他额定值与测试条件待补",
+        "temperature": "仅上述明确列出温度，其余后缀及温度降额待补",
+        "dynamicCharacteristics": "未完成开关/模拟/数字时序、曲线与板级动态验证",
+        "certifications": "未取得精确订货号认证与目标应用适用证据",
+        "customerApplication": "无客户BOM、工况、样品测试或批准证据"
+      },
+      "caseState": "S0",
+      "customerApproval": "none",
+      "signedApproval": false,
+      "verdict": "candidate_only_not_approved",
+      "shortageStatus": "not_established_by_engineering_review",
+      "localPdfExtraction": [
+        {
+          "side": "original",
+          "url": "https://wisercomponents.com/documents/C135060.pdf",
+          "pageCount": 6,
+          "textFile": "C135060.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        },
+        {
+          "side": "candidate",
+          "url": "https://wisercomponents.com/documents/C353373.pdf",
+          "pageCount": 4,
+          "textFile": "C353373.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        }
+      ]
+    },
+    {
+      "caseId": "SMCJ33A-13-F__SMCJ33A",
+      "originalMpn": "SMCJ33A-13-F",
+      "originalManufacturer": "Diodes Incorporated",
+      "candidateMpn": "SMCJ33A",
+      "candidateManufacturer": "Shandong Jingdao Microelectronics",
+      "originalDatasheetUrls": [
+        "https://wisercomponents.com/documents/C135162.pdf"
+      ],
+      "candidateDatasheetUrls": [
+        "https://wisercomponents.com/documents/C438109.pdf"
+      ],
+      "sourceType": "existing local library; freshness not reconfirmed with manufacturer",
+      "newReviewFindings": [
+        "本次双方本地PDF成功提取；原厂为Diodes系列文档，候选文档存在对应SMBJ24A或SMCJ33A行。但表格文本行列错位，尚未视觉核实VRWM/VBR/VC/IPPM的对应关系，不能安全写数值等效。",
+        "须核10/1000µs脉冲条件、单向极性、动态钳位、焊盘尺寸、温度、MSL及认证；同名和600W/1500W类别不足以判兼容。"
+      ],
+      "historicalFindings": [],
+      "checks": {
+        "pinout": "未完成全引脚/极性对应验证",
+        "packageDimensions": "未完成尺寸容差、端子几何与目标PCB焊盘验证",
+        "ratings": "仅上述明确列出的首页/历史值，其他额定值与测试条件待补",
+        "temperature": "仅上述明确列出温度，其余后缀及温度降额待补",
+        "dynamicCharacteristics": "未完成开关/模拟/数字时序、曲线与板级动态验证",
+        "certifications": "未取得精确订货号认证与目标应用适用证据",
+        "customerApplication": "无客户BOM、工况、样品测试或批准证据"
+      },
+      "caseState": "S0",
+      "customerApproval": "none",
+      "signedApproval": false,
+      "verdict": "candidate_only_not_approved",
+      "shortageStatus": "not_established_by_engineering_review",
+      "localPdfExtraction": [
+        {
+          "side": "original",
+          "url": "https://wisercomponents.com/documents/C135162.pdf",
+          "pageCount": 6,
+          "textFile": "C135162.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        },
+        {
+          "side": "candidate",
+          "url": "https://wisercomponents.com/documents/C438109.pdf",
+          "pageCount": 4,
+          "textFile": "C438109.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        }
+      ]
+    },
+    {
+      "caseId": "STM32F103C8T6__APM32F103C8T6",
+      "originalMpn": "STM32F103C8T6",
+      "originalManufacturer": "STMicroelectronics",
+      "candidateMpn": "APM32F103C8T6",
+      "candidateManufacturer": "Geehy",
+      "originalDatasheetUrls": [
+        "https://wisercomponents.com/documents/C8734.pdf"
+      ],
+      "candidateDatasheetUrls": [
+        "https://wisercomponents.com/documents/C393540.pdf"
+      ],
+      "sourceType": "existing local library; freshness not reconfirmed with manufacturer",
+      "newReviewFindings": [
+        "本次双方本地PDF成功抽取文本；本次未重做全引脚/全部动态参数图表审核。复用12-24已有明确页码的工程审核，不能称本期新完成全项验证。"
+      ],
+      "historicalFindings": [
+        "12-24工程审核：C8T6 ST/GD/Geehy频率72/108/96MHz；VDD分别2.0–3.6/2.6–3.6/2.0–3.6V；GD OSC引脚GPIO复用与ST/Geehy有差别；GD32F103RBT6 SRAM应20KB已修正。"
+      ],
+      "checks": {
+        "pinout": "未完成全引脚/极性对应验证",
+        "packageDimensions": "未完成尺寸容差、端子几何与目标PCB焊盘验证",
+        "ratings": "仅上述明确列出的首页/历史值，其他额定值与测试条件待补",
+        "temperature": "仅上述明确列出温度，其余后缀及温度降额待补",
+        "dynamicCharacteristics": "未完成开关/模拟/数字时序、曲线与板级动态验证",
+        "certifications": "未取得精确订货号认证与目标应用适用证据",
+        "customerApplication": "无客户BOM、工况、样品测试或批准证据"
+      },
+      "caseState": "S0",
+      "customerApproval": "none",
+      "signedApproval": false,
+      "verdict": "candidate_only_not_approved",
+      "shortageStatus": "not_established_by_engineering_review",
+      "localPdfExtraction": [
+        {
+          "side": "original",
+          "url": "https://wisercomponents.com/documents/C8734.pdf",
+          "pageCount": 116,
+          "textFile": "C8734.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        },
+        {
+          "side": "candidate",
+          "url": "https://wisercomponents.com/documents/C393540.pdf",
+          "pageCount": 57,
+          "textFile": "C393540.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        }
+      ]
+    },
+    {
+      "caseId": "STM32F103C8T6__GD32F103C8T6",
+      "originalMpn": "STM32F103C8T6",
+      "originalManufacturer": "STMicroelectronics",
+      "candidateMpn": "GD32F103C8T6",
+      "candidateManufacturer": "GigaDevice Semicon Beijing",
+      "originalDatasheetUrls": [
+        "https://wisercomponents.com/documents/C8734.pdf"
+      ],
+      "candidateDatasheetUrls": [
+        "https://wisercomponents.com/documents/C77994.pdf"
+      ],
+      "sourceType": "existing local library; freshness not reconfirmed with manufacturer",
+      "newReviewFindings": [
+        "本次双方本地PDF成功抽取文本；本次未重做全引脚/全部动态参数图表审核。复用12-24已有明确页码的工程审核，不能称本期新完成全项验证。"
+      ],
+      "historicalFindings": [
+        "12-24工程审核：C8T6 ST/GD/Geehy频率72/108/96MHz；VDD分别2.0–3.6/2.6–3.6/2.0–3.6V；GD OSC引脚GPIO复用与ST/Geehy有差别；GD32F103RBT6 SRAM应20KB已修正。"
+      ],
+      "checks": {
+        "pinout": "未完成全引脚/极性对应验证",
+        "packageDimensions": "未完成尺寸容差、端子几何与目标PCB焊盘验证",
+        "ratings": "仅上述明确列出的首页/历史值，其他额定值与测试条件待补",
+        "temperature": "仅上述明确列出温度，其余后缀及温度降额待补",
+        "dynamicCharacteristics": "未完成开关/模拟/数字时序、曲线与板级动态验证",
+        "certifications": "未取得精确订货号认证与目标应用适用证据",
+        "customerApplication": "无客户BOM、工况、样品测试或批准证据"
+      },
+      "caseState": "S0",
+      "customerApproval": "none",
+      "signedApproval": false,
+      "verdict": "candidate_only_not_approved",
+      "shortageStatus": "not_established_by_engineering_review",
+      "localPdfExtraction": [
+        {
+          "side": "original",
+          "url": "https://wisercomponents.com/documents/C8734.pdf",
+          "pageCount": 116,
+          "textFile": "C8734.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        },
+        {
+          "side": "candidate",
+          "url": "https://wisercomponents.com/documents/C77994.pdf",
+          "pageCount": 112,
+          "textFile": "C77994.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        }
+      ]
+    },
+    {
+      "caseId": "STM32F103RBT6__GD32F103RBT6",
+      "originalMpn": "STM32F103RBT6",
+      "originalManufacturer": "STMicroelectronics",
+      "candidateMpn": "GD32F103RBT6",
+      "candidateManufacturer": "GigaDevice",
+      "originalDatasheetUrls": [
+        "https://wisercomponents.com/documents/C8735.pdf"
+      ],
+      "candidateDatasheetUrls": [
+        "https://wisercomponents.com/documents/C77963.pdf"
+      ],
+      "sourceType": "existing local library; freshness not reconfirmed with manufacturer",
+      "newReviewFindings": [
+        "本次双方本地PDF成功抽取文本；本次未重做全引脚/全部动态参数图表审核。复用12-24已有明确页码的工程审核，不能称本期新完成全项验证。"
+      ],
+      "historicalFindings": [
+        "12-24工程审核：C8T6 ST/GD/Geehy频率72/108/96MHz；VDD分别2.0–3.6/2.6–3.6/2.0–3.6V；GD OSC引脚GPIO复用与ST/Geehy有差别；GD32F103RBT6 SRAM应20KB已修正。"
+      ],
+      "checks": {
+        "pinout": "未完成全引脚/极性对应验证",
+        "packageDimensions": "未完成尺寸容差、端子几何与目标PCB焊盘验证",
+        "ratings": "仅上述明确列出的首页/历史值，其他额定值与测试条件待补",
+        "temperature": "仅上述明确列出温度，其余后缀及温度降额待补",
+        "dynamicCharacteristics": "未完成开关/模拟/数字时序、曲线与板级动态验证",
+        "certifications": "未取得精确订货号认证与目标应用适用证据",
+        "customerApplication": "无客户BOM、工况、样品测试或批准证据"
+      },
+      "caseState": "S0",
+      "customerApproval": "none",
+      "signedApproval": false,
+      "verdict": "candidate_only_not_approved",
+      "shortageStatus": "not_established_by_engineering_review",
+      "localPdfExtraction": [
+        {
+          "side": "original",
+          "url": "https://wisercomponents.com/documents/C8735.pdf",
+          "pageCount": 105,
+          "textFile": "C8735.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        },
+        {
+          "side": "candidate",
+          "url": "https://wisercomponents.com/documents/C77963.pdf",
+          "pageCount": 112,
+          "textFile": "C77963.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        }
+      ]
+    },
+    {
+      "caseId": "STM32F407VGT6__GD32F407VGT6",
+      "originalMpn": "STM32F407VGT6",
+      "originalManufacturer": "STMicroelectronics",
+      "candidateMpn": "GD32F407VGT6",
+      "candidateManufacturer": "GigaDevice",
+      "originalDatasheetUrls": [
+        "https://wisercomponents.com/documents/C12345.pdf"
+      ],
+      "candidateDatasheetUrls": [
+        "https://wisercomponents.com/documents/C115906.pdf"
+      ],
+      "sourceType": "existing local library; freshness not reconfirmed with manufacturer",
+      "newReviewFindings": [
+        "本次ST C12345（203页）、GD C115906（69页）已成功提取文本；读取GD首页确认GD32F407xx Cortex-M4系列，未完成VGT6订货后缀、全引脚、Flash/RAM映射、外设时序和勘误逐项核对。不能据同Cortex-M4、同名后缀认定固件/PCB兼容。"
+      ],
+      "historicalFindings": [],
+      "checks": {
+        "pinout": "未完成全引脚/极性对应验证",
+        "packageDimensions": "未完成尺寸容差、端子几何与目标PCB焊盘验证",
+        "ratings": "仅上述明确列出的首页/历史值，其他额定值与测试条件待补",
+        "temperature": "仅上述明确列出温度，其余后缀及温度降额待补",
+        "dynamicCharacteristics": "未完成开关/模拟/数字时序、曲线与板级动态验证",
+        "certifications": "未取得精确订货号认证与目标应用适用证据",
+        "customerApplication": "无客户BOM、工况、样品测试或批准证据"
+      },
+      "caseState": "S0",
+      "customerApproval": "none",
+      "signedApproval": false,
+      "verdict": "candidate_only_not_approved",
+      "shortageStatus": "not_established_by_engineering_review",
+      "localPdfExtraction": [
+        {
+          "side": "original",
+          "url": "https://wisercomponents.com/documents/C12345.pdf",
+          "pageCount": 203,
+          "textFile": "C12345.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        },
+        {
+          "side": "candidate",
+          "url": "https://wisercomponents.com/documents/C115906.pdf",
+          "pageCount": 69,
+          "textFile": "C115906.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        }
+      ]
+    },
+    {
+      "caseId": "TAJB226K016RNJ__CA45-B016K226T",
+      "originalMpn": "TAJB226K016RNJ",
+      "originalManufacturer": "AVX (KYOCERA AVX)",
+      "candidateMpn": "CA45-B016K226T",
+      "candidateManufacturer": "Hunan Xiangyee in S&T",
+      "originalDatasheetUrls": [
+        "https://wisercomponents.com/documents/C8020.pdf"
+      ],
+      "candidateDatasheetUrls": [
+        "https://wisercomponents.com/documents/C122226.pdf"
+      ],
+      "sourceType": "existing local library; freshness not reconfirmed with manufacturer",
+      "newReviewFindings": [
+        "本次双方本地PDF成功提取文本，现有案件L2为历史未签核结论，未进行新测试或新二审。"
+      ],
+      "historicalFindings": [
+        "既有案件：CA45-B016K226T连续电压按候选指引≤8V、滤波≤4.8V；最大高度2.20mm对原厂2.10mm；候选85°C以上应用降额指引缺失。测试计划不是测试结果。"
+      ],
+      "checks": {
+        "pinout": "未完成全引脚/极性对应验证",
+        "packageDimensions": "未完成尺寸容差、端子几何与目标PCB焊盘验证",
+        "ratings": "仅上述明确列出的首页/历史值，其他额定值与测试条件待补",
+        "temperature": "仅上述明确列出温度，其余后缀及温度降额待补",
+        "dynamicCharacteristics": "未完成开关/模拟/数字时序、曲线与板级动态验证",
+        "certifications": "未取得精确订货号认证与目标应用适用证据",
+        "customerApplication": "无客户BOM、工况、样品测试或批准证据"
+      },
+      "caseState": "S2",
+      "customerApproval": "none",
+      "signedApproval": false,
+      "verdict": "candidate_only_not_approved",
+      "shortageStatus": "not_established_by_engineering_review",
+      "localPdfExtraction": [
+        {
+          "side": "original",
+          "url": "https://wisercomponents.com/documents/C8020.pdf",
+          "pageCount": 7,
+          "textFile": "C8020.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        },
+        {
+          "side": "candidate",
+          "url": "https://wisercomponents.com/documents/C122226.pdf",
+          "pageCount": 12,
+          "textFile": "C122226.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        }
+      ]
+    },
+    {
+      "caseId": "TAJD476K025RNJ__CA45-D025K476T",
+      "originalMpn": "TAJD476K025RNJ",
+      "originalManufacturer": null,
+      "candidateMpn": "CA45-D025K476T",
+      "candidateManufacturer": "Hunan Xiangyee in S&T",
+      "originalDatasheetUrls": [
+        "https://wisercomponents.com/documents/C7228.pdf"
+      ],
+      "candidateDatasheetUrls": [
+        "https://wisercomponents.com/documents/C123267.pdf"
+      ],
+      "sourceType": "existing local library; freshness not reconfirmed with manufacturer",
+      "newReviewFindings": [
+        "本次双方PDF成功提取；候选C123267为CA45系列表，具有025=25Vdc代码和多种壳号，未完成D025K476T精确行与原厂全部参数对照。不能套用B壳22µF/16V的历史L2结论。"
+      ],
+      "historicalFindings": [],
+      "checks": {
+        "pinout": "未完成全引脚/极性对应验证",
+        "packageDimensions": "未完成尺寸容差、端子几何与目标PCB焊盘验证",
+        "ratings": "仅上述明确列出的首页/历史值，其他额定值与测试条件待补",
+        "temperature": "仅上述明确列出温度，其余后缀及温度降额待补",
+        "dynamicCharacteristics": "未完成开关/模拟/数字时序、曲线与板级动态验证",
+        "certifications": "未取得精确订货号认证与目标应用适用证据",
+        "customerApplication": "无客户BOM、工况、样品测试或批准证据"
+      },
+      "caseState": "S0",
+      "customerApproval": "none",
+      "signedApproval": false,
+      "verdict": "candidate_only_not_approved",
+      "shortageStatus": "not_established_by_engineering_review",
+      "localPdfExtraction": [
+        {
+          "side": "original",
+          "url": "https://wisercomponents.com/documents/C7228.pdf",
+          "pageCount": 7,
+          "textFile": "C7228.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        },
+        {
+          "side": "candidate",
+          "url": "https://wisercomponents.com/documents/C123267.pdf",
+          "pageCount": 16,
+          "textFile": "C123267.txt",
+          "status": "text_extracted_not_full_parameter_review"
+        }
+      ]
+    }
+  ]
+}

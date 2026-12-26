@@ -1,0 +1,275 @@
+{
+  "checkedAt": "2026-12-26T13:50:43.625Z",
+  "workerSyntax": "pass",
+  "opsValidation": {
+    "errors": 0,
+    "warnings": 1
+  },
+  "issues": [],
+  "relationships": [
+    {
+      "caseId": "BSC010N04LSI__NCEP40T15AGU",
+      "originalKeyCount": 1,
+      "candidateKeyCount": 1,
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "caseId": "C3216X5R1V226MTJ00E__HGC1206R5226M350NSPJ",
+      "originalKeyCount": 1,
+      "candidateKeyCount": 1,
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "caseId": "C3D10065A__GC3D10065A",
+      "originalKeyCount": 1,
+      "candidateKeyCount": 1,
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "caseId": "GRM32CR72A105KA35L__1210B105K101ND",
+      "originalKeyCount": 1,
+      "candidateKeyCount": 1,
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "caseId": "GRM32MR71H474KA01L__1210B474K500NT",
+      "originalKeyCount": 1,
+      "candidateKeyCount": 1,
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "caseId": "GRM32MR72A474KA01L__AM10B474K101NT",
+      "originalKeyCount": 1,
+      "candidateKeyCount": 1,
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "caseId": "GRM32NC81C226KE15L__1210B226K500NT",
+      "originalKeyCount": 1,
+      "candidateKeyCount": 1,
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "caseId": "GRM32NC81C226ME15L__1210B226K500NT",
+      "originalKeyCount": 1,
+      "candidateKeyCount": 1,
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "caseId": "GRM55ER72A475KA01L__2220B475K101NT",
+      "originalKeyCount": 1,
+      "candidateKeyCount": 1,
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "caseId": "LM2596S-5.0-NOPB__LM2596S-5.0-UMW",
+      "originalKeyCount": 1,
+      "candidateKeyCount": 1,
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "caseId": "LM2596S-ADJ-NOPB__LM2596S-ADJ-UMW",
+      "originalKeyCount": 1,
+      "candidateKeyCount": 1,
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "caseId": "MAX485ESA-T__MAX485ESA-UMW",
+      "originalKeyCount": 1,
+      "candidateKeyCount": 1,
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "caseId": "OPA335AIDBVR__SGM8551XN5G-TR",
+      "originalKeyCount": 1,
+      "candidateKeyCount": 1,
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "caseId": "SMBJ24A-13-F__SMBJ24A",
+      "originalKeyCount": 1,
+      "candidateKeyCount": 1,
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "caseId": "SMCJ33A-13-F__SMCJ33A",
+      "originalKeyCount": 1,
+      "candidateKeyCount": 1,
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "caseId": "STM32F103C8T6__APM32F103C8T6",
+      "originalKeyCount": 1,
+      "candidateKeyCount": 1,
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "caseId": "STM32F103C8T6__GD32F103C8T6",
+      "originalKeyCount": 1,
+      "candidateKeyCount": 1,
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "caseId": "STM32F103RBT6__GD32F103RBT6",
+      "originalKeyCount": 1,
+      "candidateKeyCount": 1,
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "caseId": "STM32F407VGT6__GD32F407VGT6",
+      "originalKeyCount": 1,
+      "candidateKeyCount": 1,
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "caseId": "TAJB226K016RNJ__CA45-B016K226T",
+      "originalKeyCount": 1,
+      "candidateKeyCount": 1,
+      "forward": true,
+      "reverse": true
+    },
+    {
+      "caseId": "TAJD476K025RNJ__CA45-D025K476T",
+      "originalKeyCount": 1,
+      "candidateKeyCount": 1,
+      "forward": true,
+      "reverse": true
+    }
+  ],
+  "searches": [
+    {
+      "mpn": "BSC010N04LSI",
+      "found": true
+    },
+    {
+      "mpn": "C3216X5R1V226MTJ00E",
+      "found": true
+    },
+    {
+      "mpn": "C3D10065A",
+      "found": true
+    },
+    {
+      "mpn": "GRM32CR72A105KA35L",
+      "found": true
+    },
+    {
+      "mpn": "GRM32MR71H474KA01L",
+      "found": true
+    },
+    {
+      "mpn": "GRM32MR72A474KA01L",
+      "found": true
+    },
+    {
+      "mpn": "GRM32NC81C226KE15L",
+      "found": true
+    },
+    {
+      "mpn": "GRM32NC81C226ME15L",
+      "found": true
+    },
+    {
+      "mpn": "GRM55ER72A475KA01L",
+      "found": true
+    },
+    {
+      "mpn": "LM2596S-5.0/NOPB",
+      "found": true
+    },
+    {
+      "mpn": "LM2596S-ADJ/NOPB",
+      "found": true
+    },
+    {
+      "mpn": "MAX485ESA+T",
+      "found": true
+    },
+    {
+      "mpn": "OPA335AIDBVR",
+      "found": true
+    },
+    {
+      "mpn": "SMBJ24A-13-F",
+      "found": true
+    },
+    {
+      "mpn": "SMCJ33A-13-F",
+      "found": true
+    },
+    {
+      "mpn": "STM32F103C8T6",
+      "found": true
+    },
+    {
+      "mpn": "STM32F103RBT6",
+      "found": true
+    },
+    {
+      "mpn": "STM32F407VGT6",
+      "found": true
+    },
+    {
+      "mpn": "TAJB226K016RNJ",
+      "found": true
+    },
+    {
+      "mpn": "TAJD476K025RNJ",
+      "found": true
+    }
+  ],
+  "layouts": [
+    {
+      "file": "index.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "file": "shortage-watch.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "file": "components.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "file": "index.html",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "file": "shortage-watch.html",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "file": "components.html",
+      "width": 1280,
+      "overflow": false
+    }
+  ],
+  "htmlPages": 179,
+  "productCount": 141,
+  "publishable": true
+}
