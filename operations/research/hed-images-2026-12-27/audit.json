@@ -1,0 +1,505 @@
+{
+  "checkedAt": "2026-12-27T05:25:34.6859638Z",
+  "publishable": true,
+  "data": {
+    "checkedAt": "2026-12-27T13:24:11.964221+08:00",
+    "products": 41,
+    "uniqueImages": 28,
+    "uniquePDFs": 9,
+    "cardsChecked": 164,
+    "sameSeries": 38,
+    "referenceOnly": 3,
+    "issues": []
+  },
+  "ui": {
+    "checkedAt": "2026-12-27T05:24:32.014Z",
+    "searches": [],
+    "filterCount": 0,
+    "layouts": [
+      {
+        "file": "original-hed-ciu32l030k8u7tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l030f8u7tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l030f8p7tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071mct6ty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071rct6ty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071cct6ty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071kcu6tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071rbt6ty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071cbt6ty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071kbu6tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l051r8t6ty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l051c8t6ty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l051k8u6tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l051e8m6tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l041m5raty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l041k5paty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l041j5natr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l061n8paty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l061m8raty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l061k8paty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f032k8t7ty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f032e8u7tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f032e8m7tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f032e6u7tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f032e6m7tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003f5p6tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003f5p6tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003f5p7tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003f5u6tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003f5u7tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003w5s6tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003w15s6tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003j5s6tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f042c8t7ty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f042k8u7tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f002f4p7tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f002f4p7tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f002f4u7tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f002w4s7tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f002j4s7tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32m040e8m7tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "collection-hed-mcu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "manufacturer-hed.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "hed-mcu-selection-guide.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "industry-industrial.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "components.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "about.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l030k8u7tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l030f8u7tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l030f8p7tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071mct6ty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071rct6ty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071cct6ty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071kcu6tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071rbt6ty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071cbt6ty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071kbu6tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l051r8t6ty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l051c8t6ty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l051k8u6tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l051e8m6tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l041m5raty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l041k5paty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l041j5natr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l061n8paty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l061m8raty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l061k8paty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f032k8t7ty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f032e8u7tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f032e8m7tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f032e6u7tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f032e6m7tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003f5p6tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003f5p6tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003f5p7tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003f5u6tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003f5u7tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003w5s6tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003w15s6tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003j5s6tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f042c8t7ty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f042k8u7tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f002f4p7tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f002f4p7tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f002f4u7tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f002w4s7tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f002j4s7tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32m040e8m7tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "collection-hed-mcu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "manufacturer-hed.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "hed-mcu-selection-guide.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "industry-industrial.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "components.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "about.html",
+        "width": 1280,
+        "overflow": false
+      }
+    ],
+    "issues": []
+  },
+  "preservation": {
+    "checkedAt": "2026-12-27T13:23:21.488509+08:00",
+    "originalSheets": 16,
+    "savedSheets": 17,
+    "allowedEdits": 41,
+    "issues": []
+  },
+  "visual": {
+    "inspected": "All 28 outlines on contact sheet; full F002 SOP16 crop and mobile QFN32 page sampled. Drawings intact; mobile thumbnail is an outline preview with linked full PDF, not a dimensional-reading substitute.",
+    "all28ContactSheet": "audit-contact-all28.png"
+  },
+  "limits": "38 exact-series package references; 3 L041 pages explicitly identify L071 same-package reference, not L041-specific. No PCB/pinout equivalence implied.",
+  "industrial": "No hed-mcu standalone section restored; About partner logo retained."
+}

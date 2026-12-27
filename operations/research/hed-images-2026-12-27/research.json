@@ -1,0 +1,123 @@
+{
+  "observedAt": "2026-12-27T05:21:10.698895+00:00",
+  "officialSite": "https://www.hed.com.cn/",
+  "access": "PowerShell Invoke-WebRequest HTTP200; Node fetch rejected server certificate chain, no TLS checks disabled.",
+  "findings": "Official MCU and product-series pages expose datasheet downloads but no verified exact-MPN product photographs. Use official package outlines with source attribution.",
+  "officialSeriesPages": {
+    "F002": 751,
+    "F042": 750,
+    "M040": 752
+  },
+  "mapping": [
+    {
+      "mpn": "CIU32F042C8T7TY",
+      "package": "LQFP48-7x7",
+      "imagePath": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\hed-images\\hed-f042-lqfp48-outline.png",
+      "pdfPath": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\hed-images\\F042.pdf",
+      "pdfUrl": "https://oss-nc-beijing-2.cecloudcs.com/huadadianzi/%E5%AE%89%E5%85%A8MCU%E8%8A%AF%E7%89%87/%E6%96%87%E6%A1%A3/%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C/DS1018_CIU32F042x8%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C_V1.0.pdf",
+      "pdfPage": 45,
+      "productUrl": "https://www.hed.com.cn/product/750.html",
+      "caption": "HED LQFP48 package outline from the CIU32F042 datasheet; not a product photograph.",
+      "note": "Official same-series package outline; full drawing views retained, table and page furniture cropped. No electrical or mechanical specifications updated.",
+      "sourceLevel": "official-same-series-package",
+      "observedAt": "2026-12-27T05:21:10.651686+00:00"
+    },
+    {
+      "mpn": "CIU32F042K8U7TR",
+      "package": "QFN32-4x4",
+      "imagePath": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\hed-images\\hed-f042-qfn32-outline.png",
+      "pdfPath": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\hed-images\\F042.pdf",
+      "pdfUrl": "https://oss-nc-beijing-2.cecloudcs.com/huadadianzi/%E5%AE%89%E5%85%A8MCU%E8%8A%AF%E7%89%87/%E6%96%87%E6%A1%A3/%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C/DS1018_CIU32F042x8%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C_V1.0.pdf",
+      "pdfPage": 46,
+      "productUrl": "https://www.hed.com.cn/product/750.html",
+      "caption": "HED QFN32 package outline from the CIU32F042 datasheet; not a product photograph.",
+      "note": "Official same-series package outline; full drawing views retained, table and page furniture cropped. No electrical or mechanical specifications updated.",
+      "sourceLevel": "official-same-series-package",
+      "observedAt": "2026-12-27T05:21:10.652769+00:00"
+    },
+    {
+      "mpn": "CIU32F002F4P7TU",
+      "package": "TSSOP20-6.5x4.4",
+      "imagePath": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\hed-images\\hed-f002-tssop20-outline.png",
+      "pdfPath": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\hed-images\\F002.pdf",
+      "pdfUrl": "https://oss-nc-beijing-2.cecloudcs.com/huadadianzi/%E5%AE%89%E5%85%A8MCU%E8%8A%AF%E7%89%87/%E6%96%87%E6%A1%A3/%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C/DS1017_CIU32F002x4%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C_V1.0.pdf",
+      "pdfPage": 30,
+      "productUrl": "https://www.hed.com.cn/product/751.html",
+      "caption": "HED TSSOP20 package outline from the CIU32F002 datasheet; not a product photograph.",
+      "note": "Official same-series package outline; full drawing views retained, table and page furniture cropped. No electrical or mechanical specifications updated.",
+      "sourceLevel": "official-same-series-package",
+      "observedAt": "2026-12-27T05:21:10.656716+00:00"
+    },
+    {
+      "mpn": "CIU32F002F4P7TR",
+      "package": "TSSOP20-6.5x4.4",
+      "imagePath": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\hed-images\\hed-f002-tssop20-outline.png",
+      "pdfPath": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\hed-images\\F002.pdf",
+      "pdfUrl": "https://oss-nc-beijing-2.cecloudcs.com/huadadianzi/%E5%AE%89%E5%85%A8MCU%E8%8A%AF%E7%89%87/%E6%96%87%E6%A1%A3/%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C/DS1017_CIU32F002x4%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C_V1.0.pdf",
+      "pdfPage": 30,
+      "productUrl": "https://www.hed.com.cn/product/751.html",
+      "caption": "HED TSSOP20 package outline from the CIU32F002 datasheet; not a product photograph.",
+      "note": "Official same-series package outline; full drawing views retained, table and page furniture cropped. No electrical or mechanical specifications updated.",
+      "sourceLevel": "official-same-series-package",
+      "observedAt": "2026-12-27T05:21:10.660301+00:00"
+    },
+    {
+      "mpn": "CIU32F002F4U7TR",
+      "package": "QFN20-3x3",
+      "imagePath": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\hed-images\\hed-f002-qfn20-outline.png",
+      "pdfPath": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\hed-images\\F002.pdf",
+      "pdfUrl": "https://oss-nc-beijing-2.cecloudcs.com/huadadianzi/%E5%AE%89%E5%85%A8MCU%E8%8A%AF%E7%89%87/%E6%96%87%E6%A1%A3/%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C/DS1017_CIU32F002x4%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C_V1.0.pdf",
+      "pdfPage": 31,
+      "productUrl": "https://www.hed.com.cn/product/751.html",
+      "caption": "HED QFN20 package outline from the CIU32F002 datasheet; not a product photograph.",
+      "note": "Official same-series package outline; full drawing views retained, table and page furniture cropped. No electrical or mechanical specifications updated.",
+      "sourceLevel": "official-same-series-package",
+      "observedAt": "2026-12-27T05:21:10.665801+00:00"
+    },
+    {
+      "mpn": "CIU32F002W4S7TU",
+      "package": "SOP16-9.9x3.9",
+      "imagePath": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\hed-images\\hed-f002-sop16-outline.png",
+      "pdfPath": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\hed-images\\F002.pdf",
+      "pdfUrl": "https://oss-nc-beijing-2.cecloudcs.com/huadadianzi/%E5%AE%89%E5%85%A8MCU%E8%8A%AF%E7%89%87/%E6%96%87%E6%A1%A3/%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C/DS1017_CIU32F002x4%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C_V1.0.pdf",
+      "pdfPage": 32,
+      "productUrl": "https://www.hed.com.cn/product/751.html",
+      "caption": "HED SOP16 package outline from the CIU32F002 datasheet; not a product photograph.",
+      "note": "Official same-series package outline; full drawing views retained, table and page furniture cropped. No electrical or mechanical specifications updated.",
+      "sourceLevel": "official-same-series-package",
+      "observedAt": "2026-12-27T05:21:10.667096+00:00"
+    },
+    {
+      "mpn": "CIU32F002J4S7TU",
+      "package": "SOP8-4.9x3.9",
+      "imagePath": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\hed-images\\hed-f002-sop8-outline.png",
+      "pdfPath": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\hed-images\\F002.pdf",
+      "pdfUrl": "https://oss-nc-beijing-2.cecloudcs.com/huadadianzi/%E5%AE%89%E5%85%A8MCU%E8%8A%AF%E7%89%87/%E6%96%87%E6%A1%A3/%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C/DS1017_CIU32F002x4%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C_V1.0.pdf",
+      "pdfPage": 33,
+      "productUrl": "https://www.hed.com.cn/product/751.html",
+      "caption": "HED SOP8 package outline from the CIU32F002 datasheet; not a product photograph.",
+      "note": "Official same-series package outline; full drawing views retained, table and page furniture cropped. No electrical or mechanical specifications updated.",
+      "sourceLevel": "official-same-series-package",
+      "observedAt": "2026-12-27T05:21:10.672786+00:00"
+    },
+    {
+      "mpn": "CIU32M040E8M7TU",
+      "package": "SSOP24-8.65x3.9",
+      "imagePath": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\hed-images\\hed-m040-ssop24-outline.png",
+      "pdfPath": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\hed-images\\M040.pdf",
+      "pdfUrl": "https://oss-nc-beijing-2.cecloudcs.com/huadadianzi/%E5%AE%89%E5%85%A8MCU%E8%8A%AF%E7%89%87/%E6%96%87%E6%A1%A3/%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C/DS1020_CIU32M040x8%E6%95%B0%E6%8D%AE%E6%89%8B%E5%86%8C_V1.0.pdf",
+      "pdfPage": 37,
+      "productUrl": "https://www.hed.com.cn/product/752.html",
+      "caption": "HED SSOP24 package outline from the CIU32M040 datasheet; not a product photograph.",
+      "note": "Official same-series package outline; full drawing views retained, table and page furniture cropped. No electrical or mechanical specifications updated.",
+      "sourceLevel": "official-same-series-package",
+      "observedAt": "2026-12-27T05:21:10.674318+00:00"
+    }
+  ],
+  "unresolved": [
+    {
+      "series": "CIU32L041",
+      "reason": "Present in official selection table without linked product page. Official search for CIU32L041 did not expose a datasheet. Same-package reference from another HED series requires explicit non-model-specific caption."
+    }
+  ]
+}
