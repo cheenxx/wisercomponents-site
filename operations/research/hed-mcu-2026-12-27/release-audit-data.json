@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-12-27T04:37:49.630768+00:00",
+  "products": 41,
+  "series": 10,
+  "sourceParametersChecked": 1598,
+  "currentValuesWithConditionNote": 58,
+  "lqfp64Warnings": [
+    "CIU32L071RCT6TY",
+    "CIU32L071RBT6TY",
+    "CIU32L051R8T6TY",
+    "CIU32L041M5RATY",
+    "CIU32L061M8RATY"
+  ],
+  "allHtmlPages": 226,
+  "csvRows": 1680,
+  "logoMatchesSource": true,
+  "issues": []
+}

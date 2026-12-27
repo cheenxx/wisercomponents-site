@@ -1,0 +1,188 @@
+{
+  "reviewedAt": "2026-12-27T04:39:10.0261106+00:00",
+  "sourcePath": "D:\\华为云盘\\HEDCard\\Product\\HED-MCU选型表-2026-10-14.xlsx",
+  "sourceSha256": "3976360b1390731454265b910ad0c372c5915512a371475e61f623bcbfeca2ab",
+  "mode": "Read-only independent OpenXML extraction; no workbook or repository edits",
+  "sheet": "选型参数表",
+  "sourceDate": "2026-10-14",
+  "sourceDataRange": "A5:AR45",
+  "checks": {
+    "productRows": 41,
+    "uniqueCompleteMpns": 41,
+    "duplicateMpns": [],
+    "seriesCount": 10,
+    "seriesCounts": {
+      "CIU32L030": 3,
+      "CIU32L071": 7,
+      "CIU32L051": 4,
+      "CIU32L041": 3,
+      "CIU32L061": 3,
+      "CIU32F042": 2,
+      "CIU32F002": 5,
+      "CIU32F032": 5,
+      "CIU32F003": 8,
+      "CIU32M040": 1
+    },
+    "productLineCounts": {
+      "超低功耗MCU产品线": 20,
+      "超值MCU产品线": 20,
+      "电机控制MCU产品线": 1
+    },
+    "hiddenSheets": false,
+    "hiddenProductRows": false,
+    "rawExtractionComparisonMismatches": [],
+    "statusFieldPresent": false,
+    "datasheetUrlsPresent": false,
+    "crossReferenceFieldPresent": false,
+    "customerApprovalFieldPresent": false
+  },
+  "manufacturerEvidence": {
+    "brand": "HED",
+    "legalNameEnglish": "CEC Huada Electronic Design Co., Ltd.",
+    "legalNameChinese": "北京中电华大电子设计有限责任公司",
+    "basis": "Embedded workbook logo xl/media/image1.jpeg visually inspected; title A2 HED MCU选型表",
+    "localLogo": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\hed-mcu\\image1.jpeg",
+    "mpnRule": "Keep all CIU32 full order codes exactly; do not replace CIU32 prefix with HED."
+  },
+  "publishDecision": "All 41 distinct products can be listed as selection-guide sourced HED MCU catalog entries for Industrial electronics. This is not a datasheet-level qualification, lifecycle or availability determination.",
+  "classification": {
+    "industry": "Industrial electronics",
+    "categoryId": "embedded-memory",
+    "typeId": "32-bit-mcus",
+    "core": "Arm Cortex-M0+",
+    "doNotAutomaticallyAdd": [
+      "automotive",
+      "safety-critical",
+      "replacement-approved",
+      "in-stock",
+      "shortage"
+    ]
+  },
+  "mergeHandling": {
+    "productLines": [
+      "A5:A24",
+      "A25:A44",
+      "A45"
+    ],
+    "series": [
+      "B5:B7",
+      "B8:B14",
+      "B15:B18",
+      "B19:B21",
+      "B22:B24",
+      "B25:B26",
+      "B27:B31",
+      "B32:B36",
+      "B37:B44",
+      "B45"
+    ],
+    "rule": "Only inherit values within declared merged ranges; never forward-fill all blank cells. Multirow headers define parameter group and child label separately."
+  },
+  "findings": [
+    {
+      "severity": "publication-boundary",
+      "cells": "A2; C5:C45",
+      "finding": "HED is the workbook/product-line brand; order codes are CIU32...; logo identifies CEC Huada Electronic Design Co., Ltd.",
+      "action": "Use one consistent HED manufacturer page with the legal company name; preserve every full order suffix."
+    },
+    {
+      "severity": "source-ambiguity",
+      "cells": "I30",
+      "finding": "Formula L27:L41 has cached string \"-\". It is not a numeric VBAT+RTC current measurement.",
+      "action": "Treat displayed dash as not indicated in selection guide. Do not evaluate the range expression or copy the formula into the master workbook."
+    },
+    {
+      "severity": "source-ambiguity",
+      "cells": "I3:J45",
+      "finding": "Current headers use μA; numerical values have no voltage, temperature, retention, RTC clock, mode configuration or min/typ/max conditions.",
+      "action": "If displayed, label Selection-guide current (conditions not specified). Do not promise battery life or guaranteed current, and do not compare energy efficiency across products from these values alone."
+    },
+    {
+      "severity": "source-ambiguity",
+      "cells": "H32:H36",
+      "finding": "GPIO values include 28(13HD),22(8HD),21(7HD); HD is not defined by a legend.",
+      "action": "Preserve the annotation verbatim, or publish total GPIO with a source annotation. Do not invent HD drive current or expand to high-drive electrical capability without a datasheet."
+    },
+    {
+      "severity": "precision",
+      "cells": "F27:G31",
+      "finding": "CIU32F002 rows explicitly specify 17.5KB Flash and 1.5KB SRAM.",
+      "action": "Keep decimal KB values exactly; do not round to 16/18KB or 1/2KB and do not assume KB means a fixed byte count."
+    },
+    {
+      "severity": "identity",
+      "cells": "C27:C28; C37:C41; C42:C43",
+      "finding": "Similar base parts differ by packaging/temperature suffixes; W5S6TU and W15S6TU are distinct codes with different listed ADC channel counts.",
+      "action": "41 pages/keys must retain every full MPN. Do not merge tube/reel or T6/T7 variants or normalize W15 to W5."
+    },
+    {
+      "severity": "feature-semantics",
+      "cells": "K5:AK45",
+      "finding": "Dash and checkmark are used without a formal legend; multi-function pin mux details are absent.",
+      "action": "Translate checkmark as Listed/present. Preserve dash as Not indicated, not numeric zero. Do not add peripheral counts together to infer simultaneously usable pins."
+    },
+    {
+      "severity": "feature-semantics",
+      "cells": "S4:S45; W5:W7; W32:W36; AB5:AB45; L25:M26; L45:M45",
+      "finding": "PWM number does not explicitly say independent timers; SPI string 2(24Mbps) combines count and listed data rate; ADC 1(nCH) combines converter/channel counts; math accelerators use checkmark(32bit).",
+      "action": "Keep counts and parenthetical qualifiers together. Do not transform 2(24Mbps) into a 48Mbps total or assume per-channel sampling throughput; retain 32-bit hardware divider/square-root as listed features without timing claims."
+    },
+    {
+      "severity": "electrical-boundary",
+      "cells": "AL5:AM45",
+      "finding": "Supply ranges and temperatures vary by row; no frequency-versus-voltage table, I/O tolerance, absolute maximum or thermal conditions supplied.",
+      "action": "Preserve per-row supply and temperature range; do not promise maximum clock across the entire supply range or 5V-tolerant I/O from a 5.5V supply rating."
+    },
+    {
+      "severity": "mechanical-boundary",
+      "cells": "AN5:AP45",
+      "finding": "Package text contains nominal dimensions, max thickness and pitch. No full pinout, land pattern or dimensional tolerance drawing is supplied.",
+      "action": "Publish source package labels, thickness and pitch as guide specifications; identify artwork as schematic. Do not claim board-footprint interchangeability."
+    },
+    {
+      "severity": "commercial-boundary",
+      "cells": "AQ5:AR45",
+      "finding": "Packaging type and MPQ are in the source; MPQ is not inventory, MOQ, delivery commitment or customer demand.",
+      "action": "Retain source MPQ internally; omit MPQ/commercial quantities from public pages under repository publishing rules. Tube/tray/reel can be described as packaging."
+    },
+    {
+      "severity": "publication-boundary",
+      "cells": "AG5:AK45",
+      "finding": "AES/SM4/TRNG/CRC/TAMP are feature-presence columns, not cryptographic certification or implementation-strength evidence.",
+      "action": "List only the exact present feature; do not infer AES key size, certified randomness, tamper certification or secure-boot support."
+    },
+    {
+      "severity": "publication-boundary",
+      "cells": "A5:AR45",
+      "finding": "No lifecycle, production readiness, price, channel stock, qualification, engineering approval or replacement mapping supplied.",
+      "action": "Do not mark Active/mass production/in stock or create any substitute relationships. Industrial electronics is the user-authorized navigation scope, not a certification."
+    }
+  ],
+  "recommendedPublicText": {
+    "sourceNote": "Specifications are transcribed from the HED MCU selection guide dated 14 October 2026. Confirm the device datasheet, pin assignment and operating conditions before design-in.",
+    "currentNote": "Selection-guide value; measurement conditions and limit type are not specified.",
+    "dashLegend": "— = not indicated in the supplied selection guide.",
+    "imageCaption": "Illustrative package diagram; not a product or stock photograph.",
+    "relationshipRule": "No replacement or cross-reference relationships are created from this selection guide."
+  },
+  "prohibitedInferences": [
+    "No inferred pin-compatible or drop-in relation to STM32/GD32 or any other MCU",
+    "No product safety/automotive qualification inferred from industrial temperature",
+    "No lifecycle or stock status inferred from source date",
+    "No marketing superiority claims derived from product-line names"
+  ],
+  "newReplacementRelationships": 0,
+  "finalProductParameterReview": {
+    "reviewedAt": "2026-12-27T04:39:09.9209601+00:00",
+    "productCount": 41,
+    "checkedPublicParameters": 1598,
+    "totalParams": 1680.0,
+    "unresolvedErrors": [],
+    "I30": "Resolved intentional exclusion: values null, no public current field; raw formula retained only for audit",
+    "gpioHD": "All 5 source annotations preserved with definition-not-provided note",
+    "stopWake": "All 14 I2C Stop-mode wake-up annotations preserve count and meaning",
+    "package": "All 5 LQFP64-7x7 source values retained; mechanical drawing verification required",
+    "currentChanges": "Numeric source currents retain value and append test-conditions-not-supplied qualification",
+    "scope": "products.json params transformation checked; no repository modifications"
+  }
+}

@@ -1,0 +1,685 @@
+{
+  "checkedAt": "2026-12-27T04:40:12.4523046Z",
+  "publishable": true,
+  "data": {
+    "checkedAt": "2026-12-27T12:37:49.630768+08:00",
+    "products": 41,
+    "series": 10,
+    "sourceParametersChecked": 1598,
+    "currentValuesWithConditionNote": 58,
+    "lqfp64Warnings": [
+      "CIU32L071RCT6TY",
+      "CIU32L071RBT6TY",
+      "CIU32L051R8T6TY",
+      "CIU32L041M5RATY",
+      "CIU32L061M8RATY"
+    ],
+    "allHtmlPages": 226,
+    "csvRows": 1680,
+    "logoMatchesSource": true,
+    "issues": []
+  },
+  "ui": {
+    "checkedAt": "2026-12-27T04:38:21.636Z",
+    "searches": [
+      {
+        "mpn": "CIU32L030K8U7TR",
+        "found": true
+      },
+      {
+        "mpn": "CIU32L030F8U7TR",
+        "found": true
+      },
+      {
+        "mpn": "CIU32L030F8P7TR",
+        "found": true
+      },
+      {
+        "mpn": "CIU32L071MCT6TY",
+        "found": true
+      },
+      {
+        "mpn": "CIU32L071RCT6TY",
+        "found": true
+      },
+      {
+        "mpn": "CIU32L071CCT6TY",
+        "found": true
+      },
+      {
+        "mpn": "CIU32L071KCU6TR",
+        "found": true
+      },
+      {
+        "mpn": "CIU32L071RBT6TY",
+        "found": true
+      },
+      {
+        "mpn": "CIU32L071CBT6TY",
+        "found": true
+      },
+      {
+        "mpn": "CIU32L071KBU6TR",
+        "found": true
+      },
+      {
+        "mpn": "CIU32L051R8T6TY",
+        "found": true
+      },
+      {
+        "mpn": "CIU32L051C8T6TY",
+        "found": true
+      },
+      {
+        "mpn": "CIU32L051K8U6TR",
+        "found": true
+      },
+      {
+        "mpn": "CIU32L051E8M6TU",
+        "found": true
+      },
+      {
+        "mpn": "CIU32L041M5RATY",
+        "found": true
+      },
+      {
+        "mpn": "CIU32L041K5PATY",
+        "found": true
+      },
+      {
+        "mpn": "CIU32L041J5NATR",
+        "found": true
+      },
+      {
+        "mpn": "CIU32L061N8PATY",
+        "found": true
+      },
+      {
+        "mpn": "CIU32L061M8RATY",
+        "found": true
+      },
+      {
+        "mpn": "CIU32L061K8PATY",
+        "found": true
+      },
+      {
+        "mpn": "CIU32F042C8T7TY",
+        "found": true
+      },
+      {
+        "mpn": "CIU32F042K8U7TR",
+        "found": true
+      },
+      {
+        "mpn": "CIU32F002F4P7TU",
+        "found": true
+      },
+      {
+        "mpn": "CIU32F002F4P7TR",
+        "found": true
+      },
+      {
+        "mpn": "CIU32F002F4U7TR",
+        "found": true
+      },
+      {
+        "mpn": "CIU32F002W4S7TU",
+        "found": true
+      },
+      {
+        "mpn": "CIU32F002J4S7TU",
+        "found": true
+      },
+      {
+        "mpn": "CIU32F032K8T7TY",
+        "found": true
+      },
+      {
+        "mpn": "CIU32F032E8U7TR",
+        "found": true
+      },
+      {
+        "mpn": "CIU32F032E8M7TU",
+        "found": true
+      },
+      {
+        "mpn": "CIU32F032E6U7TR",
+        "found": true
+      },
+      {
+        "mpn": "CIU32F032E6M7TU",
+        "found": true
+      },
+      {
+        "mpn": "CIU32F003F5P6TU",
+        "found": true
+      },
+      {
+        "mpn": "CIU32F003F5P6TR",
+        "found": true
+      },
+      {
+        "mpn": "CIU32F003F5P7TU",
+        "found": true
+      },
+      {
+        "mpn": "CIU32F003F5U6TR",
+        "found": true
+      },
+      {
+        "mpn": "CIU32F003F5U7TR",
+        "found": true
+      },
+      {
+        "mpn": "CIU32F003W5S6TU",
+        "found": true
+      },
+      {
+        "mpn": "CIU32F003W15S6TU",
+        "found": true
+      },
+      {
+        "mpn": "CIU32F003J5S6TU",
+        "found": true
+      },
+      {
+        "mpn": "CIU32M040E8M7TU",
+        "found": true
+      }
+    ],
+    "filterCount": 41,
+    "layouts": [
+      {
+        "file": "original-hed-ciu32l030k8u7tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l030f8u7tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l030f8p7tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071mct6ty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071rct6ty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071cct6ty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071kcu6tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071rbt6ty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071cbt6ty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071kbu6tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l051r8t6ty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l051c8t6ty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l051k8u6tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l051e8m6tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l041m5raty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l041k5paty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l041j5natr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l061n8paty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l061m8raty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l061k8paty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f042c8t7ty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f042k8u7tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f002f4p7tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f002f4p7tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f002f4u7tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f002w4s7tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f002j4s7tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f032k8t7ty.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f032e8u7tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f032e8m7tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f032e6u7tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f032e6m7tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003f5p6tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003f5p6tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003f5p7tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003f5u6tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003f5u7tr.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003w5s6tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003w15s6tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003j5s6tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32m040e8m7tu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "collection-hed-mcu.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "manufacturer-hed.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "hed-mcu-selection-guide.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "industry-industrial.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "components.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "about.html",
+        "width": 390,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l030k8u7tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l030f8u7tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l030f8p7tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071mct6ty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071rct6ty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071cct6ty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071kcu6tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071rbt6ty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071cbt6ty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l071kbu6tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l051r8t6ty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l051c8t6ty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l051k8u6tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l051e8m6tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l041m5raty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l041k5paty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l041j5natr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l061n8paty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l061m8raty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32l061k8paty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f042c8t7ty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f042k8u7tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f002f4p7tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f002f4p7tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f002f4u7tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f002w4s7tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f002j4s7tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f032k8t7ty.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f032e8u7tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f032e8m7tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f032e6u7tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f032e6m7tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003f5p6tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003f5p6tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003f5p7tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003f5u6tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003f5u7tr.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003w5s6tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003w15s6tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32f003j5s6tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "original-hed-ciu32m040e8m7tu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "collection-hed-mcu.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "manufacturer-hed.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "hed-mcu-selection-guide.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "industry-industrial.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "components.html",
+        "width": 1280,
+        "overflow": false
+      },
+      {
+        "file": "about.html",
+        "width": 1280,
+        "overflow": false
+      }
+    ],
+    "issues": []
+  },
+  "preservation": {
+    "checkedAt": "2026-12-27T12:35:46.319285+08:00",
+    "originalSheets": 15,
+    "savedSheets": 16,
+    "allowedEdits": 0,
+    "issues": []
+  },
+  "csvLineEnding": {
+    "doubleCR": false,
+    "header": 1,
+    "records": 1680
+  },
+  "syntax": "worker.mjs and public/catalog.js pass",
+  "opsValidation": {
+    "errors": 0,
+    "notes": "Existing age/lease warnings",
+    "warnings": 55
+  },
+  "visual": "Inspected mobile product hero/logo attribution and desktop collection layout; source logo correctly identified, no stock-photo implication.",
+  "scope": "Pre-publication review only. No live production test or email send."
+}

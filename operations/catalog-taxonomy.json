@@ -6760,6 +6760,2549 @@
         "server-power"
       ],
       "applicationNote": "Engineering candidate; verify gate drive, losses, thermal design and footprint for the exact application."
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32L030K8U7TR",
+      "page": "original-hed-ciu32l030k8u7tr.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "64KB",
+        "ramSize": "6KB",
+        "package": "QFN32-4x4",
+        "supplyVoltage": "1.8V~5.5V",
+        "operatingTemperature": "-40~105°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32l030k8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32l030k8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l030k8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l030k8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32l030k8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32l030k8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32l030k8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32L030F8U7TR",
+      "page": "original-hed-ciu32l030f8u7tr.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "64KB",
+        "ramSize": "6KB",
+        "package": "QFN20-3x3",
+        "supplyVoltage": "1.8V~5.5V",
+        "operatingTemperature": "-40~105°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32l030f8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32l030f8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l030f8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l030f8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32l030f8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32l030f8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32l030f8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32L030F8P7TR",
+      "page": "original-hed-ciu32l030f8p7tr.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "64KB",
+        "ramSize": "6KB",
+        "package": "TSSOP20-6.5x4.4",
+        "supplyVoltage": "1.8V~5.5V",
+        "operatingTemperature": "-40~105°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32l030f8p7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32l030f8p7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l030f8p7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l030f8p7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32l030f8p7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32l030f8p7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32l030f8p7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32L071MCT6TY",
+      "page": "original-hed-ciu32l071mct6ty.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "256KB",
+        "ramSize": "28KB",
+        "package": "LQFP80-12x12",
+        "supplyVoltage": "1.8V~5.5V",
+        "operatingTemperature": "-40~85°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071mct6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071mct6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071mct6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071mct6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071mct6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071mct6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071mct6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32L071RCT6TY",
+      "page": "original-hed-ciu32l071rct6ty.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "256KB",
+        "ramSize": "28KB",
+        "package": "LQFP64-7x7",
+        "supplyVoltage": "1.8V~5.5V",
+        "operatingTemperature": "-40~85°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071rct6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071rct6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071rct6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071rct6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071rct6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071rct6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071rct6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32L071CCT6TY",
+      "page": "original-hed-ciu32l071cct6ty.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "256KB",
+        "ramSize": "28KB",
+        "package": "LQFP48-7x7",
+        "supplyVoltage": "1.8V~5.5V",
+        "operatingTemperature": "-40~85°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071cct6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071cct6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071cct6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071cct6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071cct6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071cct6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071cct6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32L071KCU6TR",
+      "page": "original-hed-ciu32l071kcu6tr.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "256KB",
+        "ramSize": "28KB",
+        "package": "QFN32-4x4",
+        "supplyVoltage": "1.8V~5.5V",
+        "operatingTemperature": "-40~85°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071kcu6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071kcu6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071kcu6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071kcu6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071kcu6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071kcu6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071kcu6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32L071RBT6TY",
+      "page": "original-hed-ciu32l071rbt6ty.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "128KB",
+        "ramSize": "28KB",
+        "package": "LQFP64-7x7",
+        "supplyVoltage": "1.8V~5.5V",
+        "operatingTemperature": "-40~85°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071rbt6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071rbt6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071rbt6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071rbt6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071rbt6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071rbt6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071rbt6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32L071CBT6TY",
+      "page": "original-hed-ciu32l071cbt6ty.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "128KB",
+        "ramSize": "28KB",
+        "package": "LQFP48-7x7",
+        "supplyVoltage": "1.8V~5.5V",
+        "operatingTemperature": "-40~85°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071cbt6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071cbt6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071cbt6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071cbt6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071cbt6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071cbt6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071cbt6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32L071KBU6TR",
+      "page": "original-hed-ciu32l071kbu6tr.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "128KB",
+        "ramSize": "28KB",
+        "package": "QFN32-4x4",
+        "supplyVoltage": "1.8V~5.5V",
+        "operatingTemperature": "-40~85°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071kbu6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071kbu6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071kbu6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071kbu6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071kbu6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071kbu6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32l071kbu6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32L051R8T6TY",
+      "page": "original-hed-ciu32l051r8t6ty.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "64KB",
+        "ramSize": "16KB",
+        "package": "LQFP64-7x7",
+        "supplyVoltage": "1.8V~5.5V",
+        "operatingTemperature": "-40~85°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051r8t6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051r8t6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051r8t6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051r8t6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051r8t6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051r8t6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051r8t6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32L051C8T6TY",
+      "page": "original-hed-ciu32l051c8t6ty.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "64KB",
+        "ramSize": "16KB",
+        "package": "LQFP48-7x7",
+        "supplyVoltage": "1.8V~5.5V",
+        "operatingTemperature": "-40~85°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051c8t6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051c8t6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051c8t6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051c8t6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051c8t6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051c8t6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051c8t6ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32L051K8U6TR",
+      "page": "original-hed-ciu32l051k8u6tr.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "64KB",
+        "ramSize": "16KB",
+        "package": "QFN32-4x4",
+        "supplyVoltage": "1.8V~5.5V",
+        "operatingTemperature": "-40~85°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051k8u6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051k8u6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051k8u6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051k8u6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051k8u6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051k8u6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051k8u6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32L051E8M6TU",
+      "page": "original-hed-ciu32l051e8m6tu.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "64KB",
+        "ramSize": "16KB",
+        "package": "SSOP24-8.65x3.9",
+        "supplyVoltage": "1.8V~5.5V",
+        "operatingTemperature": "-40~85°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051e8m6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051e8m6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051e8m6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051e8m6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051e8m6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051e8m6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32l051e8m6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32L041M5RATY",
+      "page": "original-hed-ciu32l041m5raty.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "64KB",
+        "ramSize": "8KB",
+        "package": "LQFP64-7x7",
+        "supplyVoltage": "1.8V~3.6V",
+        "operatingTemperature": "-40~85°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32l041m5raty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32l041m5raty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l041m5raty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l041m5raty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32l041m5raty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32l041m5raty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32l041m5raty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32L041K5PATY",
+      "page": "original-hed-ciu32l041k5paty.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "64KB",
+        "ramSize": "8KB",
+        "package": "LQFP48-7x7",
+        "supplyVoltage": "1.8V~3.6V",
+        "operatingTemperature": "-40~85°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32l041k5paty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32l041k5paty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l041k5paty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l041k5paty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32l041k5paty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32l041k5paty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32l041k5paty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32L041J5NATR",
+      "page": "original-hed-ciu32l041j5natr.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "64KB",
+        "ramSize": "8KB",
+        "package": "QFN32-4x4",
+        "supplyVoltage": "1.8V~3.6V",
+        "operatingTemperature": "-40~85°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32l041j5natr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32l041j5natr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l041j5natr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l041j5natr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32l041j5natr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32l041j5natr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32l041j5natr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32L061N8PATY",
+      "page": "original-hed-ciu32l061n8paty.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "128KB",
+        "ramSize": "16KB",
+        "package": "LQFP80-12x12",
+        "supplyVoltage": "1.8V~3.6V",
+        "operatingTemperature": "-40~85°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32l061n8paty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32l061n8paty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l061n8paty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l061n8paty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32l061n8paty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32l061n8paty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32l061n8paty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32L061M8RATY",
+      "page": "original-hed-ciu32l061m8raty.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "128KB",
+        "ramSize": "16KB",
+        "package": "LQFP64-7x7",
+        "supplyVoltage": "1.8V~3.6V",
+        "operatingTemperature": "-40~85°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32l061m8raty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32l061m8raty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l061m8raty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l061m8raty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32l061m8raty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32l061m8raty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32l061m8raty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32L061K8PATY",
+      "page": "original-hed-ciu32l061k8paty.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "128KB",
+        "ramSize": "16KB",
+        "package": "LQFP48-7x7",
+        "supplyVoltage": "1.8V~3.6V",
+        "operatingTemperature": "-40~85°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32l061k8paty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32l061k8paty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l061k8paty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32l061k8paty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32l061k8paty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32l061k8paty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32l061k8paty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32F042C8T7TY",
+      "page": "original-hed-ciu32f042c8t7ty.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "72MHz",
+        "flashSize": "64KB",
+        "ramSize": "8KB",
+        "package": "LQFP48-7x7",
+        "supplyVoltage": "2.0V~5.5V",
+        "operatingTemperature": "-40~105°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32f042c8t7ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32f042c8t7ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f042c8t7ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f042c8t7ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32f042c8t7ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32f042c8t7ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32f042c8t7ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32F042K8U7TR",
+      "page": "original-hed-ciu32f042k8u7tr.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "72MHz",
+        "flashSize": "64KB",
+        "ramSize": "8KB",
+        "package": "QFN32-4x4",
+        "supplyVoltage": "2.0V~5.5V",
+        "operatingTemperature": "-40~105°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32f042k8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32f042k8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f042k8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f042k8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32f042k8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32f042k8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32f042k8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32F002F4P7TU",
+      "page": "original-hed-ciu32f002f4p7tu.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "24MHz",
+        "flashSize": "17.5KB",
+        "ramSize": "1.5KB",
+        "package": "TSSOP20-6.5x4.4",
+        "supplyVoltage": "2.2V~5.5V",
+        "operatingTemperature": "-40~105°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002f4p7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002f4p7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002f4p7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002f4p7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002f4p7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002f4p7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002f4p7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32F002F4P7TR",
+      "page": "original-hed-ciu32f002f4p7tr.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "24MHz",
+        "flashSize": "17.5KB",
+        "ramSize": "1.5KB",
+        "package": "TSSOP20-6.5x4.4",
+        "supplyVoltage": "2.2V~5.5V",
+        "operatingTemperature": "-40~105°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002f4p7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002f4p7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002f4p7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002f4p7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002f4p7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002f4p7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002f4p7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32F002F4U7TR",
+      "page": "original-hed-ciu32f002f4u7tr.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "24MHz",
+        "flashSize": "17.5KB",
+        "ramSize": "1.5KB",
+        "package": "QFN20-3x3",
+        "supplyVoltage": "2.2V~5.5V",
+        "operatingTemperature": "-40~105°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002f4u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002f4u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002f4u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002f4u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002f4u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002f4u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002f4u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32F002W4S7TU",
+      "page": "original-hed-ciu32f002w4s7tu.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "24MHz",
+        "flashSize": "17.5KB",
+        "ramSize": "1.5KB",
+        "package": "SOP16-9.9x3.9",
+        "supplyVoltage": "2.2V~5.5V",
+        "operatingTemperature": "-40~105°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002w4s7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002w4s7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002w4s7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002w4s7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002w4s7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002w4s7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002w4s7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32F002J4S7TU",
+      "page": "original-hed-ciu32f002j4s7tu.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "24MHz",
+        "flashSize": "17.5KB",
+        "ramSize": "1.5KB",
+        "package": "SOP8-4.9x3.9",
+        "supplyVoltage": "2.2V~5.5V",
+        "operatingTemperature": "-40~105°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002j4s7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002j4s7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002j4s7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002j4s7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002j4s7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002j4s7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32f002j4s7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32F032K8T7TY",
+      "page": "original-hed-ciu32f032k8t7ty.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "64KB",
+        "ramSize": "6KB",
+        "package": "LQFP32-7x7",
+        "supplyVoltage": "1.8V~5.5V",
+        "operatingTemperature": "-40~105°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032k8t7ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032k8t7ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032k8t7ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032k8t7ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032k8t7ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032k8t7ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032k8t7ty",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32F032E8U7TR",
+      "page": "original-hed-ciu32f032e8u7tr.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "64KB",
+        "ramSize": "6KB",
+        "package": "QFN24-3x3",
+        "supplyVoltage": "1.8V~5.5V",
+        "operatingTemperature": "-40~105°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e8u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32F032E8M7TU",
+      "page": "original-hed-ciu32f032e8m7tu.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "64KB",
+        "ramSize": "6KB",
+        "package": "SSOP24-8.65x3.9",
+        "supplyVoltage": "1.8V~5.5V",
+        "operatingTemperature": "-40~105°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e8m7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e8m7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e8m7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e8m7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e8m7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e8m7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e8m7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32F032E6U7TR",
+      "page": "original-hed-ciu32f032e6u7tr.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "32KB",
+        "ramSize": "4KB",
+        "package": "QFN24-3x3",
+        "supplyVoltage": "1.8V~5.5V",
+        "operatingTemperature": "-40~105°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e6u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e6u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e6u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e6u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e6u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e6u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e6u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32F032E6M7TU",
+      "page": "original-hed-ciu32f032e6m7tu.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "32KB",
+        "ramSize": "4KB",
+        "package": "SSOP24-8.65x3.9",
+        "supplyVoltage": "1.8V~5.5V",
+        "operatingTemperature": "-40~105°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e6m7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e6m7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e6m7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e6m7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e6m7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e6m7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32f032e6m7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32F003F5P6TU",
+      "page": "original-hed-ciu32f003f5p6tu.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "24KB",
+        "ramSize": "3KB",
+        "package": "TSSOP20-6.5x4.4",
+        "supplyVoltage": "1.8V-5.5V",
+        "operatingTemperature": "-40~85°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5p6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5p6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5p6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5p6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5p6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5p6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5p6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32F003F5P6TR",
+      "page": "original-hed-ciu32f003f5p6tr.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "24KB",
+        "ramSize": "3KB",
+        "package": "TSSOP20-6.5x4.4",
+        "supplyVoltage": "1.8V-5.5V",
+        "operatingTemperature": "-40~85°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5p6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5p6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5p6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5p6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5p6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5p6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5p6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32F003F5P7TU",
+      "page": "original-hed-ciu32f003f5p7tu.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "24KB",
+        "ramSize": "3KB",
+        "package": "TSSOP20-6.5x4.4",
+        "supplyVoltage": "1.8V-5.5V",
+        "operatingTemperature": "-40~105°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5p7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5p7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5p7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5p7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5p7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5p7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5p7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32F003F5U6TR",
+      "page": "original-hed-ciu32f003f5u6tr.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "24KB",
+        "ramSize": "3KB",
+        "package": "QFN20-3x3",
+        "supplyVoltage": "1.8V-5.5V",
+        "operatingTemperature": "-40~85°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5u6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5u6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5u6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5u6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5u6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5u6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5u6tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32F003F5U7TR",
+      "page": "original-hed-ciu32f003f5u7tr.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "24KB",
+        "ramSize": "3KB",
+        "package": "QFN20-3x3",
+        "supplyVoltage": "1.8V-5.5V",
+        "operatingTemperature": "-40~105°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003f5u7tr",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32F003W5S6TU",
+      "page": "original-hed-ciu32f003w5s6tu.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "24KB",
+        "ramSize": "3KB",
+        "package": "SOP16-9.9x3.9",
+        "supplyVoltage": "1.8V-5.5V",
+        "operatingTemperature": "-40~85°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003w5s6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003w5s6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003w5s6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003w5s6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003w5s6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003w5s6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003w5s6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32F003W15S6TU",
+      "page": "original-hed-ciu32f003w15s6tu.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "24KB",
+        "ramSize": "3KB",
+        "package": "SOP16-9.9x3.9",
+        "supplyVoltage": "1.8V-5.5V",
+        "operatingTemperature": "-40~85°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003w15s6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003w15s6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003w15s6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003w15s6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003w15s6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003w15s6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003w15s6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32F003J5S6TU",
+      "page": "original-hed-ciu32f003j5s6tu.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "48MHz",
+        "flashSize": "24KB",
+        "ramSize": "3KB",
+        "package": "SOP8-4.9x3.9",
+        "supplyVoltage": "1.8V-5.5V",
+        "operatingTemperature": "-40~85°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003j5s6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003j5s6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003j5s6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003j5s6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003j5s6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003j5s6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32f003j5s6tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
+    },
+    {
+      "manufacturer": "HED",
+      "mpn": "CIU32M040E8M7TU",
+      "page": "original-hed-ciu32m040e8m7tu.html",
+      "categoryId": "embedded-memory",
+      "typeId": "microcontrollers",
+      "role": "原厂",
+      "industries": [
+        "industrial"
+      ],
+      "applications": [
+        "industrial-control",
+        "motor-drives"
+      ],
+      "attributes": {
+        "core": "ARM Cortex-M0+",
+        "clockFrequency": "72MHz",
+        "flashSize": "64KB",
+        "ramSize": "8KB",
+        "package": "SSOP24-8.65x3.9",
+        "supplyVoltage": "2.0V~5.5V",
+        "operatingTemperature": "-40~105°C"
+      },
+      "attributeSources": {
+        "core": {
+          "url": "hed-mcu-selection-guide.html#ciu32m040e8m7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "clockFrequency": {
+          "url": "hed-mcu-selection-guide.html#ciu32m040e8m7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "flashSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32m040e8m7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "ramSize": {
+          "url": "hed-mcu-selection-guide.html#ciu32m040e8m7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "package": {
+          "url": "hed-mcu-selection-guide.html#ciu32m040e8m7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "supplyVoltage": {
+          "url": "hed-mcu-selection-guide.html#ciu32m040e8m7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        },
+        "operatingTemperature": {
+          "url": "hed-mcu-selection-guide.html#ciu32m040e8m7tu",
+          "checkedAt": "2026-12-27",
+          "sourceDate": "2026-10-14"
+        }
+      },
+      "applicationNote": "Review pinout, firmware, peripheral requirements and mechanical dimensions for the industrial design.",
+      "applicationSource": "hed-mcu-selection-guide.html"
     }
   ],
   "applicationReview": [
