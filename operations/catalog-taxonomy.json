@@ -840,7 +840,8 @@
       "categoryId": "power-semiconductors",
       "typeId": "silicon-mosfets",
       "attributes": {
-        "package": "TDSON-8-EP(5x6)"
+        "package": "TDSON-8-EP(5x6)",
+        "orderableCode": "BSC010N04LSIATMA1"
       },
       "attributeSources": {
         "package": {
@@ -2100,10 +2101,10 @@
       "categoryId": "capacitors",
       "typeId": "mlcc",
       "attributes": {
-        "package": "1210",
-        "ratedVoltage": "50V",
+        "package": "1210 (3225M)",
+        "ratedVoltage": "50 V",
         "temperatureCharacteristic": "X7R",
-        "capacitance": "470nF"
+        "capacitance": "0.47 µF"
       },
       "attributeSources": {
         "package": {
@@ -2148,10 +2149,10 @@
       "categoryId": "capacitors",
       "typeId": "mlcc",
       "attributes": {
-        "package": "1210",
-        "ratedVoltage": "100V",
+        "package": "1210 (3225M)",
+        "ratedVoltage": "100 V",
         "temperatureCharacteristic": "X7R",
-        "capacitance": "470nF"
+        "capacitance": "0.47 µF"
       },
       "attributeSources": {
         "package": {
@@ -2244,10 +2245,10 @@
       "categoryId": "capacitors",
       "typeId": "mlcc",
       "attributes": {
-        "package": "1210",
-        "ratedVoltage": "16V",
+        "package": "1210 (3225M)",
+        "ratedVoltage": "16 V",
         "temperatureCharacteristic": "X6S",
-        "capacitance": "22µF"
+        "capacitance": "22 µF"
       },
       "attributeSources": {
         "package": {
@@ -3982,7 +3983,7 @@
         "package": "1210",
         "ratedVoltage": "50V",
         "temperatureCharacteristic": "X7R",
-        "capacitance": "470nF"
+        "capacitance": "470 nF"
       },
       "attributeSources": {
         "package": {
@@ -6679,6 +6680,86 @@
       ],
       "applicationNote": "Effective capacitance falls with DC bias; verify manufacturer bias curves, ripple, board flex, pad pattern and temperature. Nominal capacitance is not guaranteed operating capacitance. Not asserted to be server-qualified. Factory confirmation of exact termination/tolerance and availability is required. Evidence: TDS-SMDMLCC-0028 Rev.6, PDF p1 ordering key and p4 rating matrix.",
       "applicationSource": "https://datasheets.kyocera-avx.com/X7RDielectric.pdf"
+    },
+    {
+      "manufacturer": "ROHM",
+      "mpn": "SCT3040KLGC11",
+      "page": "candidate-rohm-sct3040klgc11.html",
+      "categoryId": "power-semiconductors",
+      "typeId": "sic-mosfets",
+      "attributes": {
+        "package": "TO-247N",
+        "drainSourceVoltage": "1200 V",
+        "material": "Silicon carbide (SiC)"
+      },
+      "attributeSources": {
+        "package": {
+          "sheet": "参数",
+          "row": 702,
+          "parameter": "Package"
+        },
+        "drainSourceVoltage": {
+          "sheet": "参数",
+          "row": 704,
+          "parameter": "Drain-source voltage"
+        },
+        "material": {
+          "sheet": "物料",
+          "row": 146,
+          "field": "产品子类",
+          "value": "SiC MOSFETs"
+        }
+      },
+      "role": "亚洲候选",
+      "industries": [
+        "energy",
+        "ai"
+      ],
+      "applications": [
+        "power-conversion",
+        "server-power"
+      ],
+      "applicationNote": "Engineering candidate; verify gate drive, losses, thermal design and footprint for the exact application."
+    },
+    {
+      "manufacturer": "ROHM",
+      "mpn": "SCT3040KRC15",
+      "page": "candidate-rohm-sct3040krc15.html",
+      "categoryId": "power-semiconductors",
+      "typeId": "sic-mosfets",
+      "attributes": {
+        "package": "TO-247-4L",
+        "drainSourceVoltage": "1200 V",
+        "material": "Silicon carbide (SiC)"
+      },
+      "attributeSources": {
+        "package": {
+          "sheet": "参数",
+          "row": 714,
+          "parameter": "Package"
+        },
+        "drainSourceVoltage": {
+          "sheet": "参数",
+          "row": 716,
+          "parameter": "Drain-source voltage"
+        },
+        "material": {
+          "sheet": "物料",
+          "row": 147,
+          "field": "产品子类",
+          "value": "SiC MOSFETs"
+        }
+      },
+      "role": "亚洲候选",
+      "industries": [
+        "energy",
+        "ai"
+      ],
+      "applications": [
+        "power-conversion",
+        "server-power"
+      ],
+      "applicationNote": "Engineering candidate; verify gate drive, losses, thermal design and footprint for the exact application."
     }
   ],
   "applicationReview": [

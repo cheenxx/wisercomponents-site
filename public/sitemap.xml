@@ -97,6 +97,12 @@
     <loc>https://wisercomponents.com/candidate-nce-power-ncep40t15agu</loc>
   </url>
   <url>
+    <loc>https://wisercomponents.com/candidate-rohm-sct3040klgc11</loc>
+  </url>
+  <url>
+    <loc>https://wisercomponents.com/candidate-rohm-sct3040krc15</loc>
+  </url>
+  <url>
     <loc>https://wisercomponents.com/candidate-sgmicro-sgm8551xn5g-tr</loc>
   </url>
   <url>
@@ -227,6 +233,9 @@
   </url>
   <url>
     <loc>https://wisercomponents.com/manufacturer-onsemi</loc>
+  </url>
+  <url>
+    <loc>https://wisercomponents.com/manufacturer-rohm</loc>
   </url>
   <url>
     <loc>https://wisercomponents.com/manufacturer-stmicroelectronics</loc>

@@ -1,0 +1,320 @@
+{
+  "checkedAt": "2026-12-27T03:25:39.810Z",
+  "searches": [
+    {
+      "mpn": "IMW120R045M1XKSA1",
+      "found": true
+    },
+    {
+      "mpn": "SCT3040KLGC11",
+      "found": true
+    },
+    {
+      "mpn": "C3M0030090K",
+      "found": true
+    },
+    {
+      "mpn": "SCT3040KRC15",
+      "found": true
+    },
+    {
+      "mpn": "BSC010N04LSI",
+      "found": true
+    },
+    {
+      "mpn": "NCEP40T15AGU",
+      "found": true
+    },
+    {
+      "mpn": "GRM32MR71H474KA01L",
+      "found": true
+    },
+    {
+      "mpn": "1210B474K500NT",
+      "found": true
+    },
+    {
+      "mpn": "GRM32MR72A474KA01L",
+      "found": true
+    },
+    {
+      "mpn": "AM10B474K101NT",
+      "found": true
+    },
+    {
+      "mpn": "GRM32NC81C226ME15L",
+      "found": true
+    },
+    {
+      "mpn": "1210B226K500NT",
+      "found": true
+    },
+    {
+      "mpn": "C3216X5R1V226MTJ00E",
+      "found": true
+    },
+    {
+      "mpn": "HGC1206R5226M350NSPJ",
+      "found": true
+    },
+    {
+      "mpn": "BSC010N04LSIATMA1",
+      "found": true
+    }
+  ],
+  "filters": [
+    {
+      "query": "category=power-semiconductors",
+      "mpn": "SCT3040KLGC11",
+      "found": true
+    },
+    {
+      "query": "category=power-semiconductors",
+      "mpn": "SCT3040KRC15",
+      "found": true
+    },
+    {
+      "query": "type=sic-mosfets",
+      "mpn": "SCT3040KLGC11",
+      "found": true
+    },
+    {
+      "query": "type=sic-mosfets",
+      "mpn": "SCT3040KRC15",
+      "found": true
+    },
+    {
+      "query": "industry=ai",
+      "mpn": "SCT3040KLGC11",
+      "found": true
+    },
+    {
+      "query": "industry=ai",
+      "mpn": "SCT3040KRC15",
+      "found": true
+    },
+    {
+      "query": "category=power-semiconductors&type=sic-mosfets&industry=ai",
+      "mpn": "SCT3040KLGC11",
+      "found": true
+    },
+    {
+      "query": "category=power-semiconductors&type=sic-mosfets&industry=ai",
+      "mpn": "SCT3040KRC15",
+      "found": true
+    }
+  ],
+  "layouts": [
+    {
+      "f": "index.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "f": "shortage-watch.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "f": "components.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "f": "industry-ai.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "f": "industry-energy.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "f": "collection-power-semiconductors.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "f": "manufacturer-rohm.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "f": "original-infineon-imw120r045m1xksa1.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "f": "candidate-rohm-sct3040klgc11.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "f": "original-wolfspeed-c3m0030090k.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "f": "candidate-rohm-sct3040krc15.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "f": "original-infineon-bsc010n04lsi.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "f": "candidate-nce-power-ncep40t15agu.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "f": "original-murata-electronics-grm32mr71h474ka01l.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "f": "candidate-fh-guangdong-fenghua-advanced-tech-1210b474k500nt.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "f": "original-murata-electronics-grm32mr72a474ka01l.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "f": "candidate-fh-guangdong-fenghua-advanced-tech-am10b474k101nt.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "f": "original-murata-electronics-grm32nc81c226me15l.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "f": "candidate-fh-guangdong-fenghua-advanced-tech-1210b226k500nt.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "f": "original-tdk-c3216x5r1v226mtj00e.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "f": "candidate-chinocera-hgc1206r5226m350nspj.html",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "f": "index.html",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "f": "shortage-watch.html",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "f": "components.html",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "f": "industry-ai.html",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "f": "industry-energy.html",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "f": "collection-power-semiconductors.html",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "f": "manufacturer-rohm.html",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "f": "original-infineon-imw120r045m1xksa1.html",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "f": "candidate-rohm-sct3040klgc11.html",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "f": "original-wolfspeed-c3m0030090k.html",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "f": "candidate-rohm-sct3040krc15.html",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "f": "original-infineon-bsc010n04lsi.html",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "f": "candidate-nce-power-ncep40t15agu.html",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "f": "original-murata-electronics-grm32mr71h474ka01l.html",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "f": "candidate-fh-guangdong-fenghua-advanced-tech-1210b474k500nt.html",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "f": "original-murata-electronics-grm32mr72a474ka01l.html",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "f": "candidate-fh-guangdong-fenghua-advanced-tech-am10b474k101nt.html",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "f": "original-murata-electronics-grm32nc81c226me15l.html",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "f": "candidate-fh-guangdong-fenghua-advanced-tech-1210b226k500nt.html",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "f": "original-tdk-c3216x5r1v226mtj00e.html",
+      "width": 1280,
+      "overflow": false
+    },
+    {
+      "f": "candidate-chinocera-hgc1206r5226m350nspj.html",
+      "width": 1280,
+      "overflow": false
+    }
+  ],
+  "issues": []
+}

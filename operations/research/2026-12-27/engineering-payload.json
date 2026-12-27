@@ -1,0 +1,914 @@
+{
+  "reviewedAt": "2026-12-27T03:12:49.399588+00:00",
+  "newProducts": [
+    {
+      "mpn": "SCT3040KLGC11",
+      "mfr": "ROHM",
+      "page": "candidate-rohm-sct3040klgc11.html",
+      "name": "1200 V silicon carbide MOSFET",
+      "summary": "1200 V N-channel SiC MOSFET; TO-247N; 40 mΩ typical at VGS = 18 V, ID = 20 A, Tj = 25 °C.",
+      "description": "N-channel silicon-carbide MOSFET with a 1200 V drain-source rating and manufacturer-recommended 0 / +18 V gate drive.",
+      "categoryId": "power-semiconductors",
+      "typeId": "sic-mosfets",
+      "typeLabel": "SiC MOSFETs",
+      "params": [
+        [
+          "Package",
+          "TO-247N"
+        ],
+        [
+          "Pin assignment",
+          "1 Gate; 2 Drain; 3 Source"
+        ],
+        [
+          "Drain-source voltage",
+          "1200 V"
+        ],
+        [
+          "Drain-source on-resistance",
+          "40 mΩ typical; 52 mΩ maximum at VGS = 18 V, ID = 20 A, Tj = 25 °C"
+        ],
+        [
+          "Continuous drain current",
+          "55 A at Tc = 25 °C; 39 A at Tc = 100 °C, limited by Tj and maximum RthJC"
+        ],
+        [
+          "Maximum junction temperature",
+          "175 °C"
+        ],
+        [
+          "Storage temperature",
+          "−55 to +175 °C"
+        ],
+        [
+          "Recommended gate drive",
+          "0 / +18 V"
+        ],
+        [
+          "Gate-source DC rating",
+          "−4 to +22 V"
+        ],
+        [
+          "Thermal resistance junction-case",
+          "0.44 K/W typical; 0.57 K/W maximum"
+        ],
+        [
+          "Total gate charge",
+          "107 nC typical at VDS = 600 V, ID = 20 A, VGS = 18 V"
+        ],
+        [
+          "Product status",
+          "Active (manufacturer page checked 2026-12-27)"
+        ]
+      ],
+      "docs": [
+        {
+          "label": "ROHM SCT3040KL datasheet",
+          "url": "https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kl-e.pdf",
+          "localFile": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\engineering-2026-12-27\\rohm-sct3040kl.pdf"
+        },
+        {
+          "label": "ROHM exact ordering-number and status page",
+          "url": "https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kl-product"
+        }
+      ],
+      "imageLocal": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\engineering-2026-12-27\\rohm-sct3040kl-package-outline.png",
+      "imageCaption": "Package outline from ROHM manufacturer datasheet; not a stock photograph.",
+      "industries": [
+        "energy",
+        "ai"
+      ],
+      "applications": [
+        "power-conversion",
+        "server-power"
+      ],
+      "engineeringApproval": "not customer approved",
+      "orderingNote": "Exact full ordering number is stated in the fetched ROHM Product Detail panel; linked datasheet uses the base family designation."
+    },
+    {
+      "mpn": "SCT3040KRC15",
+      "mfr": "ROHM",
+      "page": "candidate-rohm-sct3040krc15.html",
+      "name": "1200 V silicon carbide MOSFET",
+      "summary": "1200 V N-channel SiC MOSFET; TO-247-4L; 40 mΩ typical at VGS = 18 V, ID = 20 A, Tj = 25 °C.",
+      "description": "N-channel silicon-carbide MOSFET with a 1200 V drain-source rating and manufacturer-recommended 0 / +18 V gate drive.",
+      "categoryId": "power-semiconductors",
+      "typeId": "sic-mosfets",
+      "typeLabel": "SiC MOSFETs",
+      "params": [
+        [
+          "Package",
+          "TO-247-4L"
+        ],
+        [
+          "Pin assignment",
+          "1 Drain; 2 Power source; 3 Driver source; 4 Gate"
+        ],
+        [
+          "Drain-source voltage",
+          "1200 V"
+        ],
+        [
+          "Drain-source on-resistance",
+          "40 mΩ typical; 52 mΩ maximum at VGS = 18 V, ID = 20 A, Tj = 25 °C"
+        ],
+        [
+          "Continuous drain current",
+          "55 A at Tc = 25 °C; 39 A at Tc = 100 °C, limited by Tj and maximum RthJC"
+        ],
+        [
+          "Maximum junction temperature",
+          "175 °C"
+        ],
+        [
+          "Storage temperature",
+          "−55 to +175 °C"
+        ],
+        [
+          "Recommended gate drive",
+          "0 / +18 V"
+        ],
+        [
+          "Gate-source DC rating",
+          "−4 to +22 V"
+        ],
+        [
+          "Thermal resistance junction-case",
+          "0.44 K/W typical; 0.57 K/W maximum"
+        ],
+        [
+          "Total gate charge",
+          "107 nC typical at VDS = 600 V, ID = 20 A, VGS = 18 V"
+        ],
+        [
+          "Product status",
+          "Active (manufacturer page checked 2026-12-27)"
+        ]
+      ],
+      "docs": [
+        {
+          "label": "ROHM SCT3040KR datasheet",
+          "url": "https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kr-e.pdf",
+          "localFile": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\engineering-2026-12-27\\rohm-sct3040kr.pdf"
+        },
+        {
+          "label": "ROHM exact ordering-number and status page",
+          "url": "https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kr-product"
+        }
+      ],
+      "imageLocal": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\engineering-2026-12-27\\rohm-sct3040kr-package-outline.png",
+      "imageCaption": "Package outline from ROHM manufacturer datasheet; not a stock photograph.",
+      "industries": [
+        "energy",
+        "ai"
+      ],
+      "applications": [
+        "power-conversion",
+        "server-power"
+      ],
+      "engineeringApproval": "not customer approved",
+      "orderingNote": "Exact full ordering number is stated in the fetched ROHM Product Detail panel; linked datasheet uses the base family designation."
+    }
+  ],
+  "comparisons": [
+    {
+      "originalMpn": "IMW120R045M1XKSA1",
+      "candidateMpn": "SCT3040KLGC11",
+      "originalPage": "original-infineon-imw120r045m1xksa1.html",
+      "candidatePage": "candidate-rohm-sct3040klgc11.html",
+      "summaryEn": "ROHM SCT3040KLGC11 is an engineering candidate for redesign or requalification of legacy 1200 V IMW120R045M1 applications. Both use three-lead packages with Gate/Drain/Source on pins 1/2/3. Gate-drive voltage, switching behavior and mechanical tolerances require review; this is not a drop-in approval.",
+      "rows": [
+        {
+          "parameter": "Voltage class",
+          "original": "1200 V",
+          "candidate": "1200 V",
+          "implication": "Same nominal blocking-voltage class; retain application-specific transient and derating margins."
+        },
+        {
+          "parameter": "Package and pins",
+          "original": "PG-TO247-3; 1 G, 2 D, 3 S",
+          "candidate": "TO-247N; 1 G, 2 D, 3 S",
+          "implication": "Pin functions match; package names alone do not establish mechanical interchangeability."
+        },
+        {
+          "parameter": "Body / lead pitch",
+          "original": "Width 15.70–16.13 mm; body length 20.80–21.10 mm; thickness 4.83–5.21 mm; pitch 5.44 mm BSC",
+          "candidate": "Width 16.0 ±0.3 mm; body length 21.0 ±0.3 mm; thickness 5.0 ±0.2 mm; pitch 5.45 mm",
+          "implication": "Check PCB holes, heatsink clearance, insulating pad, lead forming and mounting-hole alignment. ROHM body tolerance extends beyond the original range."
+        },
+        {
+          "parameter": "On-resistance at 25 °C",
+          "original": "45 mΩ typ / 59 mΩ max at VGS = 15 V, ID = 20 A",
+          "candidate": "40 mΩ typ / 52 mΩ max at VGS = 18 V, ID = 20 A",
+          "implication": "Different gate voltages: the lower listed value is not evidence of lower loss on the existing 15 V driver."
+        },
+        {
+          "parameter": "Continuous current",
+          "original": "52 A at Tc = 25 °C; 36 A at Tc = 100 °C",
+          "candidate": "55 A at Tc = 25 °C; 39 A at Tc = 100 °C",
+          "implication": "Datasheet limits with junction/thermal conditions, not guaranteed system operating current."
+        },
+        {
+          "parameter": "Temperature",
+          "original": "Tj −55 to +175 °C; storage −55 to +150 °C",
+          "candidate": "Tj max 175 °C; storage −55 to +175 °C",
+          "implication": "Both have a 175 °C junction ceiling; do not confuse storage and operating ranges."
+        },
+        {
+          "parameter": "Recommended gate drive",
+          "original": "0 / +15 V",
+          "candidate": "0 / +18 V; datasheet cautions against on-state VGS below 13 V",
+          "implication": "Review driver supply, UVLO, turn-on undervoltage, gate ringing and bias transients."
+        },
+        {
+          "parameter": "Gate charge",
+          "original": "52 nC typ at VDD = 800 V, ID = 20 A, VGS = 0/15 V",
+          "candidate": "107 nC typ at VDS = 600 V, ID = 20 A, VGS = 18 V",
+          "implication": "Conditions differ. Recalculate driver power and measure switching loss rather than assuming timing equivalence."
+        },
+        {
+          "parameter": "Short-circuit evidence",
+          "original": "3 µs at VDD = 800 V, VGS,on = 15 V, Tj,start = 25 °C and VDS,peak < 1200 V",
+          "candidate": "No corresponding guaranteed short-circuit withstand value found in reviewed datasheet",
+          "implication": "Do not transfer the original 3 µs protection budget. Validate fault detection and turn-off against manufacturer guidance."
+        },
+        {
+          "parameter": "Qualification",
+          "original": "Industrial qualification according to relevant JEDEC 47/20/22 tests",
+          "candidate": "Pb-free / RoHS stated; no equivalent exact-part JEDEC/AEC qualification claim established by this review",
+          "implication": "RoHS is not a safety, automotive or system qualification."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Infineon IMW120R045M1 Rev 2.6, 2020-12-11, pp.1,3,5–7,14",
+          "url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-imw120r045m1-datasheet-en.pdf",
+          "localFile": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\engineering-2026-12-27\\infineon-imw.pdf"
+        },
+        {
+          "label": "ROHM SCT3040KL Rev.006, 2022-11-13, pp.1–4,13",
+          "url": "https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kl-e.pdf",
+          "localFile": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\engineering-2026-12-27\\rohm-sct3040kl.pdf"
+        },
+        {
+          "label": "ROHM full ordering number SCT3040KLGC11 and Active status",
+          "url": "https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kl-product"
+        }
+      ],
+      "limitsEn": "Evaluate only in a defined industrial converter with compatible voltage/current duty, cooling and gate-driver redesign where needed. Complete double-pulse switching tests, thermal validation, fault protection, EMI and mechanical fit checks. No customer approval or guaranteed interchangeability is claimed.",
+      "reviewScope": "Fresh manufacturer PDFs downloaded and key electrical/package pages visually checked on 2026-12-27."
+    },
+    {
+      "originalMpn": "C3M0030090K",
+      "candidateMpn": "SCT3040KRC15",
+      "originalPage": "original-wolfspeed-c3m0030090k.html",
+      "candidatePage": "candidate-rohm-sct3040krc15.html",
+      "summaryEn": "ROHM SCT3040KRC15 is a 1200 V four-lead SiC engineering candidate to evaluate for legacy C3M0030090K designs. Its higher voltage rating comes with different resistance, current and gate-drive requirements. It is a redesign/requalification option, not a performance-equivalent replacement.",
+      "rows": [
+        {
+          "parameter": "Voltage class",
+          "original": "900 V",
+          "candidate": "1200 V",
+          "implication": "Higher nominal blocking voltage does not establish equivalent loss or system performance."
+        },
+        {
+          "parameter": "Pin functions",
+          "original": "1 Drain/tab; 2 Power source; 3 Driver source; 4 Gate",
+          "candidate": "1 Drain; 2 Power source; 3 Driver source; 4 Gate",
+          "implication": "Function sequence matches. Keep power-source and Kelvin/driver-source paths distinct."
+        },
+        {
+          "parameter": "Package dimensions",
+          "original": "TO-247-4L; width 15.75–16.13 mm; body length 23.30–23.63 mm; thickness 4.83–5.21 mm",
+          "candidate": "TO-247-4L; width 16.00 ±0.20 mm; body length 23.45 ±0.20 mm; thickness 5.00 ±0.20 mm",
+          "implication": "Similar envelope, different tolerance limits. Check lead spacing, pad/hole locations, creepage, insulator and heatsink stack."
+        },
+        {
+          "parameter": "On-resistance",
+          "original": "30 mΩ typ / 39 mΩ max at VGS = 15 V, ID = 35 A, Tc = 25 °C",
+          "candidate": "40 mΩ typ / 52 mΩ max at VGS = 18 V, ID = 20 A, Tj = 25 °C",
+          "implication": "Higher listed resistance under a different test condition; conduction-loss and thermal margins require recalculation."
+        },
+        {
+          "parameter": "Continuous drain current",
+          "original": "73 A at Tc = 25 °C; 48 A at Tc = 100 °C, VGS = 15 V, Tj ≤150 °C",
+          "candidate": "55 A at Tc = 25 °C; 39 A at Tc = 100 °C, limited by Tj and maximum RthJC",
+          "implication": "Candidate current rating is lower. Do not substitute at the original maximum load."
+        },
+        {
+          "parameter": "Junction temperature",
+          "original": "−40 to +150 °C",
+          "candidate": "175 °C maximum",
+          "implication": "A higher junction ceiling does not compensate automatically for higher conduction loss or different reliability conditions."
+        },
+        {
+          "parameter": "Gate drive",
+          "original": "Operational −4/+15 V; recommended turn-on +15 V ±5%",
+          "candidate": "Recommended 0/+18 V; DC gate rating −4 to +22 V",
+          "implication": "Existing −4 V turn-off lies at the candidate negative limit and leaves no undershoot margin. Revisit bias and clamping."
+        },
+        {
+          "parameter": "Gate charge",
+          "original": "74 nC typ at VDS = 600 V, ID = 35 A, VGS = −4/15 V",
+          "candidate": "107 nC typ at VDS = 600 V, ID = 20 A, VGS = 18 V",
+          "implication": "Different conditions and driver demand; requalify gate-drive strength, dead time and switching transients."
+        },
+        {
+          "parameter": "Switching-energy comparison",
+          "original": "Body-diode Eon 133 µJ / Eoff 111 µJ at 600 V, 35 A, −4/15 V, RGext 2.5 Ω, Tj 150 °C",
+          "candidate": "Eon 341 µJ / Eoff 130 µJ at 600 V, 30 A, 0/18 V, RG 0 Ω, Tj 25 °C",
+          "implication": "The test setups and temperatures differ; do not rank efficiency using these figures without matched testing."
+        },
+        {
+          "parameter": "Compliance / certification",
+          "original": "RoHS and halogen-free stated",
+          "candidate": "RoHS and Pb-free plating stated",
+          "implication": "Neither statement establishes application approval or a system safety certification."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Wolfspeed C3M0030090K Rev.07, September 2024, pp.1–2,9",
+          "url": "https://assets.wolfspeed.com/uploads/2024/01/Wolfspeed_C3M0030090K_data_sheet.pdf",
+          "localFile": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\engineering-2026-12-27\\wolfspeed-c3m0030090k.pdf"
+        },
+        {
+          "label": "ROHM SCT3040KR Rev.003, 2022-11-09, pp.1–4,13",
+          "url": "https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kr-e.pdf",
+          "localFile": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\engineering-2026-12-27\\rohm-sct3040kr.pdf"
+        },
+        {
+          "label": "ROHM exact ordering number SCT3040KRC15 and Active status",
+          "url": "https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kr-product"
+        }
+      ],
+      "limitsEn": "Consider only where the lower current capability and higher resistance fit the actual duty cycle. Redesign or requalify gate bias, Kelvin routing, thermal system, fault protection, switching loss, EMI and mechanical fit. No drop-in or customer-approved claim.",
+      "reviewScope": "Fresh manufacturer PDFs downloaded; electrical tables, pin assignments and package dimensions visually checked on 2026-12-27."
+    },
+    {
+      "originalMpn": "BSC010N04LSI",
+      "candidateMpn": "NCEP40T15AGU",
+      "originalPage": "original-infineon-bsc010n04lsi.html",
+      "candidatePage": "candidate-nce-power-ncep40t15agu.html",
+      "summaryEn": "Both parts are 40 V N-channel MOSFETs with pins 1–3 Source, 4 Gate and 5–8 Drain. NCEP40T15AGU remains an engineering candidate for a suitable 10 V gate-drive design; its datasheet does not provide the original part’s 4.5 V on-resistance guarantee.",
+      "rows": [
+        {
+          "parameter": "Package",
+          "original": "TDSON-8 FL, enlarged source interconnection",
+          "candidate": "DFN5X6-8L",
+          "implication": "Pin functions match, but source-terminal geometry and exposed metal differ; verify the actual PCB land pattern."
+        },
+        {
+          "parameter": "Mechanical envelope",
+          "original": "D 4.80–5.35 mm; E 5.70–6.10 mm; height 0.90–1.20 mm; pitch 1.27 mm",
+          "candidate": "D1 4.80–5.00 mm; E 5.90–6.10 mm; height 0.90–1.10 mm; pitch 1.27 mm",
+          "implication": "Different dimension definitions and terminal shapes; compare the drawings, not just nominal 5×6 labels."
+        },
+        {
+          "parameter": "On-resistance at 10 V drive",
+          "original": "1.05 mΩ max at ID = 50 A",
+          "candidate": "1.5 mΩ max at ID = 75 A",
+          "implication": "Different current conditions and a higher listed candidate limit; measure conduction and thermal behavior."
+        },
+        {
+          "parameter": "Low-voltage gate drive",
+          "original": "1.4 mΩ max at VGS = 4.5 V, ID = 50 A",
+          "candidate": "No 4.5 V RDS(on) guarantee found",
+          "implication": "Do not treat candidate as a qualified replacement on a 4.5/5 V gate-drive rail."
+        },
+        {
+          "parameter": "Gate threshold",
+          "original": "1.2–2.0 V at ID = 250 µA",
+          "candidate": "2.0–4.0 V at ID = 250 µA",
+          "implication": "Threshold is not a recommended drive voltage; candidate needs different turn-on margin."
+        },
+        {
+          "parameter": "Temperature / gate rating",
+          "original": "Tj −55 to +150 °C; VGS ±20 V",
+          "candidate": "Tj −55 to +150 °C; VGS ±20 V",
+          "implication": "These headline ratings match; all transient and board thermal limits still apply."
+        },
+        {
+          "parameter": "Gate charge",
+          "original": "87 nC typ at 20 V, 50 A, 0–10 V gate",
+          "candidate": "62 nC typ at 20 V, 75 A, 10 V gate",
+          "implication": "Different load current; cannot infer switching-loss equivalence from charge alone."
+        },
+        {
+          "parameter": "Qualification",
+          "original": "Relevant JEDEC target-application qualification, RoHS/halogen-free statements",
+          "candidate": "Pb-free plating; UIS and ΔVDS test statements",
+          "implication": "Not a matched qualification package; no automotive or customer approval established."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Infineon BSC010N04LSI Rev.2.4, pp.1,3–5,10",
+          "url": "https://wisercomponents.com/documents/C534280.pdf"
+        },
+        {
+          "label": "NCE NCEP40T15AGU V3.0, pp.1–2,5",
+          "url": "https://wisercomponents.com/documents/C5119012.pdf"
+        }
+      ],
+      "limitsEn": "Only for low-voltage power stages with peak VDS below the rating after derating. Not for direct 48/54 V bus switching. Verify gate-drive rail, copper/land pattern, dead time, reverse conduction, ringing, SOA and thermal performance.",
+      "reviewScope": "Existing local manufacturer PDF copies and pin/package drawings re-read on 2026-12-27; latest manufacturer revision not independently established."
+    },
+    {
+      "originalMpn": "OPA335AIDBVR",
+      "candidateMpn": "SGM8551XN5G/TR",
+      "originalPage": "original-texas-instruments-opa335aidbvr.html",
+      "candidatePage": "candidate-sgmicro-sgm8551xn5g-tr.html",
+      "summaryEn": "OPA335AIDBVR and SGM8551XN5G/TR share the SOT-23-5 signal pin assignment, but offset, supply current and dynamic specifications differ. Evaluate SGM8551XN5G/TR only where the measurement-error and power budgets tolerate those differences.",
+      "rows": [
+        {
+          "parameter": "Pin assignment",
+          "original": "1 OUT, 2 V−, 3 IN+, 4 IN−, 5 V+",
+          "candidate": "1 OUT, 2 V−, 3 IN+, 4 IN−, 5 V+",
+          "implication": "Signal pin functions match; qualify the actual PCB and assembly process."
+        },
+        {
+          "parameter": "Package / pitch",
+          "original": "DBV/SOT-23-5; body 2.75–3.05 × 1.45–1.75 mm; max height 1.45 mm; pitch 0.95 mm",
+          "candidate": "SOT-23-5; body 2.82–3.02 × 1.50–1.70 mm; max height 1.25 mm; pitch 0.95 mm",
+          "implication": "Compatible nominal package family with different tolerances; check land pattern and solder joint requirements."
+        },
+        {
+          "parameter": "Supply range",
+          "original": "2.7–5.5 V",
+          "candidate": "2.5–5.5 V",
+          "implication": "Shared range is 2.7–5.5 V; exact electrical limits depend on the stated test voltage."
+        },
+        {
+          "parameter": "Input offset at 5 V, 25 °C",
+          "original": "1 µV typ / 5 µV max",
+          "candidate": "12 µV typ / 20 µV max",
+          "implication": "Candidate allows four times the listed maximum initial offset; redo total measurement error and calibration budget."
+        },
+        {
+          "parameter": "Quiescent current at 5 V, 25 °C",
+          "original": "285 µA typ / 350 µA max",
+          "candidate": "465 µA typ / 553 µA max",
+          "implication": "Candidate increases amplifier power consumption; verify battery/thermal budgets."
+        },
+        {
+          "parameter": "Gain bandwidth / slew rate",
+          "original": "2 MHz typ / 1.6 V/µs typ",
+          "candidate": "1.48 MHz typ / 0.84 V/µs typ",
+          "implication": "Test conditions differ; candidate may settle more slowly. Check ADC settling and closed-loop response."
+        },
+        {
+          "parameter": "Input common-mode range",
+          "original": "V− −0.1 V to V+ −1.5 V",
+          "candidate": "0–5 V at VS = 5 V",
+          "implication": "Candidate is rail-to-rail input; changed common-mode behavior does not erase offset/dynamic differences."
+        },
+        {
+          "parameter": "Specified temperature",
+          "original": "−40 to +125 °C",
+          "candidate": "−40 to +125 °C",
+          "implication": "Same specified range; use full-temperature limits in the actual error budget."
+        },
+        {
+          "parameter": "Certification",
+          "original": "No automotive/system qualification established in this review",
+          "candidate": "RoHS/HSF stated; no automotive/system qualification established",
+          "implication": "Do not infer application certification from temperature or package."
+        }
+      ],
+      "sources": [
+        {
+          "label": "TI OPA335 SBOS245D, pp.2–3 and PDF p22 package outline",
+          "url": "https://wisercomponents.com/documents/C364887.pdf"
+        },
+        {
+          "label": "SGMICRO SGM8551XN Rev.A.4, January 2013, pp.2–3 and PDF p10 package",
+          "url": "https://wisercomponents.com/documents/C83748.pdf"
+        }
+      ],
+      "limitsEn": "For a defined low-frequency measurement channel whose calibration, input common-mode range, ADC settling, noise and supply budget have been revalidated. These are engineering comparison candidates, not approved interchangeable parts.",
+      "reviewScope": "Existing local PDF electrical tables and pin/package drawings reviewed 2026-12-27; no new board-level tests."
+    },
+    {
+      "originalMpn": "GRM32MR71H474KA01L",
+      "candidateMpn": "1210B474K500NT",
+      "originalPage": "original-murata-electronics-grm32mr71h474ka01l.html",
+      "candidatePage": "candidate-fh-guangdong-fenghua-advanced-tech-1210b474k500nt.html",
+      "summaryEn": "Fenghua 1210B474K500NT matches the published 470 nF, 50 V, ±10%, X7R nominal class of GRM32MR71H474KA01L. It is a documentation-supported engineering candidate, but its body is thicker and the exact DC-bias/impedance response still needs qualification.",
+      "rows": [
+        {
+          "parameter": "Nominal capacitance / voltage / tolerance",
+          "original": "0.47 µF / 50 V / ±10%",
+          "candidate": "470 nF / 50 V / ±10%",
+          "implication": "Nominal values match in the manufacturer reference sheet and exact-part page."
+        },
+        {
+          "parameter": "Temperature characteristic",
+          "original": "X7R, −55 to +125 °C; ±15% capacitance change over that range",
+          "candidate": "X7R on exact-part manufacturer page; series specification governs the temperature limits",
+          "implication": "Match the exact purchase specification and operating conditions, not only the dielectric code."
+        },
+        {
+          "parameter": "Dimensions",
+          "original": "3.20 ±0.30 × 2.50 ±0.20 × 1.15 ±0.10 mm",
+          "candidate": "3.20 ±0.30 × 2.50 ±0.30 × 1.60 ±0.30 mm",
+          "implication": "Candidate is nominally thicker and has wider width tolerance; check height, pads and assembly clearance."
+        },
+        {
+          "parameter": "Effective capacitance / dynamic behavior",
+          "original": "DC-bias, temperature, AC amplitude and aging must be included",
+          "candidate": "Exact-part DC-bias / impedance / aging curves not obtained",
+          "implication": "Nominal 470 nF does not establish equal effective capacitance or decoupling performance."
+        },
+        {
+          "parameter": "Qualification",
+          "original": "Consumer/industrial reference specification, with application exclusions",
+          "candidate": "General MLCC specification; no exact-part application qualification demonstrated",
+          "implication": "No safety-capacitor, automotive or customer-approval claim."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Murata exact-part reference sheet, July 2026, p.2",
+          "url": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32MR71H474KA01-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173724",
+          "localFile": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\engineering-2026-12-27\\murata-GRM32MR71H474KA01L.pdf"
+        },
+        {
+          "label": "Murata exact ordering-number product page",
+          "url": "https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR71H474KA01L"
+        },
+        {
+          "label": "Fenghua exact-part lookup",
+          "url": "https://www.fhcomp.com/en/product_info/?prod_code=1210B474K500NT"
+        },
+        {
+          "label": "Fenghua general MLCC specification",
+          "url": "https://www.fhcomp.com/uploads/20260922/110905_General%20Series%20Multi-layer%20Ceramic%20Capacitors-A0006.pdf",
+          "localFile": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\engineering-2026-12-27\\fenghua-general.pdf"
+        }
+      ],
+      "limitsEn": "Use only after obtaining both exact purchase specifications and validating effective capacitance under DC bias, ripple/self-heating, impedance, aging, land pattern, reflow/board flex and application reliability. No customer approval. A 50 V capacitor is not suitable for direct connection to a 54 V bus.",
+      "reviewScope": "Fresh Murata exact-part PDF p2 visually checked; fresh Fenghua exact-part page parameters checked. Full electrical interchangeability and board qualification not completed."
+    },
+    {
+      "originalMpn": "GRM32MR72A474KA01L",
+      "candidateMpn": "AM10B474K101NT",
+      "originalPage": "original-murata-electronics-grm32mr72a474ka01l.html",
+      "candidatePage": "candidate-fh-guangdong-fenghua-advanced-tech-am10b474k101nt.html",
+      "summaryEn": "The existing AM10B474K101NT cross-reference remains a preliminary documentation lead. The Murata original specification is verified, but the candidate manufacturer lookup did not provide a usable exact-part specification. No replacement qualification has been established.",
+      "rows": [
+        {
+          "parameter": "Verified original nominal specification",
+          "original": "0.47 µF / 100 V / ±10% / X7R",
+          "candidate": "470 nF / 100 V / ±10% / X7R / 1210 — existing catalog entry only, not reverified manufacturer evidence",
+          "implication": "Candidate exact-part lookup returned an error page despite HTTP 200. Candidate nominal values must not be treated as confirmed by this review."
+        },
+        {
+          "parameter": "Original geometry / temperature",
+          "original": "3.20 ±0.30 × 2.50 ±0.20 mm; thickness 1.15 ±0.10 mm; −55 to +125 °C",
+          "candidate": "Exact dimensions, thickness and temperature guarantee not established",
+          "implication": "No mechanical-fit conclusion; obtain candidate drawing and approved purchase specification."
+        },
+        {
+          "parameter": "Dynamic characteristics",
+          "original": "Bias, AC level, aging and temperature change effective capacitance",
+          "candidate": "Exact-part DC-bias, impedance/ESR and aging evidence missing",
+          "implication": "Do not infer dynamic equivalence from nominal capacitance or a higher catalog voltage."
+        },
+        {
+          "parameter": "Review stage",
+          "original": "Manufacturer original specification obtained",
+          "candidate": "Preliminary documentation review — manufacturer candidate evidence incomplete",
+          "implication": "Retain as a research lead only; do not release a production substitution."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Murata exact-part reference sheet, July 2026, p.2",
+          "url": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32MR72A474KA01-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173734",
+          "localFile": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\engineering-2026-12-27\\murata-GRM32MR72A474KA01L.pdf"
+        },
+        {
+          "label": "Murata exact ordering-number product page",
+          "url": "https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR72A474KA01L"
+        },
+        {
+          "label": "Fenghua exact-part lookup",
+          "url": "https://www.fhcomp.com/en/product_info/?prod_code=AM10B474K101NT"
+        }
+      ],
+      "limitsEn": "Use only after obtaining both exact purchase specifications and validating effective capacitance under DC bias, ripple/self-heating, impedance, aging, land pattern, reflow/board flex and application reliability. No customer approval. A 50 V capacitor is not suitable for direct connection to a 54 V bus.",
+      "reviewScope": "Fresh Murata PDF reviewed; candidate exact page is unavailable at application level. Catalog-only values are labelled explicitly and must not be promoted to new verified specifications."
+    },
+    {
+      "originalMpn": "GRM32NC81C226ME15L",
+      "candidateMpn": "1210B226K500NT",
+      "originalPage": "original-murata-electronics-grm32nc81c226me15l.html",
+      "candidatePage": "candidate-fh-guangdong-fenghua-advanced-tech-1210b226k500nt.html",
+      "summaryEn": "The existing 1210B226K500NT cross-reference remains a preliminary documentation lead. The Murata original specification is verified, but the candidate manufacturer lookup did not provide a usable exact-part specification. No replacement qualification has been established.",
+      "rows": [
+        {
+          "parameter": "Verified original nominal specification",
+          "original": "22 µF / 16 V / ±20% / X6S",
+          "candidate": "22 µF / 50 V / ±10% / X7R / 1210 — existing catalog entry only, not reverified manufacturer evidence",
+          "implication": "Candidate exact-part lookup returned an error page despite HTTP 200. Candidate nominal values must not be treated as confirmed by this review."
+        },
+        {
+          "parameter": "Catalog dielectric / rating difference",
+          "original": "Verified X6S, 16 V, ±20%",
+          "candidate": "Catalog claims X7R, 50 V, ±10%; not independently verified",
+          "implication": "These are different specifications, not proof of a superior replacement. Confirm authenticity, effective capacitance and purchase availability."
+        },
+        {
+          "parameter": "Original geometry / temperature",
+          "original": "3.20 ±0.30 × 2.50 ±0.20 mm; thickness 1.35 ±0.15 mm; −55 to +105 °C",
+          "candidate": "Exact dimensions, thickness and temperature guarantee not established",
+          "implication": "No mechanical-fit conclusion; obtain candidate drawing and approved purchase specification."
+        },
+        {
+          "parameter": "Dynamic characteristics",
+          "original": "Bias, AC level, aging and temperature change effective capacitance",
+          "candidate": "Exact-part DC-bias, impedance/ESR and aging evidence missing",
+          "implication": "Do not infer dynamic equivalence from nominal capacitance or a higher catalog voltage."
+        },
+        {
+          "parameter": "Review stage",
+          "original": "Manufacturer original specification obtained",
+          "candidate": "Preliminary documentation review — manufacturer candidate evidence incomplete",
+          "implication": "Retain as a research lead only; do not release a production substitution."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Murata exact-part reference sheet, July 2026, p.2",
+          "url": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32NC81C226ME15-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173804",
+          "localFile": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\engineering-2026-12-27\\murata-GRM32NC81C226ME15L.pdf"
+        },
+        {
+          "label": "Murata exact ordering-number product page",
+          "url": "https://pim.murata.com/en-us/pim/details/?partNum=GRM32NC81C226ME15L"
+        },
+        {
+          "label": "Fenghua exact-part lookup",
+          "url": "https://www.fhcomp.com/en/product_info/?prod_code=1210B226K500NT"
+        }
+      ],
+      "limitsEn": "Use only after obtaining both exact purchase specifications and validating effective capacitance under DC bias, ripple/self-heating, impedance, aging, land pattern, reflow/board flex and application reliability. No customer approval. A 50 V capacitor is not suitable for direct connection to a 54 V bus.",
+      "reviewScope": "Fresh Murata PDF reviewed; candidate exact page is unavailable at application level. Catalog-only values are labelled explicitly and must not be promoted to new verified specifications."
+    },
+    {
+      "originalMpn": "C3216X5R1V226MTJ00E",
+      "candidateMpn": "HGC1206R5226M350NSPJ",
+      "originalPage": "original-tdk-c3216x5r1v226mtj00e.html",
+      "candidatePage": "candidate-chinocera-hgc1206r5226m350nspj.html",
+      "summaryEn": "This pair remains a preliminary engineering documentation lead for 22 µF, 35 V, X5R auxiliary-rail capacitance. The catalog nominal class matches, but the exact TDK suffix specification and both parts’ DC-bias performance must be confirmed before substitution.",
+      "rows": [
+        {
+          "parameter": "Nominal catalog class",
+          "original": "22 µF / 35 V / ±20% / X5R / 1206",
+          "candidate": "22 µF / 35 V / ±20% / X5R / 1206",
+          "implication": "These are existing catalog values. They are not proof of matching effective capacitance or availability."
+        },
+        {
+          "parameter": "Manufacturer documentation",
+          "original": "Local TDK C-series general catalog, October 2018; exact MTJ00E suffix not located; current exact-part website returned HTTP 403",
+          "candidate": "Local Chinocera HC202002 general series, 2020-11-16; ordering legend supports R5=X5R, M=±20%, 350=35 V, 1206 size",
+          "implication": "Generic series evidence and ordering-code consistency do not replace an exact-part purchase specification."
+        },
+        {
+          "parameter": "Mechanical / pinout",
+          "original": "Non-polar two-terminal MLCC; exact thickness and termination tolerance pending",
+          "candidate": "1206 series nominal L/W 3.20 ±0.20 × 1.60 ±0.20 mm; P thickness code 1.60 mm in series legend",
+          "implication": "Verify the complete candidate suffix, termination option, actual thickness and PCB land pattern."
+        },
+        {
+          "parameter": "Temperature / dynamics",
+          "original": "X5R class in existing catalog; application-specific curves pending",
+          "candidate": "X5R class in ordering legend; exact-part curves pending",
+          "implication": "Validate temperature range, DC-bias capacitance loss, AC ripple heating, impedance, aging and regulator stability."
+        },
+        {
+          "parameter": "Approval status",
+          "original": "No customer board-level validation supplied",
+          "candidate": "Approval-sheet customer fields blank in local document",
+          "implication": "Blank approval-sheet template does not constitute customer qualification."
+        }
+      ],
+      "sources": [
+        {
+          "label": "TDK general C-series MLCC catalog, October 2018",
+          "url": "https://wisercomponents.com/documents/C342620.pdf"
+        },
+        {
+          "label": "Chinocera HC202002 general MLCC specification, ordering legend / dimensions",
+          "url": "https://wisercomponents.com/documents/C22367834.pdf"
+        },
+        {
+          "label": "TDK exact-part lookup attempted 2026-12-27; HTTP403",
+          "url": "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3216X5R1V226MTJ00E"
+        }
+      ],
+      "limitsEn": "Restricted to a defined low-voltage auxiliary rail within the verified derated voltage envelope; not a direct 48/54 V bus capacitor. Obtain exact-part delivery specifications and test effective capacitance, ripple, thermal and assembly reliability.",
+      "reviewScope": "Local generic PDFs read and code legend checked; exact TDK suffix and full candidate dynamic/qualification data remain incomplete."
+    }
+  ],
+  "candidateUpdates": [
+    {
+      "mpn": "1210B474K500NT",
+      "mfr": "FH (Guangdong Fenghua Advanced Tech)",
+      "params": [
+        [
+          "Capacitance",
+          "470 nF"
+        ],
+        [
+          "Tolerance",
+          "±10%"
+        ],
+        [
+          "Dielectric",
+          "X7R"
+        ],
+        [
+          "Rated DC voltage",
+          "50 V"
+        ],
+        [
+          "Size",
+          "1210"
+        ],
+        [
+          "Dimensions",
+          "3.20 ±0.30 × 2.50 ±0.30 × 1.60 ±0.30 mm"
+        ]
+      ],
+      "docs": [
+        {
+          "label": "Fenghua exact-part specifications checked 2026-12-27",
+          "url": "https://www.fhcomp.com/en/product_info/?prod_code=1210B474K500NT"
+        },
+        {
+          "label": "Fenghua general MLCC specification",
+          "url": "https://www.fhcomp.com/uploads/20260922/110905_General%20Series%20Multi-layer%20Ceramic%20Capacitors-A0006.pdf",
+          "localFile": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\engineering-2026-12-27\\fenghua-general.pdf"
+        }
+      ],
+      "limitation": "Original Murata exact-part electrical specification not yet acquired; no new comparative interchangeability claim."
+    }
+  ],
+  "excludedOrPending": [
+    {
+      "mpn": "AM10B474K101NT / 1210B226K500NT",
+      "reason": "Fresh Fenghua exact-part pages return HTTP200 application errors. Keep explicit preliminary-documentation status; do not add unverified candidate parameters."
+    },
+    {
+      "mpn": "Murata three priority MPNs",
+      "reason": "Original exact specs now obtained from official PIM. Official exact-part lifecycle fields confirmed plannedDiscontinue and productionEndDate 2027-09-30. Older series PDN is not used for exact-part LTB/LTS."
+    }
+  ],
+  "generalLimits": [
+    "Engineering candidates only; no customer approval or successful hardware validation.",
+    "Supply evidence and market inferences belong in narrative, not technical structured data.",
+    "Do not treat distinct gate-drive/test conditions as an apples-to-apples efficiency comparison."
+  ],
+  "originalUpdates": [
+    {
+      "mpn": "GRM32MR71H474KA01L",
+      "mfr": "Murata Electronics",
+      "params": [
+        [
+          "Package",
+          "1210 (3225M)"
+        ],
+        [
+          "Capacitance",
+          "0.47 µF"
+        ],
+        [
+          "Voltage Rating",
+          "50 V"
+        ],
+        [
+          "Tolerance",
+          "±10%"
+        ],
+        [
+          "Temperature Coefficient",
+          "X7R"
+        ],
+        [
+          "Operating Temperature",
+          "−55 to +125 °C"
+        ],
+        [
+          "Dimensions",
+          "3.20 ±0.30 × 2.50 ±0.20 mm; thickness 1.15 ±0.10 mm"
+        ]
+      ],
+      "docs": [
+        {
+          "label": "Murata exact-part reference sheet, July 2026, p.2",
+          "url": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32MR71H474KA01-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173724",
+          "localFile": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\engineering-2026-12-27\\murata-GRM32MR71H474KA01L.pdf"
+        },
+        {
+          "label": "Murata exact ordering-number product page",
+          "url": "https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR71H474KA01L"
+        }
+      ],
+      "lifecycle": "plannedDiscontinue; manufacturer productionEndDate 2027-09-30; not an LTB or LTS date"
+    },
+    {
+      "mpn": "GRM32MR72A474KA01L",
+      "mfr": "Murata Electronics",
+      "params": [
+        [
+          "Package",
+          "1210 (3225M)"
+        ],
+        [
+          "Capacitance",
+          "0.47 µF"
+        ],
+        [
+          "Voltage Rating",
+          "100 V"
+        ],
+        [
+          "Tolerance",
+          "±10%"
+        ],
+        [
+          "Temperature Coefficient",
+          "X7R"
+        ],
+        [
+          "Operating Temperature",
+          "−55 to +125 °C"
+        ],
+        [
+          "Dimensions",
+          "3.20 ±0.30 × 2.50 ±0.20 mm; thickness 1.15 ±0.10 mm"
+        ]
+      ],
+      "docs": [
+        {
+          "label": "Murata exact-part reference sheet, July 2026, p.2",
+          "url": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32MR72A474KA01-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173734",
+          "localFile": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\engineering-2026-12-27\\murata-GRM32MR72A474KA01L.pdf"
+        },
+        {
+          "label": "Murata exact ordering-number product page",
+          "url": "https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR72A474KA01L"
+        }
+      ],
+      "lifecycle": "plannedDiscontinue; manufacturer productionEndDate 2027-09-30; not an LTB or LTS date"
+    },
+    {
+      "mpn": "GRM32NC81C226ME15L",
+      "mfr": "Murata Electronics",
+      "params": [
+        [
+          "Package",
+          "1210 (3225M)"
+        ],
+        [
+          "Capacitance",
+          "22 µF"
+        ],
+        [
+          "Voltage Rating",
+          "16 V"
+        ],
+        [
+          "Tolerance",
+          "±20%"
+        ],
+        [
+          "Temperature Coefficient",
+          "X6S"
+        ],
+        [
+          "Operating Temperature",
+          "−55 to +105 °C"
+        ],
+        [
+          "Dimensions",
+          "3.20 ±0.30 × 2.50 ±0.20 mm; thickness 1.35 ±0.15 mm"
+        ]
+      ],
+      "docs": [
+        {
+          "label": "Murata exact-part reference sheet, July 2026, p.2",
+          "url": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32NC81C226ME15-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173804",
+          "localFile": "C:\\Users\\kevin\\Documents\\Codex\\2026-12-26\\c36c7cdc-df31-4585-8aa3-f226991a3180\\work\\engineering-2026-12-27\\murata-GRM32NC81C226ME15L.pdf"
+        },
+        {
+          "label": "Murata exact ordering-number product page",
+          "url": "https://pim.murata.com/en-us/pim/details/?partNum=GRM32NC81C226ME15L"
+        }
+      ],
+      "lifecycle": "plannedDiscontinue; manufacturer productionEndDate 2027-09-30; not an LTB or LTS date"
+    }
+  ]
+}

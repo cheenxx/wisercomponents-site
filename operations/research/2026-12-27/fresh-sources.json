@@ -1,0 +1,23 @@
+[
+  {
+    "file": "rohm-sct3040kr.pdf",
+    "url": "https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kr-e.pdf",
+    "status": 200,
+    "bytes": 1424841,
+    "finalUrl": "https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kr-e.pdf"
+  },
+  {
+    "file": "rohm-sct3040kr.html",
+    "url": "https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kr-product",
+    "status": 200,
+    "bytes": 583326,
+    "finalUrl": "https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kr-product"
+  },
+  {
+    "file": "infineon-imw.html",
+    "url": "https://www.infineon.com/part/IMW120R045M1",
+    "status": 200,
+    "bytes": 1879318,
+    "finalUrl": "https://www.infineon.com/part/IMW120R045M1"
+  }
+]

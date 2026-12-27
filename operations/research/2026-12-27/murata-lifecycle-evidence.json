@@ -1,0 +1,248 @@
+[
+  {
+    "mpn": "GRM32MR71H474KA01L",
+    "url": "https://pimapi.murata.com/public/api/pim/v1/products/search",
+    "method": "POST",
+    "requestBody": {
+      "productCategoryId": "ceramicCapacitorSMD",
+      "partNum": "GRM32MR71H474KA01L",
+      "searchCondClass": 3,
+      "languageRegion": "en-us",
+      "pageSize": 20,
+      "page": 1
+    },
+    "observedAt": "2026-12-27T03:17:02.691Z",
+    "status": 200,
+    "fields": {
+      "partNumWithPackageCode": [
+        {
+          "value": "GRM32MR71H474KA01L",
+          "unit": "",
+          "displayName": "GRM32MR71H474KA01L",
+          "tooltips": "",
+          "assetUrl": "",
+          "linkUrl": "",
+          "isFileDownloadable": false
+        },
+        {
+          "value": "GRM32MR71H474KA01K",
+          "unit": "",
+          "displayName": "GRM32MR71H474KA01K",
+          "tooltips": "",
+          "assetUrl": "",
+          "linkUrl": "",
+          "isFileDownloadable": false
+        }
+      ],
+      "alternativeProducts": [
+        {
+          "value": "GRM188D71H105KE01#",
+          "unit": "",
+          "displayName": "GRM188D71H105KE01#",
+          "tooltips": "",
+          "assetUrl": "",
+          "linkUrl": "",
+          "isFileDownloadable": false
+        }
+      ],
+      "productionEndDate": [
+        {
+          "value": "20270930",
+          "unit": "",
+          "displayName": "20270930",
+          "tooltips": "",
+          "assetUrl": "",
+          "linkUrl": "",
+          "isFileDownloadable": false
+        }
+      ],
+      "productionStatus": [
+        {
+          "value": "plannedDiscontinue",
+          "unit": "",
+          "displayName": "To Be Discontinued",
+          "tooltips": "",
+          "assetUrl": "",
+          "linkUrl": "",
+          "isFileDownloadable": false
+        }
+      ],
+      "pcnDocumentUrl": [
+        {
+          "value": "",
+          "unit": "",
+          "displayName": "",
+          "tooltips": "",
+          "assetUrl": "",
+          "linkUrl": "",
+          "isFileDownloadable": false
+        }
+      ]
+    },
+    "artifact": "murata-GRM32MR71H474KA01L.json"
+  },
+  {
+    "mpn": "GRM32MR72A474KA01L",
+    "url": "https://pimapi.murata.com/public/api/pim/v1/products/search",
+    "method": "POST",
+    "requestBody": {
+      "productCategoryId": "ceramicCapacitorSMD",
+      "partNum": "GRM32MR72A474KA01L",
+      "searchCondClass": 3,
+      "languageRegion": "en-us",
+      "pageSize": 20,
+      "page": 1
+    },
+    "observedAt": "2026-12-27T03:17:03.471Z",
+    "status": 200,
+    "fields": {
+      "partNumWithPackageCode": [
+        {
+          "value": "GRM32MR72A474KA01L",
+          "unit": "",
+          "displayName": "GRM32MR72A474KA01L",
+          "tooltips": "",
+          "assetUrl": "",
+          "linkUrl": "",
+          "isFileDownloadable": false
+        },
+        {
+          "value": "GRM32MR72A474KA01K",
+          "unit": "",
+          "displayName": "GRM32MR72A474KA01K",
+          "tooltips": "",
+          "assetUrl": "",
+          "linkUrl": "",
+          "isFileDownloadable": false
+        }
+      ],
+      "alternativeProducts": [
+        {
+          "value": "GRM188D72A105KE01#",
+          "unit": "",
+          "displayName": "GRM188D72A105KE01#",
+          "tooltips": "",
+          "assetUrl": "",
+          "linkUrl": "",
+          "isFileDownloadable": false
+        }
+      ],
+      "productionEndDate": [
+        {
+          "value": "20270930",
+          "unit": "",
+          "displayName": "20270930",
+          "tooltips": "",
+          "assetUrl": "",
+          "linkUrl": "",
+          "isFileDownloadable": false
+        }
+      ],
+      "productionStatus": [
+        {
+          "value": "plannedDiscontinue",
+          "unit": "",
+          "displayName": "To Be Discontinued",
+          "tooltips": "",
+          "assetUrl": "",
+          "linkUrl": "",
+          "isFileDownloadable": false
+        }
+      ],
+      "pcnDocumentUrl": [
+        {
+          "value": "",
+          "unit": "",
+          "displayName": "",
+          "tooltips": "",
+          "assetUrl": "",
+          "linkUrl": "",
+          "isFileDownloadable": false
+        }
+      ]
+    },
+    "artifact": "murata-GRM32MR72A474KA01L.json"
+  },
+  {
+    "mpn": "GRM32NC81C226ME15L",
+    "url": "https://pimapi.murata.com/public/api/pim/v1/products/search",
+    "method": "POST",
+    "requestBody": {
+      "productCategoryId": "ceramicCapacitorSMD",
+      "partNum": "GRM32NC81C226ME15L",
+      "searchCondClass": 3,
+      "languageRegion": "en-us",
+      "pageSize": 20,
+      "page": 1
+    },
+    "observedAt": "2026-12-27T03:17:03.951Z",
+    "status": 200,
+    "fields": {
+      "partNumWithPackageCode": [
+        {
+          "value": "GRM32NC81C226ME15L",
+          "unit": "",
+          "displayName": "GRM32NC81C226ME15L",
+          "tooltips": "",
+          "assetUrl": "",
+          "linkUrl": "",
+          "isFileDownloadable": false
+        },
+        {
+          "value": "GRM32NC81C226ME15K",
+          "unit": "",
+          "displayName": "GRM32NC81C226ME15K",
+          "tooltips": "",
+          "assetUrl": "",
+          "linkUrl": "",
+          "isFileDownloadable": false
+        }
+      ],
+      "alternativeProducts": [
+        {
+          "value": "GRM31CC71C226ME11#",
+          "unit": "",
+          "displayName": "GRM31CC71C226ME11#",
+          "tooltips": "",
+          "assetUrl": "",
+          "linkUrl": "",
+          "isFileDownloadable": false
+        }
+      ],
+      "productionEndDate": [
+        {
+          "value": "20270930",
+          "unit": "",
+          "displayName": "20270930",
+          "tooltips": "",
+          "assetUrl": "",
+          "linkUrl": "",
+          "isFileDownloadable": false
+        }
+      ],
+      "productionStatus": [
+        {
+          "value": "plannedDiscontinue",
+          "unit": "",
+          "displayName": "To Be Discontinued",
+          "tooltips": "",
+          "assetUrl": "",
+          "linkUrl": "",
+          "isFileDownloadable": false
+        }
+      ],
+      "pcnDocumentUrl": [
+        {
+          "value": "",
+          "unit": "",
+          "displayName": "",
+          "tooltips": "",
+          "assetUrl": "",
+          "linkUrl": "",
+          "isFileDownloadable": false
+        }
+      ]
+    },
+    "artifact": "murata-GRM32NC81C226ME15L.json"
+  }
+]

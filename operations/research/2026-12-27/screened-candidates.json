@@ -1,0 +1,1339 @@
+{
+  "screenedAt": "2026-12-27T03:17:04.239Z",
+  "selectionScope": "22 established catalogue candidates screened; five manufacturer-confirmed lifecycle risks (including three planned discontinuations), two qualified channel inferences, fifteen not prioritized; not a global top-20 shortage ranking",
+  "grades": {
+    "A": "Manufacturer confirms lifecycle status; does not imply exhausted channel stock",
+    "B": "Exact MPN channel listings support bounded inference; not confirmed shortage",
+    "C": "Available-channel counterevidence or insufficient priority evidence"
+  },
+  "rows": [
+    {
+      "originalMpn": "BSC010N04LSI",
+      "exactOrderableMpn": "BSC010N04LSIATMA1",
+      "priorityClass": "inferred-supply-pressure",
+      "evidenceGrade": "B-qualified-channel-inference",
+      "publicSupplyText": "Limited listed availability across several mainstream channels makes this orderable part a priority for sourcing checks and second-source qualification. This is a channel-snapshot inference, not a confirmed global shortage.",
+      "internalReason": "原厂Active and preferred；完整OPN BSC010N04LSIATMA1。Octopart列Avnet/Newark各37，可能同源不能相加；element14/Future/Arrow为0，Findchips交叉element14为0。可推断列示渠道供应偏紧。",
+      "sources": [
+        {
+          "url": "https://www.infineon.com/part/BSC010N04LSI",
+          "publisher": "Infineon",
+          "observedAt": "2026-12-27T03:04:28.055Z",
+          "excerpt": "inkedIn Email Copy link Share in WeChat Scan the QR code with your WeChat App to share this page. × Active and preferred RoHS Compliant BSC010N04LSI Datasheet package Contact Sales Content could not be loaded Unfortunately, we were unable to load the content for this section. You may want to refresh the p d leads V DS max 40 V V GS(th) range 1.2 V to 2 V V GS(th) 1.75 V Recommended OPN BSC010N04LSIATMA1 Product Status active and preferred Infineon Package PG-TDSON-8 Package Name SuperSO8 FL Packing Size 5000 Packing Type TAPE &amp; REEL Moisture Level 1 Moisture Packing NON DRY Lead-free No Halogen Free Yes RoHS C ompliant Yes Country of Assembly (CoA) CN Country of Diffusion (CoD) DE Infineon stock last updated: ea. in stock Contact Sales BSC010N04LSIATMA1 Product Status Active Infineon Package PG-TDSON-8 Package Name SuperSO8 FL Packing Size 5000 Packing Type TAPE &amp; REEL Moisture Level 1 M",
+          "sourceType": "manufacturer-product-lifecycle",
+          "artifact": "BSC010N04LSI-manufacturer.txt"
+        },
+        {
+          "url": "https://www.findchips.com/search/BSC010N04LSI",
+          "publisher": "Findchips",
+          "observedAt": "2026-12-27T03:06:07.746Z",
+          "excerpt": "element14 Asia-Pacific ECIA (NEDA) Member • Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details BSC010N04LSIATMA1 DISTI # 2725801RL Infineon Technologies AG , MOSFET, N, 40V, 100A, TDSON COO: China RoHS: Compliant Container: Tape &amp; Reel BSC010N04LSIATMA1 Part Details 0 3000 &#165;4.2600 1000 &#165;4.6900 250 &#165;5.1000 50 &#165;6.3900 See More &#165;4.2600 / &#165;6.3900 Buy Now BSC010N04LSIATMA1 Part Details Details BSC010N04LSIATMA1 DISTI # 2725801 Infineon Technologies AG , MOSFET, N, 40V, 100A, TDSON COO: China RoHS: Compliant Container: Cut Tape BSC010N04LSIATMA1 Part Details 0 3000 &#165;4.2600 1000 &#165;4.6900 250 &#165;5.1000 50 &#165;6.3900 5 &#165;9.7000 See More &#165;4.2600 / &#165;9.7000 Buy Now BSC010N04LSIATMA1 Part Details Bristol Electronics &nbsp; Part # Manufacturer Description Stock Price Price Range Buy Details BSC010N04LSIATMA1 Infineon Technologies AG Trans MOSFET N-CH 40V 37A 8-Pin TDSON EP T/R BSC010N04LSIATMA1 Part Details 441 &nbsp; RFQ BSC010N04LSIATMA1 Part Details Associated Part Details BSC010N04LSIATMA1 BSC010N04LSIATMA1 BSC010N04LSIATMA1 Most Popular Part Numbers NTE248 C1005X7R1H104K050BB HLG-240H-C2100 MMBT3904 C3216X5R1E476M160AC ZXXX CRCW060310K0FKEA RC0402JR-070RL GRM188R71H104KA93D CRCW",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "BSC010N04LSI-Findchips.txt"
+        },
+        {
+          "url": "https://octopart.com/search?q=BSC010N04LSI",
+          "publisher": "Octopart",
+          "observedAt": "2026-12-27T03:06:07.829Z",
+          "excerpt": " BSC010N04LSI ATMA1 CNY 7.808 Also known as BSC010N04LSI Transistor: N-MOSFET; unipolar; 40V; 100A; 139W; PG-TDSON-8 Infineon Datasheet CAD Models Manufacturer Page Add to BOM Distributor SKU Stock Min Pkg Bulk Pricing 1 10 100 1,000 10,000 Avnet 2 BSC010N04LSIATMA1 37 1 CNY * * 18.188 * 18.188 * 11.300 * 10.565 * 10.364 20h element14 APAC 2 BSC010N04LSIATMA1 0 5 Cut Tape CNY 13.190 8.870 6.930 6.140 7h Future Electronics BSC010N04LSIATMA1 0 5K Tape &amp; Reel CNY * * 5.349 Arrow Electronics BSC010N04LSIATMA1 0 5K CNY * * 3.789 Newark 3 BSC010N04LSIATMA1 37 1 Cut Tape CNY * * 18.188 * 18.188 * 11.300 * 10.565 * 10.097 Show All ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "BSC010N04LSI-Octopart.txt"
+        },
+        {
+          "url": "https://octopart.com/search?q=BSC010N04LSIATMA1",
+          "publisher": "Octopart exact OPN",
+          "observedAt": "2026-12-27T03:10:18.640Z",
+          "excerpt": " BSC010N04LSIATMA1 CNY 7.808 Infineon BSC010N04LSIATMA1 MOSFET Infineon Datasheet CAD Models Manufacturer Page Add to BOM Distributor SKU Stock Min Pkg Bulk Pricing 1 10 100 1,000 10,000 Avnet 2 BSC010N04LSIATMA1 37 1 CNY * * 18.188 * 18.188 * 11.300 * 10.565 * 10.364 20h element14 APAC 2 BSC010N04LSIATMA1 0 5 Cut Tape CNY 13.190 8.870 6.930 6.140 7h Future Electronics BSC010N04LSIATMA1 0 5K Tape &amp; Reel CNY * * 5.349 Arrow Electronics BSC010N04LSIATMA1 0 5K CNY * * 3.789 Newark 3 BSC010N04LSIATMA1 37 1 Cut Tape CNY * * 18.188 * 18.188 * 11.300 * 10.565 * 10.097 Show All ",
+          "sourceType": "aggregator-exact-OPN-confirmation",
+          "artifact": "BSC010N04LSIATMA1-direct-Octopart_exact_OPN.txt"
+        },
+        {
+          "url": "https://www.findchips.com/search/BSC010N04LSIATMA1",
+          "publisher": "Findchips exact OPN",
+          "observedAt": "2026-12-27T03:10:18.642Z",
+          "excerpt": "Close TOP Oops! Something went wrong, but we are working on it! Please try your search again. Company Findchips Blog Home About Us Learn More Contact Us Newsletter Product Findchips Copilot Part Search Parametric Search Most Searched Terms Part Details Search Business Advertise With Us Digital Services Act Privacy Policy Terms of Service Cookie Management Subscribe to our Newsletter! Join for free. Subscribe All content Copyright &copy; 2026, Supplyframe.com",
+          "sourceType": "aggregator-exact-OPN-confirmation",
+          "artifact": "BSC010N04LSIATMA1-direct-Findchips_exact_OPN.txt"
+        }
+      ],
+      "channels": [
+        {
+          "channel": "Avnet",
+          "reportedStock": 37,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=BSC010N04LSI",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Newark",
+          "reportedStock": 37,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=BSC010N04LSI",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "element14 APAC",
+          "reportedStock": 0,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=BSC010N04LSI",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Future Electronics",
+          "reportedStock": 0,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=BSC010N04LSI",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Arrow Electronics",
+          "reportedStock": 0,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=BSC010N04LSI",
+          "confirmedAtSupplier": false
+        }
+      ],
+      "limitations": "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+    },
+    {
+      "originalMpn": "C3D10065A",
+      "exactOrderableMpn": "C3D10065A",
+      "priorityClass": "not-priority",
+      "evidenceGrade": "C-counterevidence-not-priority",
+      "publicSupplyText": "The reviewed public channel listings do not support prioritizing this part as supply-constrained. Continue normal application-specific sourcing checks.",
+      "internalReason": "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+      "sources": [
+        {
+          "url": "https://www.wolfspeed.com/products/power/sic-schottky-diodes/650v-silicon-carbide-schottky-diodes/c3d10065a/",
+          "publisher": "Wolfspeed",
+          "observedAt": "2026-12-27T03:04:28.061Z",
+          "excerpt": "",
+          "sourceType": "manufacturer-product-lifecycle",
+          "artifact": "C3D10065A-manufacturer.txt"
+        },
+        {
+          "url": "https://www.findchips.com/search/C3D10065A",
+          "publisher": "Findchips",
+          "observedAt": "2026-12-27T03:06:07.831Z",
+          "excerpt": "element14 Asia-Pacific ECIA (NEDA) Member • Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details C3D10065A DISTI # 1864930 Wolfspeed , 10A, 650V, TO-220 COO: Philippines RoHS: Compliant Container: Each C3D10065A Part Details 372 1000 &#165;17.9200 500 &#165;19.4000 100 &#165;20.8800 10 &#165;23.0100 1 &#165;43.9400 See More &#165;17.9200 / &#165;43.9400 Buy Now C3D10065A Part Details TME ECIA Member &#149; Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details C3D10065A DISTI # C3D10065A Wolfspeed Diode: Schottky rectifying, SiC, THT, 650V, 10A, TO220-2, 136.5W Min Qty: 1 C3D10065A Part Details 45 500 &#36;2.4800 200 &#36;2.5500 100 &#36;2.6700 50 &#36;2.9600 20 &#36;3.4700 10 &#36;3.9600 2 &#36;5.1900 1 &#36;5.5800 See More &#36;2.4800 / &#36;5.5800 Buy Now C3D10065A Part Details Most Popular Part Numbers NTE248 C1005X7R1H104K050BB HLG-240H-C2100 MMBT3904 C3216X5R1E476M160AC ZXXX CRCW060310K0FKEA RC0402JR-070RL GRM188R71H104KA93D CRCW04021K00FKED C0805C104K5RACTU 1N4148W-7-F GRM155R71C104KA88D C0603C104K5RACTU 1N4148WS-7-F CRCW06030000Z0EA CRCW04020000Z0ED CC0603KRX7R9BB104 BSS138 RC0603FR-0710KL MMBT2222A 08055C104KAT2A ERJ-2RKF1002X CRCW06031K00FKEA GRM155R61A105KE15D 2N7002 06035C104KAT2A C060",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "C3D10065A-Findchips.txt"
+        },
+        {
+          "url": "https://octopart.com/search?q=C3D10065A",
+          "publisher": "Octopart",
+          "observedAt": "2026-12-27T03:06:07.833Z",
+          "excerpt": " C3D10065A CNY 15.256 Rectifier Diode, Schottky, 1 Phase, 1 Element, 30A, 650V V(RRM), Silicon Carbide, TO-220AC Wolfspeed Datasheet CAD Models Manufacturer Page Add to BOM Distributor SKU Stock Min Pkg Bulk Pricing 1 10 100 1,000 10,000 Verical 2 C3D10065A 390 390 CNY * * 14.924 * 14.323 Arrow Electronics C3D10065A 125 1 CNY * * 34.971 * 23.371 * 18.171 * 18.171 * 18.171 Mouser 941-C3D10065A 106 1 Tube CNY * * 38.582 * 24.205 * 19.391 * 15.312 * 15.312 Richardson RFPD C3D10065A Contact 1K CNY * * 13.306 * 13.306 1d DigiKey C3D10065A-ND 1,000 1 Tube CNY * * 38.582 * 25.683 * 18.373 * 15.256 * 15.256 Show All ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "C3D10065A-Octopart.txt"
+        }
+      ],
+      "channels": [
+        {
+          "channel": "Arrow Electronics",
+          "reportedStock": 125,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=C3D10065A",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Mouser",
+          "reportedStock": 106,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=C3D10065A",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "DigiKey",
+          "reportedStock": 1000,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=C3D10065A",
+          "confirmedAtSupplier": false
+        }
+      ],
+      "limitations": "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+    },
+    {
+      "originalMpn": "C3216X5R1V226MTJ00E",
+      "exactOrderableMpn": "C3216X5R1V226MTJ00E",
+      "priorityClass": "inferred-supply-pressure",
+      "evidenceGrade": "B-qualified-channel-inference",
+      "publicSupplyText": "Public listings offer limited visibility into mainstream-channel availability. Request confirmation for the exact ordering code and qualify alternatives only after checking capacitance under operating bias.",
+      "internalReason": "Octopart TTI Asia为Contact，其他主要为独立商；Findchips亦为独立商。不是已证实缺货，只是授权渠道可见性偏低；Maritex -U1后缀不能视为完全同包装。",
+      "sources": [
+        {
+          "url": "https://www.findchips.com/search/C3216X5R1V226MTJ00E",
+          "publisher": "Findchips",
+          "observedAt": "2026-12-27T03:06:07.834Z",
+          "excerpt": "Chip 1 Exchange &nbsp; Part # Manufacturer Description Stock Price Price Range Buy Details C3216X5R1V226MTJ00E INSTOCK 4714 &nbsp; RFQ Details C3216X5R1V226MTJ00E TDK Corporation INSTOCK C3216X5R1V226MTJ00E Part Details 426 &nbsp; RFQ C3216X5R1V226MTJ00E Part Details Bristol Electronics &nbsp; Part # Manufacturer Description Stock Price Price Range Buy Details C3216X5R1V226MTJ00E TDK Corporation &nbsp; C3216X5R1V226MTJ00E Part Details 1700 &nbsp; RFQ C3216X5R1V226MTJ00E Part Details Details C3216X5R1V226MTJ00E TDK Corporation &nbsp; Min Qty: 1 C3216X5R1V226MTJ00E Part Details 20 1 &#36;1.0500 &#36;1.0500 Buy Now C3216X5R1V226MTJ00E Part Details Most Popular Part Numbers NTE248 C1005X7R1H104K050BB HLG-240H-C2100 MMBT3904 C3216X5R1E476M160AC ZXXX CRCW060310K0FKEA RC0402JR-070RL GRM188R71H104KA93D CRCW04021K00FKED C0805C104K5RACTU 1N4148W-7-F GRM155R71C104KA88D C0603C104K5RACTU 1N4148WS-7-F CRCW06030000Z0EA CRCW04020000Z0ED CC0603KRX7R9BB104 BSS138 RC0603FR-0710KL MMBT2222A 08055C104KAT2A ERJ-2RKF1002X CRCW06031K00FKEA GRM155R61A105KE15D 2N7002 06035C104KAT2A C0603C103K5RACTU RC0603JR-070RL LL4148 Company Findchips Blog Home About Us Learn More Contact Us Newsletter Product Findchips Copilot Part Search Parametric Search Most Searched Terms Part Details Search Business Adv",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "C3216X5R1V226MTJ00E-Findchips.txt"
+        },
+        {
+          "url": "https://octopart.com/search?q=C3216X5R1V226MTJ00E",
+          "publisher": "Octopart",
+          "observedAt": "2026-12-27T03:06:07.836Z",
+          "excerpt": " C3216X5R1V226MTJ00E Ceramic Capacitors; C3216X5R1V226MTJ00E ; TDK TDK Add to BOM Distributor SKU Stock Min Pkg Bulk Pricing 1 10 100 1,000 10,000 TTI Asia C3216X5R1V226MTJ00E Contact 21h Component Search C3216X5R1V226MTJ00E 2,000 19h Maritex 2 C3216X5R1V226MTJ00E-U1 186,920 10 CNY * * 1.430 * 1.430 * 1.430 * 1.430 2d Anlinkda C3216X5R1V226MTJ00E 64,086 CNY * * 1.545 * 1.384 * 1.257 * 1.110 * 0.976 2d Extreme Components C3216X5R1V226MTJ00E 6,834 CNY * * 16.182 * 16.182 * 16.182 * 16.182 * 16.182 10h Show All ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "C3216X5R1V226MTJ00E-Octopart.txt"
+        }
+      ],
+      "channels": [
+        {
+          "channel": "TTI Asia",
+          "reportedStock": "Contact",
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=C3216X5R1V226MTJ00E",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Component Search",
+          "reportedStock": 2000,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=C3216X5R1V226MTJ00E",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Maritex",
+          "reportedStock": "186920, SKU ends -U1; do not equate packaging",
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=C3216X5R1V226MTJ00E",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Anlinkda",
+          "reportedStock": 64086,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=C3216X5R1V226MTJ00E",
+          "confirmedAtSupplier": false
+        }
+      ],
+      "limitations": "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+    },
+    {
+      "originalMpn": "GRM32CR72A105KA35L",
+      "exactOrderableMpn": "GRM32CR72A105KA35L",
+      "priorityClass": "not-priority",
+      "evidenceGrade": "C-counterevidence-not-priority",
+      "publicSupplyText": "The reviewed public channel listings do not support prioritizing this part as supply-constrained. Continue normal application-specific sourcing checks.",
+      "internalReason": "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+      "sources": [
+        {
+          "url": "https://www.findchips.com/search/GRM32CR72A105KA35L",
+          "publisher": "Findchips",
+          "observedAt": "2026-12-27T03:06:11.980Z",
+          "excerpt": "Bristol Electronics &nbsp; Part # Manufacturer Description Stock Price Price Range Buy Details GRM32CR72A105KA35L Murata Manufacturing Co Ltd Cap Ceramic 1uF 100V X7R 10% Pad SMD 1210 125°C Automotive T/R GRM32CR72A105KA35L Part Details 335153 &nbsp; RFQ GRM32CR72A105KA35L Part Details Details GRM32CR72A105KA35L Murata Manufacturing Co Ltd Cap Ceramic 1uF 100V X7R 10% Pad SMD 1210 125°C Automotive T/R Min Qty: 1 GRM32CR72A105KA35L Part Details 3049 1000 &#36;0.3120 500 &#36;0.3360 250 &#36;0.3840 100 &#36;0.4440 25 &#36;0.4800 1 &#36;1.2000 See More &#36;0.3120 / &#36;1.2000 Buy Now GRM32CR72A105KA35L Part Details Most Popular Part Numbers NTE248 C1005X7R1H104K050BB HLG-240H-C2100 MMBT3904 C3216X5R1E476M160AC ZXXX CRCW060310K0FKEA RC0402JR-070RL GRM188R71H104KA93D CRCW04021K00FKED C0805C104K5RACTU 1N4148W-7-F GRM155R71C104KA88D C0603C104K5RACTU 1N4148WS-7-F CRCW06030000Z0EA CRCW04020000Z0ED CC0603KRX7R9BB104 BSS138 RC0603FR-0710KL MMBT2222A 08055C104KAT2A ERJ-2RKF1002X CRCW06031K00FKEA GRM155R61A105KE15D 2N7002 06035C104KAT2A C0603C103K5RACTU RC0603JR-070RL LL4148 Company Findchips Blog Home About Us Learn More Contact Us Newsletter Product Findchips Copilot Part Search Parametric Search Most Searched Terms Part Details Search Business Advertise With Us Digital Services",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "GRM32CR72A105KA35L-Findchips.txt"
+        },
+        {
+          "url": "https://octopart.com/search?q=GRM32CR72A105KA35L",
+          "publisher": "Octopart",
+          "observedAt": "2026-12-27T03:06:11.982Z",
+          "excerpt": " GRM32CR72A105KA35L CNY 3.851 100V 1uF X7R ±10% 1210 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS Murata Datasheet CAD Models Manufacturer Page Add to BOM Distributor SKU Stock Min Pkg Bulk Pricing 1 10 100 1,000 10,000 CoreStaff ST50515602 1,406 1 CNY * * 6.827 * 6.827 * 4.336 * 3.973 * 3.943 12h Arrow Electronics 3 GRM32CR72A105KA35L 756 1 CNY * * 7.057 * 7.057 * 7.057 * 7.057 * 7.057 Verical 2 GRM32CR72A105KA35L 8,000 2K CNY * * 3.518 Mouser 81-GRM32CR72A105KA35 7,298 1 Tape &amp; Reel CNY * * 9.228 * 5.998 * 4.346 * 3.684 * 2.869 Avnet GRM32CR72A105KA35L 0 2K CNY * * 3.210 20h Show All ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "GRM32CR72A105KA35L-Octopart.txt"
+        }
+      ],
+      "channels": [
+        {
+          "channel": "Arrow Electronics",
+          "reportedStock": 756,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=GRM32CR72A105KA35L",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Mouser",
+          "reportedStock": 7298,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=GRM32CR72A105KA35L",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Avnet",
+          "reportedStock": 0,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=GRM32CR72A105KA35L",
+          "confirmedAtSupplier": false
+        }
+      ],
+      "limitations": "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+    },
+    {
+      "originalMpn": "GRM32MR71H474KA01L",
+      "exactOrderableMpn": "GRM32MR71H474KA01L",
+      "priorityClass": "confirmed-lifecycle-risk",
+      "evidenceGrade": "A-manufacturer-confirmed-planned-discontinuation",
+      "publicSupplyText": "Murata lists this exact ordering code as To Be Discontinued, with planned production ending on 30 September 2027. Prioritize migration qualification for continuing designs. This is not a last-order date or a claim that channel inventory is exhausted.",
+      "internalReason": "Murata公开PIM API精确partNumWithPackageCode包含GRM32MR71H474KA01L，productionStatus=plannedDiscontinue（To Be Discontinued）、productionEndDate=20270930。官方列示替代系列GRM188D71H105KE01#；该#为包装占位符，不当完整订货号。计划生产结束不是最后下单/最后交付日期。原有供货反证保留：Octopart TTI/Avnet/Arrow均0，Findchips TME20，Bristol2925。有限授权渠道偏紧；非全部渠道零库存。",
+      "sources": [
+        {
+          "url": "https://pimapi.murata.com/public/api/pim/v1/products/search",
+          "publisher": "Murata",
+          "observedAt": "2026-12-27T03:17:02.691Z",
+          "excerpt": "{\"partNumWithPackageCode\":[\"GRM32MR71H474KA01L\",\"GRM32MR71H474KA01K\"],\"productionStatus\":\"plannedDiscontinue\",\"productionEndDate\":\"20270930\",\"alternativeProducts\":[\"GRM188D71H105KE01#\"]}",
+          "sourceType": "manufacturer-exact-order-code-planned-discontinuation",
+          "method": "POST",
+          "requestBody": {
+            "productCategoryId": "ceramicCapacitorSMD",
+            "partNum": "GRM32MR71H474KA01L",
+            "searchCondClass": 3,
+            "languageRegion": "en-us",
+            "pageSize": 20,
+            "page": 1
+          },
+          "artifact": "murata-GRM32MR71H474KA01L.json",
+          "productPageUrl": "https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR71H474KA01L"
+        },
+        {
+          "url": "https://www.findchips.com/search/GRM32MR71H474KA01L",
+          "publisher": "Findchips",
+          "observedAt": "2026-12-27T03:06:11.982Z",
+          "excerpt": "TME ECIA Member &#149; Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details GRM32MR71H474KA01L DISTI # GRM32MR71H474KA01L Murata Manufacturing Co Ltd Capacitor: ceramic, MLCC, 470nF, 50V, X7R, ±10%, SMD, 1210, 180mm Min Qty: 10 GRM32MR71H474KA01L Part Details 20 500 &#36;0.1790 100 &#36;0.2070 10 &#36;0.4480 &#36;0.1790 / &#36;0.4480 Buy Now GRM32MR71H474KA01L Part Details Bristol Electronics &nbsp; Part # Manufacturer Description Stock Price Price Range Buy Details GRM32MR71H474KA01L Murata Manufacturing Co Ltd Cap Ceramic 0.47uF 50V X7R 10% Pad SMD 1210 125°C Automotive T/R GRM32MR71H474KA01L Part Details 2925 &nbsp; RFQ GRM32MR71H474KA01L Part Details Most Popular Part Numbers NTE248 C1005X7R1H104K050BB HLG-240H-C2100 MMBT3904 C3216X5R1E476M160AC ZXXX CRCW060310K0FKEA RC0402JR-070RL GRM188R71H104KA93D CRCW04021K00FKED C0805C104K5RACTU 1N4148W-7-F GRM155R71C104KA88D C0603C104K5RACTU 1N4148WS-7-F CRCW06030000Z0EA CRCW04020000Z0ED CC0603KRX7R9BB104 BSS138 RC0603FR-0710KL MMBT2222A 08055C104KAT2A ERJ-2RKF1002X CRCW06031K00FKEA GRM155R61A105KE15D 2N7002 06035C104KAT2A C0603C103K5RACTU RC0603JR-070RL LL4148 Company Findchips Blog Home About Us Learn More Contact Us Newsletter Product Findchips Copilot Part Search Parametric Search Most",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "GRM32MR71H474KA01L-Findchips.txt"
+        },
+        {
+          "url": "https://octopart.com/search?q=GRM32MR71H474KA01L",
+          "publisher": "Octopart",
+          "observedAt": "2026-12-27T03:06:11.983Z",
+          "excerpt": " GRM32MR71H474KA01L CNY 3.798 1210 0.47 uF 50 V ±10% Tolerance X7R Surface Mount Multilayer Ceramic Capacitor Murata Datasheet Manufacturer Page Add to BOM Distributor SKU Stock Min Pkg Bulk Pricing 1 10 100 1,000 10,000 TTI GRM32MR71H474KA01L 0 3K Tape &amp; Reel CNY * * 1.745 1d Avnet GRM32MR71H474KA01L 0 3K CNY * * 1.457 20h Arrow Electronics GRM32MR71H474KA01L 0 3K CNY * * 0.691 ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "GRM32MR71H474KA01L-Octopart.txt"
+        }
+      ],
+      "channels": [
+        {
+          "channel": "TTI",
+          "reportedStock": 0,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=GRM32MR71H474KA01L",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Avnet",
+          "reportedStock": 0,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=GRM32MR71H474KA01L",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Arrow Electronics",
+          "reportedStock": 0,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=GRM32MR71H474KA01L",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "TME",
+          "reportedStock": 20,
+          "publisher": "Findchips",
+          "sourceUrl": "https://www.findchips.com/search/GRM32MR71H474KA01L",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Bristol Electronics",
+          "reportedStock": 2925,
+          "publisher": "Findchips",
+          "sourceUrl": "https://www.findchips.com/search/GRM32MR71H474KA01L",
+          "confirmedAtSupplier": false
+        }
+      ],
+      "limitations": "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times.",
+      "productionEndDate": "2027-09-30",
+      "lifecycleStatus": "planned-discontinuation",
+      "manufacturerProductUrl": "https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR71H474KA01L"
+    },
+    {
+      "originalMpn": "GRM32MR72A474KA01L",
+      "exactOrderableMpn": "GRM32MR72A474KA01L",
+      "priorityClass": "confirmed-lifecycle-risk",
+      "evidenceGrade": "A-manufacturer-confirmed-planned-discontinuation",
+      "publicSupplyText": "Murata lists this exact ordering code as To Be Discontinued, with planned production ending on 30 September 2027. Prioritize migration qualification for continuing designs. This is not a last-order date or a claim that channel inventory is exhausted.",
+      "internalReason": "Murata公开PIM API精确partNumWithPackageCode包含GRM32MR72A474KA01L，productionStatus=plannedDiscontinue（To Be Discontinued）、productionEndDate=20270930。官方列示替代系列GRM188D72A105KE01#；该#为包装占位符，不当完整订货号。计划生产结束不是最后下单/最后交付日期。原有供货反证保留：Octopart TTI/Avnet/Arrow/TTI Europe均0；Aztech13759、Findchips Bristol2515需追溯性验证。可推断选定主流渠道偏紧，非全球短缺。",
+      "sources": [
+        {
+          "url": "https://pimapi.murata.com/public/api/pim/v1/products/search",
+          "publisher": "Murata",
+          "observedAt": "2026-12-27T03:17:03.471Z",
+          "excerpt": "{\"partNumWithPackageCode\":[\"GRM32MR72A474KA01L\",\"GRM32MR72A474KA01K\"],\"productionStatus\":\"plannedDiscontinue\",\"productionEndDate\":\"20270930\",\"alternativeProducts\":[\"GRM188D72A105KE01#\"]}",
+          "sourceType": "manufacturer-exact-order-code-planned-discontinuation",
+          "method": "POST",
+          "requestBody": {
+            "productCategoryId": "ceramicCapacitorSMD",
+            "partNum": "GRM32MR72A474KA01L",
+            "searchCondClass": 3,
+            "languageRegion": "en-us",
+            "pageSize": 20,
+            "page": 1
+          },
+          "artifact": "murata-GRM32MR72A474KA01L.json",
+          "productPageUrl": "https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR72A474KA01L"
+        },
+        {
+          "url": "https://www.findchips.com/search/GRM32MR72A474KA01L",
+          "publisher": "Findchips",
+          "observedAt": "2026-12-27T03:06:11.983Z",
+          "excerpt": "Bristol Electronics &nbsp; Part # Manufacturer Description Stock Price Price Range Buy Details GRM32MR72A474KA01L Murata Manufacturing Co Ltd Cap Ceramic 0.47uF 100V X7R 10% Pad SMD 1210 125°C Automotive T/R GRM32MR72A474KA01L Part Details 2515 &nbsp; RFQ GRM32MR72A474KA01L Part Details Most Popular Part Numbers NTE248 C1005X7R1H104K050BB HLG-240H-C2100 MMBT3904 C3216X5R1E476M160AC ZXXX CRCW060310K0FKEA RC0402JR-070RL GRM188R71H104KA93D CRCW04021K00FKED C0805C104K5RACTU 1N4148W-7-F GRM155R71C104KA88D C0603C104K5RACTU 1N4148WS-7-F CRCW06030000Z0EA CRCW04020000Z0ED CC0603KRX7R9BB104 BSS138 RC0603FR-0710KL MMBT2222A 08055C104KAT2A ERJ-2RKF1002X CRCW06031K00FKEA GRM155R61A105KE15D 2N7002 06035C104KAT2A C0603C103K5RACTU RC0603JR-070RL LL4148 Company Findchips Blog Home About Us Learn More Contact Us Newsletter Product Findchips Copilot Part Search Parametric Search Most Searched Terms Part Details Search Business Advertise With Us Digital Services Act Privacy Policy Terms of Service Cookie Management Subscribe to our Newsletter! Join for free. Subscribe All content Copyright &copy; 2026, Supplyframe.com",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "GRM32MR72A474KA01L-Findchips.txt"
+        },
+        {
+          "url": "https://octopart.com/search?q=GRM32MR72A474KA01L",
+          "publisher": "Octopart",
+          "observedAt": "2026-12-27T03:06:11.983Z",
+          "excerpt": " GRM32MR72A474KA01L CNY 6.018 1210 0.47 uF 100 V ±10% Tolerance X7R SMT Multilayer Ceramic Capacitor Murata Datasheet Manufacturer Page Add to BOM Distributor SKU Stock Min Pkg Bulk Pricing 1 10 100 1,000 10,000 TTI GRM32MR72A474KA01L 0 3K Tape &amp; Reel CNY * * 2.394 1d Avnet GRM32MR72A474KA01L 0 3K CNY * * 2.391 20h TTI Europe GRM32MR72A474KA01L 0 3K Tape &amp; Reel 3d Arrow Electronics GRM32MR72A474KA01L 0 3K CNY * * 2.391 Aztech GRM32MR72A474KA01L 13,759 CNY * * 8.626 * 8.626 * 8.626 * 8.626 * 8.626 3d Show All ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "GRM32MR72A474KA01L-Octopart.txt"
+        }
+      ],
+      "channels": [
+        {
+          "channel": "TTI",
+          "reportedStock": 0,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=GRM32MR72A474KA01L",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Avnet",
+          "reportedStock": 0,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=GRM32MR72A474KA01L",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Arrow Electronics",
+          "reportedStock": 0,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=GRM32MR72A474KA01L",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "TTI Europe",
+          "reportedStock": 0,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=GRM32MR72A474KA01L",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Aztech",
+          "reportedStock": 13759,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=GRM32MR72A474KA01L",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Bristol Electronics",
+          "reportedStock": 2515,
+          "publisher": "Findchips",
+          "sourceUrl": "https://www.findchips.com/search/GRM32MR72A474KA01L",
+          "confirmedAtSupplier": false
+        }
+      ],
+      "limitations": "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times.",
+      "productionEndDate": "2027-09-30",
+      "lifecycleStatus": "planned-discontinuation",
+      "manufacturerProductUrl": "https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR72A474KA01L"
+    },
+    {
+      "originalMpn": "GRM32NC81C226KE15L",
+      "exactOrderableMpn": "GRM32NC81C226KE15L",
+      "priorityClass": "not-priority",
+      "evidenceGrade": "C-counterevidence-not-priority",
+      "publicSupplyText": "The reviewed public channel listings do not support prioritizing this part as supply-constrained. Continue normal application-specific sourcing checks.",
+      "internalReason": "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+      "sources": [
+        {
+          "url": "https://www.findchips.com/search/GRM32NC81C226KE15L",
+          "publisher": "Findchips",
+          "observedAt": "2026-12-27T03:06:14.171Z",
+          "excerpt": "No results were found for GRM32NC81C226KE15L. Similar Parts Results for a part that might be similar to \"GRM32NC81C226KE15L\": GRM32EC81E226KE15L Note: This part list is based upon the part number. Please verify all specifications of the parts below. TME ECIA Member &#149; Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details GRM32EC81E226KE15L DISTI # GRM32EC81E226KE15L Murata Manufacturing Co Ltd Capacitor: ceramic, MLCC, 22uF, 25V, X6S, ±10%, SMD, 1210, 180mm Min Qty: 1 GRM32EC81E226KE15L Part Details 1000 1000 &#36;0.3540 500 &#36;0.3970 100 &#36;0.4580 50 &#36;0.5240 10 &#36;0.6120 1 &#36;0.9600 See More &#36;0.3540 / &#36;0.9600 Buy Now GRM32EC81E226KE15L Part Details Bristol Electronics &nbsp; Part # Manufacturer Description Stock Price Price Range Buy Details GRM32EC81E226KE15L Murata Manufacturing Co Ltd Cap Ceramic 22uF 25V X6S 10% Pad SMD 1210 105°C Automotive T/R GRM32EC81E226KE15L Part Details 553 &nbsp; RFQ GRM32EC81E226KE15L Part Details Most Popular Part Numbers NTE248 C1005X7R1H104K050BB HLG-240H-C2100 MMBT3904 C3216X5R1E476M160AC ZXXX CRCW060310K0FKEA RC0402JR-070RL GRM188R71H104KA93D CRCW04021K00FKED C0805C104K5RACTU 1N4148W-7-F GRM155R71C104KA88D C0603C104K5RACTU 1N4148WS-7-F CRCW06030000Z0EA CRCW04020000Z0ED CC060",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "GRM32NC81C226KE15L-Findchips.txt"
+        },
+        {
+          "url": "https://octopart.com/search?q=GRM32NC81C226KE15L",
+          "publisher": "Octopart",
+          "observedAt": "2026-12-27T03:06:14.172Z",
+          "excerpt": " GRM32NC81C226KE15L CNY 1.976 CAP CER 22UF 16V X6S 1210 / 22 µF ±10% 16V Ceramic Capacitor X6S 1210 (3225 Metric) Murata Datasheet CAD Models Manufacturer Page Add to BOM Distributor SKU Stock Min Pkg Bulk Pricing 1 10 100 1,000 10,000 Arrow Electronics GRM32NC81C226KE15L 10,932 1 CNY * * 1.327 * 0.851 * 0.802 * 0.730 * 0.681 Verical GRM32NC81C226KE15L 10,932 99 CNY * * 0.802 * 0.730 * 0.681 Mouser 81-GRM32NC81C226KE5L 14,864 1 Tape &amp; Reel CNY * * 8.291 * 5.369 * 3.858 * 3.223 * 2.848 Avnet GRM32NC81C226KE15L 0 2K CNY * * 2.788 20h DigiKey 3 490-10535-1-ND 2,369 1 Cut Tape CNY * * 8.291 * 5.369 * 3.852 * 3.248 * 3.248 Show All ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "GRM32NC81C226KE15L-Octopart.txt"
+        }
+      ],
+      "channels": [
+        {
+          "channel": "Arrow Electronics",
+          "reportedStock": 10932,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=GRM32NC81C226KE15L",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Mouser",
+          "reportedStock": 14864,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=GRM32NC81C226KE15L",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "DigiKey",
+          "reportedStock": 2369,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=GRM32NC81C226KE15L",
+          "confirmedAtSupplier": false
+        }
+      ],
+      "limitations": "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+    },
+    {
+      "originalMpn": "GRM32NC81C226ME15L",
+      "exactOrderableMpn": "GRM32NC81C226ME15L",
+      "priorityClass": "confirmed-lifecycle-risk",
+      "evidenceGrade": "A-manufacturer-confirmed-planned-discontinuation",
+      "publicSupplyText": "Murata lists this exact ordering code as To Be Discontinued, with planned production ending on 30 September 2027. Prioritize migration qualification for continuing designs. This is not a last-order date or a claim that channel inventory is exhausted.",
+      "internalReason": "Murata公开PIM API精确partNumWithPackageCode包含GRM32NC81C226ME15L，productionStatus=plannedDiscontinue（To Be Discontinued）、productionEndDate=20270930。官方列示替代系列GRM31CC71C226ME11#；该#为包装占位符，不当完整订货号。计划生产结束不是最后下单/最后交付日期。原有供货反证保留：Octopart Avnet/Arrow0，独立商Axis/Win Source报有货；Findchips没有精确结果，类似GRM32EC81E226ME15L不得混用。证据较弱，仅供货观察。",
+      "sources": [
+        {
+          "url": "https://pimapi.murata.com/public/api/pim/v1/products/search",
+          "publisher": "Murata",
+          "observedAt": "2026-12-27T03:17:03.951Z",
+          "excerpt": "{\"partNumWithPackageCode\":[\"GRM32NC81C226ME15L\",\"GRM32NC81C226ME15K\"],\"productionStatus\":\"plannedDiscontinue\",\"productionEndDate\":\"20270930\",\"alternativeProducts\":[\"GRM31CC71C226ME11#\"]}",
+          "sourceType": "manufacturer-exact-order-code-planned-discontinuation",
+          "method": "POST",
+          "requestBody": {
+            "productCategoryId": "ceramicCapacitorSMD",
+            "partNum": "GRM32NC81C226ME15L",
+            "searchCondClass": 3,
+            "languageRegion": "en-us",
+            "pageSize": 20,
+            "page": 1
+          },
+          "artifact": "murata-GRM32NC81C226ME15L.json",
+          "productPageUrl": "https://pim.murata.com/en-us/pim/details/?partNum=GRM32NC81C226ME15L"
+        },
+        {
+          "url": "https://www.findchips.com/search/GRM32NC81C226ME15L",
+          "publisher": "Findchips",
+          "observedAt": "2026-12-27T03:06:14.172Z",
+          "excerpt": "No results were found for GRM32NC81C226ME15L. Similar Parts Results for a part that might be similar to \"GRM32NC81C226ME15L\": GRM32EC81E226ME15L Note: This part list is based upon the part number. Please verify all specifications of the parts below. TME ECIA Member &#149; Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details GRM32EC81E226ME15L DISTI # GRM32EC81E226ME15L Murata Manufacturing Co Ltd Capacitor: ceramic, MLCC, 22uF, 25V, X6S, ±20%, SMD, 1210, 180mm Min Qty: 1000 GRM32EC81E226ME15L Part Details 0 1000 &#36;0.2350 &#36;0.2350 RFQ GRM32EC81E226ME15L Part Details Most Popular Part Numbers NTE248 C1005X7R1H104K050BB HLG-240H-C2100 MMBT3904 C3216X5R1E476M160AC ZXXX CRCW060310K0FKEA RC0402JR-070RL GRM188R71H104KA93D CRCW04021K00FKED C0805C104K5RACTU 1N4148W-7-F GRM155R71C104KA88D C0603C104K5RACTU 1N4148WS-7-F CRCW06030000Z0EA CRCW04020000Z0ED CC0603KRX7R9BB104 BSS138 RC0603FR-0710KL MMBT2222A 08055C104KAT2A ERJ-2RKF1002X CRCW06031K00FKEA GRM155R61A105KE15D 2N7002 06035C104KAT2A C0603C103K5RACTU RC0603JR-070RL LL4148 Company Findchips Blog Home About Us Learn More Contact Us Newsletter Product Findchips Copilot Part Search Parametric Search Most Searched Terms Part Details Search Business Advertise With Us Digital Services Act P",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "GRM32NC81C226ME15L-Findchips.txt"
+        },
+        {
+          "url": "https://octopart.com/search?q=GRM32NC81C226ME15L",
+          "publisher": "Octopart",
+          "observedAt": "2026-12-27T03:06:14.172Z",
+          "excerpt": " GRM32NC81C226ME15L CAP CER 22UF 16V X6S 1210 / 22 µF ±20% 16V Ceramic Capacitor X6S 1210 (3225 Metric) Murata Datasheet Manufacturer Page Add to BOM Distributor SKU Stock Min Pkg Bulk Pricing 1 10 100 1,000 10,000 Avnet GRM32NC81C226ME15L 0 2K CNY * * 2.788 20h Arrow Electronics GRM32NC81C226ME15L 0 2K CNY * * 3.346 Axis Part Limited GRM32NC81C226ME15L 13,475 CNY * * 7.690 * 7.690 * 7.690 * 7.690 * 7.690 &gt;1w Win Source WS-GRM32NC81C226ME15L 20 90 CNY * * 4.296 * 2.865 * 2.865 19h ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "GRM32NC81C226ME15L-Octopart.txt"
+        }
+      ],
+      "channels": [
+        {
+          "channel": "Avnet",
+          "reportedStock": 0,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=GRM32NC81C226ME15L",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Arrow Electronics",
+          "reportedStock": 0,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=GRM32NC81C226ME15L",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Axis Part Limited",
+          "reportedStock": 13475,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=GRM32NC81C226ME15L",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Win Source",
+          "reportedStock": 20,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=GRM32NC81C226ME15L",
+          "confirmedAtSupplier": false
+        }
+      ],
+      "limitations": "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times.",
+      "productionEndDate": "2027-09-30",
+      "lifecycleStatus": "planned-discontinuation",
+      "manufacturerProductUrl": "https://pim.murata.com/en-us/pim/details/?partNum=GRM32NC81C226ME15L"
+    },
+    {
+      "originalMpn": "GRM55ER72A475KA01L",
+      "exactOrderableMpn": "GRM55ER72A475KA01L",
+      "priorityClass": "not-priority",
+      "evidenceGrade": "C-counterevidence-not-priority",
+      "publicSupplyText": "The reviewed public channel listings do not support prioritizing this part as supply-constrained. Continue normal application-specific sourcing checks.",
+      "internalReason": "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+      "sources": [
+        {
+          "url": "https://www.findchips.com/search/GRM55ER72A475KA01L",
+          "publisher": "Findchips",
+          "observedAt": "2026-12-27T03:06:14.172Z",
+          "excerpt": "TME ECIA Member &#149; Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details GRM55ER72A475KA01L DISTI # GRM55ER72A475KA01L Murata Manufacturing Co Ltd Capacitor: ceramic, MLCC, 4.7uF, 100V, X7R, ±10%, SMD, 2220, 180mm Min Qty: 1 GRM55ER72A475KA01L Part Details 8469 5000 &#36;0.7510 2500 &#36;0.7580 1000 &#36;0.7700 500 &#36;0.7830 250 &#36;0.8150 100 &#36;0.8650 50 &#36;0.9410 10 &#36;1.3770 1 &#36;2.1300 See More &#36;0.7510 / &#36;2.1300 Buy Now GRM55ER72A475KA01L Part Details ComSIT Asia &nbsp; Part # Manufacturer Description Stock Price Price Range Buy Details GRM55ER72A475KA01L Murata Manufacturing Co Ltd CERAMIC CAPACITOR Ceramic Capacitor, Multilayer, Ceramic, 100V, 10% +Tol, 10% -Tol, X7R, 15% TC, 4.7uF, Surface Mount, 2220 ECCN: EAR99 RoHS: Compliant GRM55ER72A475KA01L Part Details Stock DE - 5500 Stock ES - 0 Stock US - 0 Stock MX - 0 Stock CN - 0 Stock HK - 0 &nbsp; RFQ GRM55ER72A475KA01L Part Details Chip 1 Exchange &nbsp; Part # Manufacturer Description Stock Price Price Range Buy Details GRM55ER72A475KA01L Murata Manufacturing Co Ltd INSTOCK GRM55ER72A475KA01L Part Details 470 &nbsp; RFQ GRM55ER72A475KA01L Part Details Bristol Electronics &nbsp; Part # Manufacturer Description Stock Price Price Range Buy Details GRM55ER",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "GRM55ER72A475KA01L-Findchips.txt"
+        },
+        {
+          "url": "https://octopart.com/search?q=GRM55ER72A475KA01L",
+          "publisher": "Octopart",
+          "observedAt": "2026-12-27T03:06:14.173Z",
+          "excerpt": " GRM55ER72A475KA01L CNY 12.690 2220 4.7 uF 100 V ±10% Tolerance X7R SMT Multilayer Ceramic Capacitor Murata Datasheet CAD Models Manufacturer Page Add to BOM Distributor SKU Stock Min Pkg Bulk Pricing 1 10 100 1,000 10,000 TME GRM55ER72A475KA01L 9,285 1 CNY * * 20.996 * 13.520 * 8.492 * 7.563 * 7.375 16h Verical GRM55ER72A475KA01L 9,285 21 CNY * * 15.209 * 12.690 * 11.804 TTI GRM55ER72A475KA01L 50,500 500 Tape &amp; Reel 1d TTI Europe GRM55ER72A475KA01L 0 500 Tape &amp; Reel 3d Aztech GRM55ER72A475KA01L 13,910 CNY * * 7.756 * 7.756 * 7.756 * 7.756 * 7.756 3d Show All ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "GRM55ER72A475KA01L-Octopart.txt"
+        }
+      ],
+      "channels": [
+        {
+          "channel": "TME",
+          "reportedStock": 9285,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=GRM55ER72A475KA01L",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "TTI",
+          "reportedStock": 50500,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=GRM55ER72A475KA01L",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "TTI Europe",
+          "reportedStock": 0,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=GRM55ER72A475KA01L",
+          "confirmedAtSupplier": false
+        }
+      ],
+      "limitations": "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+    },
+    {
+      "originalMpn": "LM2596S-5.0/NOPB",
+      "exactOrderableMpn": "LM2596S-5.0/NOPB",
+      "priorityClass": "not-priority",
+      "evidenceGrade": "C-counterevidence-not-priority",
+      "publicSupplyText": "The reviewed public channel listings do not support prioritizing this part as supply-constrained. Continue normal application-specific sourcing checks.",
+      "internalReason": "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+      "sources": [
+        {
+          "url": "https://www.findchips.com/search/LM2596S-5.0%2FNOPB",
+          "publisher": "Findchips",
+          "observedAt": "2026-12-27T03:06:15.923Z",
+          "excerpt": "element14 Asia-Pacific ECIA (NEDA) Member • Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details LM2596S-5.0/NOPB DISTI # 3008164 Texas Instruments , , TO-263-5 COO: Malaysia RoHS: Compliant Container: Each LM2596S-5.0/NOPB Part Details 0 250 &#165;46.8300 100 &#165;49.4800 50 &#165;52.1300 25 &#165;54.7800 10 &#165;57.4300 1 &#165;60.0800 See More &#165;46.8300 / &#165;60.0800 Buy Now LM2596S-5.0/NOPB Part Details TME ECIA Member &#149; Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details LM2596S-5.0/NOPB DISTI # LM2596S-5.0/NOPB Texas Instruments PMIC, DC/DC converter, Uin: 4.5÷40VDC, Uout: 5VDC, 3A, TO263-5, SMD Min Qty: 1 LM2596S-5.0/NOPB Part Details 410 1035 &#36;4.4200 90 &#36;4.7800 45 &#36;5.0100 25 &#36;5.2700 10 &#36;5.8200 5 &#36;6.3100 1 &#36;7.3200 See More &#36;4.4200 / &#36;7.3200 Buy Now LM2596S-5.0/NOPB Part Details Rochester Electronics China ECIA (NEDA) Member &#149; Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details LM2596S-5.0/NOPB Texas Instruments IC VOLT REG Fixed Step-Down Buck 1 OUT 5V 3A TO-263-6 Tube (Status: Active) RoHS: Compliant Min Qty: 1 LM2596S-5.0/NOPB Part Details 8 10000 &#165;26.8751 1000 &#165;28.5989 500 &#165;30.2",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "LM2596S-5.0_NOPB-Findchips.txt"
+        },
+        {
+          "url": "https://octopart.com/search?q=LM2596S-5.0%2FNOPB",
+          "publisher": "Octopart",
+          "observedAt": "2026-12-27T03:06:15.924Z",
+          "excerpt": " LM2596S-5.0/NOPB CNY 28.264 Also known as LM2596S-5.0 NOPB Pwr Sply Func, Voltage Regulator, Buck, Switching, TO-263, IS 5mA, VO 5V, IIB 10nA Texas Instruments Datasheet CAD Models Manufacturer Page Add to BOM Distributor SKU Stock Min Pkg Bulk Pricing 1 10 100 1,000 10,000 Rochester Electronics LM2596S-5.0/NOPB 8 CNY 31.923 28.559 26.838 17h Arrow Electronics 3 LM2596S-5.0/NOPB 640 1 CNY * * 44.545 * 32.257 * 30.218 * 28.337 * 28.337 Verical 2 LM2596S-5.0/NOPB 13 2 CNY * * 32.196 * 30.110 * 28.191 * 27.569 Mouser 926-LM2596S-5.0/NOPB 7,843 1 Tube CNY 56.440 42.970 42.970 42.970 42.970 DigiKey LM2596S-5.0/NOPB-ND 5,173 1 Tube CNY 64.750 50.050 44.470 39.135 38.253 Show All ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "LM2596S-5.0_NOPB-Octopart.txt"
+        }
+      ],
+      "channels": [
+        {
+          "channel": "Arrow Electronics",
+          "reportedStock": 640,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=LM2596S-5.0%2FNOPB",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Mouser",
+          "reportedStock": 7843,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=LM2596S-5.0%2FNOPB",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "DigiKey",
+          "reportedStock": 5173,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=LM2596S-5.0%2FNOPB",
+          "confirmedAtSupplier": false
+        }
+      ],
+      "limitations": "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+    },
+    {
+      "originalMpn": "LM2596S-ADJ/NOPB",
+      "exactOrderableMpn": "LM2596S-ADJ/NOPB",
+      "priorityClass": "not-priority",
+      "evidenceGrade": "C-counterevidence-not-priority",
+      "publicSupplyText": "The reviewed public channel listings do not support prioritizing this part as supply-constrained. Continue normal application-specific sourcing checks.",
+      "internalReason": "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+      "sources": [
+        {
+          "url": "https://www.ti.com/product/LM2596/part-details/LM2596S-ADJ/NOPB",
+          "publisher": "TI",
+          "observedAt": "2026-12-27T03:04:28.062Z",
+          "excerpt": "",
+          "sourceType": "manufacturer-product-lifecycle",
+          "artifact": "LM2596S-ADJ_NOPB-manufacturer.txt"
+        },
+        {
+          "url": "https://www.findchips.com/search/LM2596S-ADJ%2FNOPB",
+          "publisher": "Findchips",
+          "observedAt": "2026-12-27T03:06:15.924Z",
+          "excerpt": "element14 Asia-Pacific ECIA (NEDA) Member • Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details LM2596S-ADJ/NOPB DISTI # 3121516 Texas Instruments IC, DC/DC CONVERTER, 3A COO: Malaysia RoHS: Compliant Container: Each LM2596S-ADJ/NOPB Part Details 1029 500 &#165;35.3300 250 &#165;35.8600 100 &#165;36.7200 50 &#165;37.5700 25 &#165;39.5100 10 &#165;43.6200 1 &#165;56.0800 See More &#165;35.3300 / &#165;56.0800 Buy Now LM2596S-ADJ/NOPB Part Details TME ECIA Member &#149; Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details LM2596S-ADJ/NOPB DISTI # LM2596S-ADJ/NOPB Texas Instruments PMIC, DC/DC converter, Uin: 4.5÷40VDC, Uout: 1.2÷37VDC, 3A, TO263-5 Min Qty: 1 LM2596S-ADJ/NOPB Part Details 1150 45 &#36;4.1400 25 &#36;4.2600 10 &#36;4.5200 5 &#36;4.8200 1 &#36;5.6000 See More &#36;4.1400 / &#36;5.6000 Buy Now LM2596S-ADJ/NOPB Part Details RS ECIA (NEDA) Member • Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details LM2596S-ADJ/NOPB DISTI # 9203595 Texas Instruments Texas Instruments LM2596S-ADJ/NOPB , TU Min Qty: 45 Package Multiple: 1 LM2596S-ADJ/NOPB Part Details 108 225 &#165;43.6240 45 &#165;45.4540 &#165;43.6240 / &#165;45.4540 Buy Now LM2596S-ADJ/NOPB Part ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "LM2596S-ADJ_NOPB-Findchips.txt"
+        },
+        {
+          "url": "https://octopart.com/search?q=LM2596S-ADJ%2FNOPB",
+          "publisher": "Octopart",
+          "observedAt": "2026-12-27T03:06:15.924Z",
+          "excerpt": "Search includes similarly named non-TI parts; use Findchips exact TI manufacturer evidence instead.",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "LM2596S-ADJ_NOPB-Octopart.txt"
+        }
+      ],
+      "channels": [
+        {
+          "channel": "element14 APAC",
+          "reportedStock": 1029,
+          "publisher": "Findchips",
+          "sourceUrl": "https://www.findchips.com/search/LM2596S-ADJ%2FNOPB",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "TME",
+          "reportedStock": 1150,
+          "publisher": "Findchips",
+          "sourceUrl": "https://www.findchips.com/search/LM2596S-ADJ%2FNOPB",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "RS",
+          "reportedStock": 108,
+          "publisher": "Findchips",
+          "sourceUrl": "https://www.findchips.com/search/LM2596S-ADJ%2FNOPB",
+          "confirmedAtSupplier": false
+        }
+      ],
+      "limitations": "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+    },
+    {
+      "originalMpn": "MAX485ESA+T",
+      "exactOrderableMpn": "MAX485ESA+T",
+      "priorityClass": "not-priority",
+      "evidenceGrade": "C-counterevidence-not-priority",
+      "publicSupplyText": "The reviewed public channel listings do not support prioritizing this part as supply-constrained. Continue normal application-specific sourcing checks.",
+      "internalReason": "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+      "sources": [
+        {
+          "url": "https://www.findchips.com/search/MAX485ESA%2BT",
+          "publisher": "Findchips",
+          "observedAt": "2026-12-27T03:06:15.924Z",
+          "excerpt": "TME ECIA Member &#149; Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details MAX485ESA+T DISTI # MAX485ESA+T Analog Devices Inc IC: interface, transceiver, half duplex,RS422,RS485, 2.5Mbps, SO8 Min Qty: 1 MAX485ESA+T Part Details 2048 2500 &#36;2.1000 1000 &#36;2.1800 500 &#36;2.6300 250 &#36;2.9300 100 &#36;3.0800 25 &#36;3.5700 5 &#36;3.7500 1 &#36;4.2000 See More &#36;2.1000 / &#36;4.2000 Buy Now MAX485ESA+T Part Details ComSIT Asia &nbsp; Part # Manufacturer Description Stock Price Price Range Buy Details MAX485ESA+TG002 Maxim Integrated Products IC INTERFACE Transceiver RS422, RS485 2.5Mbps 4.75V - 5.25V 8-SOIC T/R ECCN: EU99 RoHS: Compliant MAX485ESA+TG002 Part Details Stock DE - 790 Stock ES - 0 Stock US - 0 Stock MX - 0 Stock CN - 0 Stock HK - 0 &nbsp; RFQ MAX485ESA+TG002 Part Details Details MAX485ESA-T Maxim Integrated Products LOW-POWER, SLEW-RATE-LIMITED RS-485/RS-422 TRANSCEIVER Line Transceiver, 1 Func, 1 Driver, 1 Rcvr, CMOS, PDSO8 ECCN: EAR99 RoHS: Not Compliant MAX485ESA-T Part Details Stock DE - 135 Stock ES - 0 Stock US - 0 Stock MX - 0 Stock CN - 0 Stock HK - 0 &nbsp; RFQ MAX485ESA-T Part Details Chip 1 Exchange &nbsp; Part # Manufacturer Description Stock Price Price Range Buy Details MAX485ESA+T Maxim Integrated",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "MAX485ESA_T-Findchips.txt"
+        },
+        {
+          "url": "https://octopart.com/search?q=MAX485ESA%2BT",
+          "publisher": "Octopart",
+          "observedAt": "2026-12-27T03:06:15.924Z",
+          "excerpt": " MAX485ESA+T CNY 29.461 Interface IC single transmitter/receiver RS-422/RS-485, MAX485ESA + T , SOIC-8 Analog Devices Datasheet CAD Models Manufacturer Page Add to BOM Distributor SKU Stock Min Pkg Bulk Pricing 1 10 100 1,000 10,000 element14 APAC 2 MAX485ESA+T 3,913 1 Cut Tape CNY * * 51.946 * 40.105 * 33.876 * 32.280 * 32.280 7h Verical MAX485ESA+T 4 2 CNY * * 29.461 * 29.461 * 29.461 * 29.461 Arrow Electronics MAX485ESA+T 4 1 CNY * * 29.461 * 29.461 * 29.461 * 29.461 * 29.461 Analog Devices MAX485ESA+T 403,814 1 Tape &amp; Reel CNY * * 49.147 * 37.933 * 32.031 * 20.327 * 28.168 1h Newark 2 MAX485ESA+T 3,913 1 Cut Tape CNY * * 49.147 * 49.147 * 32.029 * 30.491 * 30.491 Show All ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "MAX485ESA_T-Octopart.txt"
+        }
+      ],
+      "channels": [
+        {
+          "channel": "Analog Devices",
+          "reportedStock": 403814,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=MAX485ESA%2BT",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "element14 APAC",
+          "reportedStock": 3913,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=MAX485ESA%2BT",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Arrow Electronics",
+          "reportedStock": 4,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=MAX485ESA%2BT",
+          "confirmedAtSupplier": false
+        }
+      ],
+      "limitations": "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+    },
+    {
+      "originalMpn": "OPA335AIDBVR",
+      "exactOrderableMpn": "OPA335AIDBVR",
+      "priorityClass": "not-priority",
+      "evidenceGrade": "C-counterevidence-not-priority",
+      "publicSupplyText": "The reviewed public channel listings do not support prioritizing this part as supply-constrained. Continue normal application-specific sourcing checks.",
+      "internalReason": "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+      "sources": [
+        {
+          "url": "https://www.ti.com/product/OPA335/part-details/OPA335AIDBVR",
+          "publisher": "TI",
+          "observedAt": "2026-12-27T03:04:28.064Z",
+          "excerpt": "",
+          "sourceType": "manufacturer-product-lifecycle",
+          "artifact": "OPA335AIDBVR-manufacturer.txt"
+        },
+        {
+          "url": "https://www.findchips.com/search/OPA335AIDBVR",
+          "publisher": "Findchips",
+          "observedAt": "2026-12-27T03:06:17.515Z",
+          "excerpt": "TME ECIA Member &#149; Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details OPA335AIDBVR DISTI # OPA335AIDBVR Texas Instruments IC: operational amplifier, 2MHz, Ch: 1, ±1.35÷2.75VDC,±2.7÷5.5VDC Min Qty: 1 OPA335AIDBVR Part Details 0 100 &#36;1.8800 25 &#36;1.9600 10 &#36;2.1700 5 &#36;2.3300 1 &#36;2.7700 See More &#36;1.8800 / &#36;2.7700 RFQ OPA335AIDBVR Part Details Chip 1 Exchange &nbsp; Part # Manufacturer Description Stock Price Price Range Buy Details OPA335AIDBVR Texas Instruments INSTOCK OPA335AIDBVR Part Details 3000 &nbsp; RFQ OPA335AIDBVR Part Details Most Popular Part Numbers NTE248 C1005X7R1H104K050BB HLG-240H-C2100 MMBT3904 C3216X5R1E476M160AC ZXXX CRCW060310K0FKEA RC0402JR-070RL GRM188R71H104KA93D CRCW04021K00FKED C0805C104K5RACTU 1N4148W-7-F GRM155R71C104KA88D C0603C104K5RACTU 1N4148WS-7-F CRCW06030000Z0EA CRCW04020000Z0ED CC0603KRX7R9BB104 BSS138 RC0603FR-0710KL MMBT2222A 08055C104KAT2A ERJ-2RKF1002X CRCW06031K00FKEA GRM155R61A105KE15D 2N7002 06035C104KAT2A C0603C103K5RACTU RC0603JR-070RL LL4148 Company Findchips Blog Home About Us Learn More Contact Us Newsletter Product Findchips Copilot Part Search Parametric Search Most Searched Terms Part Details Search Business Advertise With Us Digital Services Act Privacy P",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "OPA335AIDBVR-Findchips.txt"
+        },
+        {
+          "url": "https://octopart.com/search?q=OPA335AIDBVR",
+          "publisher": "Octopart",
+          "observedAt": "2026-12-27T03:06:17.515Z",
+          "excerpt": " OPA335AIDBVR CNY 7.388 Operational Amplifiers; OPA335AIDBVR ; TEXAS INSTRUMENTS; 5 µV; 5; 5.5 V; 1 Texas Instruments Datasheet CAD Models Manufacturer Page Add to BOM Distributor SKU Stock Min Pkg Bulk Pricing 1 10 100 1,000 10,000 Arrow Electronics OPA335AIDBVR 1,867 1 CNY * * 12.918 * 9.934 * 8.235 * 7.388 * 7.388 Verical OPA335AIDBVR 1,867 2 CNY * * 9.933 * 8.234 * 7.387 * 6.895 Mouser 595-OPA335AIDBVR 33,125 1 Tape &amp; Reel CNY * * 15.714 * 11.702 * 9.562 * 8.759 * 8.024 DigiKey 3 296-26271-1-ND 18,907 1 Cut Tape CNY * * 17.786 * 13.266 * 10.873 * 10.036 * 10.036 CoreStaff ST74971352 2,674 1 CNY * * 23.745 * 19.425 * 15.734 * 15.459 * 15.459 12h Show All ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "OPA335AIDBVR-Octopart.txt"
+        }
+      ],
+      "channels": [
+        {
+          "channel": "Arrow Electronics",
+          "reportedStock": 1867,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=OPA335AIDBVR",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Mouser",
+          "reportedStock": 33125,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=OPA335AIDBVR",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "DigiKey",
+          "reportedStock": 18907,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=OPA335AIDBVR",
+          "confirmedAtSupplier": false
+        }
+      ],
+      "limitations": "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+    },
+    {
+      "originalMpn": "STM32F103C8T6",
+      "exactOrderableMpn": "STM32F103C8T6",
+      "priorityClass": "not-priority",
+      "evidenceGrade": "C-counterevidence-not-priority",
+      "publicSupplyText": "The reviewed public channel listings do not support prioritizing this part as supply-constrained. Continue normal application-specific sourcing checks.",
+      "internalReason": "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+      "sources": [
+        {
+          "url": "https://www.st.com/en/microcontrollers-microprocessors/stm32f103c8.html",
+          "publisher": "ST",
+          "observedAt": "2026-12-27T03:04:28.065Z",
+          "excerpt": "STM32 32-bit Arm Cortex MCUs STM32 mainstream MCUs STM32F1 series STM32F103 STM32F103C8 STM32F103C8 Active Product is in volume production. Available until: 01/2036 \"> Mainstream Performance line, Arm Cortex-M3 MCU with 64 Kbytes of Flash memory, 72 MHz CPU, motor control, USB and CAN Save to myST Downloa ample &amp; Buy Swipe or click the button to explore more details Don't show this again Part Number Active: Product is in volume production Evaluation: Product is under characterization. Limited Engineering samples available Preview: Product is in design stage Target: Product is in design feasibility stag",
+          "sourceType": "manufacturer-product-lifecycle",
+          "artifact": "STM32F103C8T6-manufacturer.txt"
+        },
+        {
+          "url": "https://www.findchips.com/search/STM32F103C8T6",
+          "publisher": "Findchips",
+          "observedAt": "2026-12-27T03:06:17.516Z",
+          "excerpt": "element14 Asia-Pacific ECIA (NEDA) Member • Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details STM32F103C8T6 DISTI # 1447637 STMicroelectronics , 32, CORTEX M3, 64K COO: Malaysia RoHS: Compliant Container: Each STM32F103C8T6 Part Details 90257 500 &#165;30.7800 250 &#165;32.4900 100 &#165;33.7700 50 &#165;35.2200 25 &#165;36.6700 10 &#165;41.6000 1 &#165;59.4500 See More &#165;30.7800 / &#165;59.4500 Buy Now STM32F103C8T6 Part Details Details STM32F103C8T6TR DISTI # 3129604 STMicroelectronics , 32, 72MHZ, LQFP-48 COO: Malaysia RoHS: Compliant Container: Cut Tape STM32F103C8T6TR Part Details 3998 1000 &#165;33.2900 500 &#165;33.6400 100 &#165;34.4200 50 &#165;36.8100 5 &#165;39.2000 See More &#165;33.2900 / &#165;39.2000 Buy Now STM32F103C8T6TR Part Details Details STM32F103C8T6TR DISTI # 3129604RL STMicroelectronics , 32, 72MHZ, LQFP-48 COO: Malaysia RoHS: Compliant Container: Tape &amp; Reel STM32F103C8T6TR Part Details 3998 1000 &#165;33.2900 500 &#165;33.6400 100 &#165;34.4200 &#165;33.2900 / &#165;34.4200 Buy Now STM32F103C8T6TR Part Details Details STM32F103C8T6TR DISTI # 4384370 STMicroelectronics MCU, 32BIT, 72MHZ, LQFP-48 COO: Malaysia RoHS: Compliant Container: Tape &amp; Reel STM32F103C8T6TR Part Details 2400 7200 &#165;",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "STM32F103C8T6-Findchips.txt"
+        },
+        {
+          "url": "https://octopart.com/search?q=STM32F103C8T6",
+          "publisher": "Octopart",
+          "observedAt": "2026-12-27T03:06:17.516Z",
+          "excerpt": " STM32F103C8T6 CNY 22.668 ARM Cortex M4 microcontroller, 32 bit, 72 MHz, LQFP-48, STM32F103C8T6 STMicroelectronics Datasheet CAD Models Manufacturer Page Add to BOM Distributor SKU Stock Min Pkg Bulk Pricing 1 10 100 1,000 10,000 element14 APAC STM32F103C8T6 89,645 1 CNY 50.340 39.820 32.040 30.110 30.110 7h Avnet 2 STM32F103C8T6 39,410 1 CNY * * 20.891 * 20.123 * 19.828 * 19.828 * 19.828 20h Arrow Electronics 3 STM32F103C8T6 1,010,999 1 CNY * * 17.855 * 17.855 * 17.855 * 17.855 * 17.855 Verical 4 STM32F103C8T6 1,010,999 6 CNY * * 17.855 * 17.855 * 17.855 * 17.855 RS APAC 2 402279P 2 1 CNY 45.510 45.510 45.510 45.510 45.510 1h Show All ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "STM32F103C8T6-Octopart.txt"
+        }
+      ],
+      "channels": [
+        {
+          "channel": "element14 APAC",
+          "reportedStock": 89645,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=STM32F103C8T6",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Avnet",
+          "reportedStock": 39410,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=STM32F103C8T6",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Arrow Electronics",
+          "reportedStock": 1010999,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=STM32F103C8T6",
+          "confirmedAtSupplier": false
+        }
+      ],
+      "limitations": "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+    },
+    {
+      "originalMpn": "STM32F103RBT6",
+      "exactOrderableMpn": "STM32F103RBT6",
+      "priorityClass": "not-priority",
+      "evidenceGrade": "C-counterevidence-not-priority",
+      "publicSupplyText": "The reviewed public channel listings do not support prioritizing this part as supply-constrained. Continue normal application-specific sourcing checks.",
+      "internalReason": "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+      "sources": [
+        {
+          "url": "https://www.findchips.com/search/STM32F103RBT6",
+          "publisher": "Findchips",
+          "observedAt": "2026-12-27T03:06:17.516Z",
+          "excerpt": "element14 Asia-Pacific ECIA (NEDA) Member • Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details STM32F103RBT6 DISTI # 1447640 STMicroelectronics , 32, CORTEX M3, 128K COO: China RoHS: Compliant Container: Each STM32F103RBT6 Part Details 62831 500 &#165;38.0600 250 &#165;42.0500 100 &#165;44.0700 50 &#165;45.7500 25 &#165;47.4200 10 &#165;53.1800 1 &#165;69.2300 See More &#165;38.0600 / &#165;69.2300 Buy Now STM32F103RBT6 Part Details Details STM32F103RBT6TR DISTI # 3365428RL STMicroelectronics , 32, 72MHZ, LQFP-64 COO: China RoHS: Compliant Container: Tape &amp; Reel STM32F103RBT6TR Part Details 936 500 &#165;42.6200 250 &#165;44.5800 100 &#165;45.0500 50 &#165;46.0300 25 &#165;47.0100 10 &#165;53.2800 See More &#165;42.6200 / &#165;53.2800 Buy Now STM32F103RBT6TR Part Details Details STM32F103RBT6TR DISTI # 3365428 STMicroelectronics , 32, 72MHZ, LQFP-64 COO: China RoHS: Compliant Container: Cut Tape STM32F103RBT6TR Part Details 936 500 &#165;42.6200 250 &#165;44.5800 100 &#165;45.0500 50 &#165;46.0300 25 &#165;47.0100 10 &#165;53.2800 1 &#165;68.8600 See More &#165;42.6200 / &#165;68.8600 Buy Now STM32F103RBT6TR Part Details TME ECIA Member &#149; Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "STM32F103RBT6-Findchips.txt"
+        },
+        {
+          "url": "https://octopart.com/search?q=STM32F103RBT6",
+          "publisher": "Octopart",
+          "observedAt": "2026-12-27T03:06:17.516Z",
+          "excerpt": " STM32F103RBT6 CNY 28.371 Microcontrollers (MCU); STM32F103RBT6 ; STMICROELECTRONICS; 72 MHz; 20 kB; 4; 51 STMicroelectronics Datasheet CAD Models Manufacturer Page Add to BOM Distributor SKU Stock Min Pkg Bulk Pricing 1 10 100 1,000 10,000 element14 APAC STM32F103RBT6 62,526 1 CNY 69.230 53.180 45.260 42.650 42.650 7h Future Electronics 3 STM32F103RBT6 320 960 Tray CNY * * 29.287 * 29.287 Avnet 2 STM32F103RBT6 3,721 1 CNY * * 71.881 * 57.505 * 47.207 * 45.001 * 45.001 20h Verical 3 STM32F103RBT6 245 2 CNY * * 24.353 * 24.353 * 24.353 * 24.353 Arrow Electronics 2 STM32F103RBT6 7,564 1 CNY * * 38.923 * 33.694 * 30.571 * 28.371 * 28.371 Show All ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "STM32F103RBT6-Octopart.txt"
+        }
+      ],
+      "channels": [
+        {
+          "channel": "element14 APAC",
+          "reportedStock": 62526,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=STM32F103RBT6",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Avnet",
+          "reportedStock": 3721,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=STM32F103RBT6",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Arrow Electronics",
+          "reportedStock": 7564,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=STM32F103RBT6",
+          "confirmedAtSupplier": false
+        }
+      ],
+      "limitations": "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+    },
+    {
+      "originalMpn": "STM32F407VGT6",
+      "exactOrderableMpn": "STM32F407VGT6",
+      "priorityClass": "not-priority",
+      "evidenceGrade": "C-counterevidence-not-priority",
+      "publicSupplyText": "The reviewed public channel listings do not support prioritizing this part as supply-constrained. Continue normal application-specific sourcing checks.",
+      "internalReason": "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+      "sources": [
+        {
+          "url": "https://www.st.com/en/microcontrollers-microprocessors/stm32f407vg.html",
+          "publisher": "ST",
+          "observedAt": "2026-12-27T03:04:28.066Z",
+          "excerpt": "it Arm Cortex MCUs STM32 high performance MCUs STM32F4 series STM32F407/417 STM32F407VG STM32F407VG Active Product is in volume production. Available until: 01/2036 \"> High-performance foundation line, Arm Cortex-M4 core with DSP and FPU, 1 Mbyte of Flash memory, 168 MHz CPU, ART Accelerator, Ethernet, FS  Compliance Grade Longevity Commitment Longevity Starting Date Material Declaration** STM32F407VGT6 Active Product is in volume production. LQFP 100 14x14x1.4 mm Industrial Ecopack2 10 2026-01-01T00:00:00.000&#43;01:00 STM32F407VGT6TR Active Product is in volume production. LQFP 100 14x14x1.4 mm Industria l Ecopack2 10 2026-01-01T00:00:00.000&#43;01:00 PDF XML STM32F407VGT7 Active Product is in volume production. LQFP 100 14x14x1.4 mm Industrial Ecopack2 10 2026-01-01T00:00:00.000&#43;01:00 PDF XML STM32F407VGT7TR Active Product is in volume production. LQFP 100 14x14x1.4 mm I ample &amp; Buy Swipe or click the button to explore more details Don't show this again Part Number Active: Product is in volume production Evaluation: Product is under characterization. Limited Engineering samples available Preview: Product is in design stage Target: Product is in design feasibility stag",
+          "sourceType": "manufacturer-product-lifecycle",
+          "artifact": "STM32F407VGT6-manufacturer.txt"
+        },
+        {
+          "url": "https://www.findchips.com/search/STM32F407VGT6",
+          "publisher": "Findchips",
+          "observedAt": "2026-12-27T03:06:19.044Z",
+          "excerpt": "element14 Asia-Pacific ECIA (NEDA) Member • Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details STM32F407VGT6 DISTI # 2064368 STMicroelectronics , , 32, 1MB, 100LQFP COO: Philippines RoHS: Compliant Container: Each STM32F407VGT6 Part Details 8945 100 &#165;73.1400 50 &#165;75.8300 25 &#165;78.5200 10 &#165;85.1600 1 &#165;113.4600 See More &#165;73.1400 / &#165;113.4600 Buy Now STM32F407VGT6 Part Details Details STM32F407VGT6TR DISTI # 2333297 STMicroelectronics , , 32, CORTEX-M4, 168MHZ, LQFP-100 COO: Philippines RoHS: Compliant Container: Cut Tape STM32F407VGT6TR Part Details 312 250 &#165;74.4800 100 &#165;75.7600 50 &#165;77.8600 25 &#165;79.9500 10 &#165;88.0800 1 &#165;111.0100 See More &#165;74.4800 / &#165;111.0100 Buy Now STM32F407VGT6TR Part Details Details STM32F407VGT6TR DISTI # 2333297RL STMicroelectronics , , 32, CORTEX-M4, 168MHZ, LQFP-100 COO: Philippines RoHS: Compliant Container: Tape &amp; Reel STM32F407VGT6TR Part Details 312 250 &#165;74.4800 100 &#165;75.7600 50 &#165;77.8600 25 &#165;79.9500 10 &#165;88.0800 See More &#165;74.4800 / &#165;88.0800 Buy Now STM32F407VGT6TR Part Details TME ECIA Member &#149; Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details STM32F407VGT6 ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "STM32F407VGT6-Findchips.txt"
+        },
+        {
+          "url": "https://octopart.com/search?q=STM32F407VGT6",
+          "publisher": "Octopart",
+          "observedAt": "2026-12-27T03:06:19.045Z",
+          "excerpt": " STM32F407VGT6 CNY 66.048 Microcontrollers (MCU); STM32F407VGT6 ; STMICROELECTRONICS; 192 kB; FLASH; 82; 3.6 V STMicroelectronics Datasheet CAD Models Manufacturer Page Add to BOM Distributor SKU Stock Min Pkg Bulk Pricing 1 10 100 1,000 10,000 element14 APAC STM32F407VGT6 5,481 1 CNY 120.53 89.110 81.490 81.490 81.490 7h Verical 2 STM32F407VGT6 3,295 1 CNY * * 104.50 * 82.188 * 70.871 * 66.048 * 66.048 Arrow Electronics 2 STM32F407VGT6 3,295 1 CNY * * 43.536 * 43.536 * 43.536 * 43.536 * 43.536 RS APAC 2 7468226 517 1 CNY 121.02 121.02 121.02 121.02 121.02 1h TME STM32F407VGT6 809 1 CNY * * 70.276 * 70.276 * 59.310 * 59.310 * 59.310 16h Show All ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "STM32F407VGT6-Octopart.txt"
+        }
+      ],
+      "channels": [
+        {
+          "channel": "element14 APAC",
+          "reportedStock": 5481,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=STM32F407VGT6",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Arrow Electronics",
+          "reportedStock": 3295,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=STM32F407VGT6",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "TME",
+          "reportedStock": 809,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=STM32F407VGT6",
+          "confirmedAtSupplier": false
+        }
+      ],
+      "limitations": "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+    },
+    {
+      "originalMpn": "TAJB226K016RNJ",
+      "exactOrderableMpn": "TAJB226K016RNJ",
+      "priorityClass": "not-priority",
+      "evidenceGrade": "C-counterevidence-not-priority",
+      "publicSupplyText": "The reviewed public channel listings do not support prioritizing this part as supply-constrained. Continue normal application-specific sourcing checks.",
+      "internalReason": "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+      "sources": [
+        {
+          "url": "https://www.findchips.com/search/TAJB226K016RNJ",
+          "publisher": "Findchips",
+          "observedAt": "2026-12-27T03:06:19.045Z",
+          "excerpt": "element14 Asia-Pacific ECIA (NEDA) Member • Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details TAJB226K016RNJ DISTI # 197294RL Kyocera AVX Components , 22F, 16V, 10%, 1210, SMD COO: Czechia RoHS: Compliant Container: Tape &amp; Reel TAJB226K016RNJ Part Details 15804 1000 &#165;1.3300 500 &#165;1.4300 250 &#165;1.7800 50 &#165;1.9800 See More &#165;1.3300 / &#165;1.9800 Buy Now TAJB226K016RNJ Part Details Details TAJB226K016RNJ DISTI # 197294 Kyocera AVX Components , 22F, 16V, 10%, 1210, SMD COO: Czechia RoHS: Compliant Container: Cut Tape TAJB226K016RNJ Part Details 15804 1000 &#165;1.3300 500 &#165;1.4300 250 &#165;1.7800 50 &#165;1.9800 5 &#165;4.3400 See More &#165;1.3300 / &#165;4.3400 Buy Now TAJB226K016RNJ Part Details Details TAJB226K016RNJ DISTI # 2217250 Kyocera AVX Components , 22F, 16V, 10%, 1210, COO: Czechia RoHS: Compliant Container: Tape &amp; Reel TAJB226K016RNJ Part Details 0 20000 &#165;1.0500 10000 &#165;1.1000 2000 &#165;1.2400 &#165;1.0500 / &#165;1.2400 Buy Now TAJB226K016RNJ Part Details TME ECIA Member &#149; Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details TAJB226K016RNJ DISTI # TAJB226K016R Kyocera AVX Components Capacitor: tantalum, 22uF, 16VDC, SMD, B, 1411, ±10",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "TAJB226K016RNJ-Findchips.txt"
+        },
+        {
+          "url": "https://octopart.com/search?q=TAJB226K016RNJ",
+          "publisher": "Octopart",
+          "observedAt": "2026-12-27T03:06:19.045Z",
+          "excerpt": " TAJB226K016RNJ CNY 1.660 Tantalum Capacitors; TAJB226K016RNJ ; AVX; 22 µF; 16 V; 3.5 mm; Surface Mount KYOCERA AVX Datasheet CAD Models Manufacturer Page Add to BOM Distributor SKU Stock Min Pkg Bulk Pricing 1 10 100 1,000 10,000 element14 APAC 3 TAJB226K016RNJ 15,470 5 Cut Tape CNY 5.420 2.550 1.750 1.750 7h Future Electronics TAJB226K016RNJ 348,000 2K Tape &amp; Reel CNY * * 2.374 Avnet 2 TAJB226K016RNJ 14,000 2K CNY * * 1.297 20h Verical TAJB226K016RNJ 14,575 271 CNY * * 1.369 * 1.024 RS APAC 2 1360181 5,600 50 Bag CNY 1.499 1.444 1.444 1h Show All ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "TAJB226K016RNJ-Octopart.txt"
+        }
+      ],
+      "channels": [
+        {
+          "channel": "element14 APAC",
+          "reportedStock": 15470,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=TAJB226K016RNJ",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Future Electronics",
+          "reportedStock": 348000,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=TAJB226K016RNJ",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Avnet",
+          "reportedStock": 14000,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=TAJB226K016RNJ",
+          "confirmedAtSupplier": false
+        }
+      ],
+      "limitations": "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+    },
+    {
+      "originalMpn": "TAJD476K025RNJ",
+      "exactOrderableMpn": "TAJD476K025RNJ",
+      "priorityClass": "not-priority",
+      "evidenceGrade": "C-counterevidence-not-priority",
+      "publicSupplyText": "The reviewed public channel listings do not support prioritizing this part as supply-constrained. Continue normal application-specific sourcing checks.",
+      "internalReason": "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+      "sources": [
+        {
+          "url": "https://www.findchips.com/search/TAJD476K025RNJ",
+          "publisher": "Findchips",
+          "observedAt": "2026-12-27T03:06:19.045Z",
+          "excerpt": "element14 Asia-Pacific ECIA (NEDA) Member • Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details TAJD476K025RNJ DISTI # 197531RL Kyocera AVX Components , 47F, 25V, 10% COO: Czechia RoHS: Compliant Container: Tape &amp; Reel TAJD476K025RNJ Part Details 14588 1000 &#165;5.3300 400 &#165;5.6300 200 &#165;5.9200 100 &#165;6.0300 See More &#165;5.3300 / &#165;6.0300 Buy Now TAJD476K025RNJ Part Details Details TAJD476K025RNJ DISTI # 197531 Kyocera AVX Components , 47F, 25V, 10% COO: Czechia RoHS: Compliant Container: Cut Tape TAJD476K025RNJ Part Details 14588 1000 &#165;5.3300 400 &#165;5.6300 200 &#165;5.9200 100 &#165;6.0300 50 &#165;7.2500 10 &#165;8.6900 1 &#165;13.3400 See More &#165;5.3300 / &#165;13.3400 Buy Now TAJD476K025RNJ Part Details Details TAJD476K025RNJ DISTI # 2217346 Kyocera AVX Components , 47F, 25V, 10%, COO: Czechia RoHS: Compliant Container: Tape &amp; Reel TAJD476K025RNJ Part Details 0 5000 &#165;5.1800 2500 &#165;5.2800 500 &#165;5.6800 &#165;5.1800 / &#165;5.6800 Buy Now TAJD476K025RNJ Part Details TME ECIA Member &#149; Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details TAJD476K025RNJ DISTI # TAJD476K025R Kyocera AVX Components Capacitor: tantalum, 47uF, 25VDC, SMD, D, 2917",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "TAJD476K025RNJ-Findchips.txt"
+        },
+        {
+          "url": "https://octopart.com/search?q=TAJD476K025RNJ",
+          "publisher": "Octopart",
+          "observedAt": "2026-12-27T03:06:19.045Z",
+          "excerpt": " TAJD476K025RNJ CNY 6.751 Tantalum Capacitors; TAJD476K025RNJ ; AVX; 7.3 mm; 47 µF; Surface Mount; 25 V KYOCERA AVX Datasheet CAD Models Manufacturer Page Add to BOM Distributor SKU Stock Min Pkg Bulk Pricing 1 10 100 1,000 10,000 element14 APAC 3 TAJD476K025RNJ 10,620 1 Cut Tape CNY 16.690 11.320 8.470 8.300 8.300 7h Galco TAJD476K025RNJ 9 1 CNY * * 25.033 * 25.033 * 25.033 * 25.033 * 25.033 18h Avnet TAJD476K025RNJ 10,900 500 CNY * * 4.869 * 4.869 20h Verical TAJD476K025RNJ 1,509 74 CNY * * 6.751 * 6.751 * 6.751 RS APAC 3 1355411P 650 125 Custom Reel CNY 11.604 11.604 1h Show All ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "TAJD476K025RNJ-Octopart.txt"
+        }
+      ],
+      "channels": [
+        {
+          "channel": "element14 APAC",
+          "reportedStock": 10620,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=TAJD476K025RNJ",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Avnet",
+          "reportedStock": 10900,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=TAJD476K025RNJ",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "RS APAC",
+          "reportedStock": 650,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=TAJD476K025RNJ",
+          "confirmedAtSupplier": false
+        }
+      ],
+      "limitations": "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+    },
+    {
+      "originalMpn": "SMBJ24A-13-F",
+      "exactOrderableMpn": "SMBJ24A-13-F",
+      "priorityClass": "not-priority",
+      "evidenceGrade": "C-counterevidence-not-priority",
+      "publicSupplyText": "The reviewed public channel listings do not support prioritizing this part as supply-constrained. Continue normal application-specific sourcing checks.",
+      "internalReason": "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+      "sources": [
+        {
+          "url": "https://www.findchips.com/search/SMBJ24A-13-F",
+          "publisher": "Findchips",
+          "observedAt": "2026-12-27T03:06:20.668Z",
+          "excerpt": "element14 Asia-Pacific ECIA (NEDA) Member • Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details SMBJ24A-13-F DISTI # 3127479RL Diodes Incorporated , TVS, 38.9V, 600W, DO-214AA COO: China RoHS: Compliant Container: Tape &amp; Reel SMBJ24A-13-F Part Details 16455 5000 &#165;0.9170 1000 &#165;0.9350 500 &#165;1.4300 100 &#165;1.6600 See More &#165;0.9170 / &#165;1.6600 Buy Now SMBJ24A-13-F Part Details Details SMBJ24A-13-F DISTI # 3127479 Diodes Incorporated , TVS, 38.9V, 600W, DO-214AA COO: China RoHS: Compliant Container: Cut Tape SMBJ24A-13-F Part Details 16455 5000 &#165;0.9170 1000 &#165;0.9350 500 &#165;1.4300 100 &#165;1.6600 10 &#165;2.0300 5 &#165;4.2700 See More &#165;0.9170 / &#165;4.2700 Buy Now SMBJ24A-13-F Part Details TME ECIA Member &#149; Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details SMBJ24A-13-F DISTI # SMBJ24A-13-F Diodes Incorporated Diode: TVS, 0.6kW, 26.7÷30.7V, 15.4A, unidirectional, SMB Min Qty: 1 SMBJ24A-13-F Part Details 19 15000 &#36;0.0870 12000 &#36;0.0890 9000 &#36;0.0910 3000 &#36;0.1060 1000 &#36;0.1250 500 &#36;0.1400 100 &#36;0.1810 10 &#36;0.2810 5 &#36;0.3280 1 &#36;0.4700 See More &#36;0.0870 / &#36;0.4700 Buy Now SMBJ24A-13-F Part Details ComSIT Asia &n",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "SMBJ24A-13-F-Findchips.txt"
+        },
+        {
+          "url": "https://octopart.com/search?q=SMBJ24A-13-F",
+          "publisher": "Octopart",
+          "observedAt": "2026-12-27T03:06:20.669Z",
+          "excerpt": " SMBJ24A-13-F CNY 1.404 SMBJ24A Series 600 W 24 V Surface Mount Uni-Directional TVS Diode - DO-214AA Diodes Inc. Datasheet CAD Models Manufacturer Page Add to BOM Distributor SKU Stock Min Pkg Bulk Pricing 1 10 100 1,000 10,000 Future Electronics SMBJ24A-13-F 9,000 3K Tape &amp; Reel CNY * * 0.481 element14 APAC 2 SMBJ24A-13-F 9,450 5 Cut Tape CNY 2.030 1.780 0.995 0.976 7h Avnet SMBJ24A-13-F 3,000 3K CNY * * 0.620 20h Verical 2 SMBJ24A-13-F 3,000 3K CNY * * 0.776 Arrow Electronics 2 SMBJ24A-13-F 9,000 3K CNY * * 0.772 Show All ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "SMBJ24A-13-F-Octopart.txt"
+        }
+      ],
+      "channels": [
+        {
+          "channel": "Future Electronics",
+          "reportedStock": 9000,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=SMBJ24A-13-F",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "element14 APAC",
+          "reportedStock": 9450,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=SMBJ24A-13-F",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Avnet",
+          "reportedStock": 3000,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=SMBJ24A-13-F",
+          "confirmedAtSupplier": false
+        }
+      ],
+      "limitations": "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+    },
+    {
+      "originalMpn": "SMCJ33A-13-F",
+      "exactOrderableMpn": "SMCJ33A-13-F",
+      "priorityClass": "not-priority",
+      "evidenceGrade": "C-counterevidence-not-priority",
+      "publicSupplyText": "The reviewed public channel listings do not support prioritizing this part as supply-constrained. Continue normal application-specific sourcing checks.",
+      "internalReason": "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+      "sources": [
+        {
+          "url": "https://www.findchips.com/search/SMCJ33A-13-F",
+          "publisher": "Findchips",
+          "observedAt": "2026-12-27T03:06:20.669Z",
+          "excerpt": "element14 Asia-Pacific ECIA (NEDA) Member • Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details SMCJ33A-13-F DISTI # 3405097 Diodes Incorporated , TVS, , 33V, 1.5KW, DO-214AB COO: Taiwan RoHS: Compliant Container: Cut Tape SMCJ33A-13-F Part Details 2639 5000 &#165;1.9900 1000 &#165;2.0300 500 &#165;2.0700 100 &#165;2.6200 10 &#165;3.3300 5 &#165;6.5100 See More &#165;1.9900 / &#165;6.5100 Buy Now SMCJ33A-13-F Part Details Details SMCJ33A-13-F DISTI # 3405097RL Diodes Incorporated , TVS, , 33V, 1.5KW, DO-214AB COO: Taiwan RoHS: Compliant Container: Tape &amp; Reel SMCJ33A-13-F Part Details 2639 5000 &#165;1.9900 1000 &#165;2.0300 500 &#165;2.0700 100 &#165;2.6200 See More &#165;1.9900 / &#165;2.6200 Buy Now SMCJ33A-13-F Part Details TME ECIA Member &#149; Authorized Distributor Part # Manufacturer Description Stock Price Price Range Buy Details SMCJ33A-13-F DISTI # SMCJ33A-13-F Diodes Incorporated Diode: TVS, 1.5kW, 36.7÷40.6V, 28.1A, unidirectional, SMC Min Qty: 1 SMCJ33A-13-F Part Details 645 15000 &#36;0.1510 9000 &#36;0.1580 6000 &#36;0.1640 3000 &#36;0.1750 1000 &#36;0.1980 500 &#36;0.2160 100 &#36;0.2740 10 &#36;0.4250 5 &#36;0.4960 1 &#36;0.7900 See More &#36;0.1510 / &#36;0.7900 Buy Now SMCJ33A-13-F Part Details IBS Electron",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "SMCJ33A-13-F-Findchips.txt"
+        },
+        {
+          "url": "https://octopart.com/search?q=SMCJ33A-13-F",
+          "publisher": "Octopart",
+          "observedAt": "2026-12-27T03:06:20.669Z",
+          "excerpt": " SMCJ33A-13-F CNY 2.100 SMCJ33A-13-F ,PROTECTION TVS UN IDIRECTIONAL SMC 1500W 33.0V Diodes Inc. Datasheet CAD Models Manufacturer Page Add to BOM Distributor SKU Stock Min Pkg Bulk Pricing 1 10 100 1,000 10,000 element14 APAC 2 SMCJ33A-13-F 29 5 Cut Tape CNY 3.260 2.750 2.250 2.200 7h Avnet SMCJ33A-13-F 9,000 3K CNY * * 0.984 20h Verical SMCJ33A-13-F 6,000 3K CNY * * 1.431 Arrow Electronics SMCJ33A-13-F 6,000 3K CNY * * 1.580 TME SMCJ33A-13-F 439 1 CNY * * 5.483 * 2.915 * 2.019 * 1.464 * 1.150 16h Show All ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "SMCJ33A-13-F-Octopart.txt"
+        }
+      ],
+      "channels": [
+        {
+          "channel": "element14 APAC",
+          "reportedStock": 29,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=SMCJ33A-13-F",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Avnet",
+          "reportedStock": 9000,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=SMCJ33A-13-F",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Arrow Electronics",
+          "reportedStock": 6000,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=SMCJ33A-13-F",
+          "confirmedAtSupplier": false
+        }
+      ],
+      "limitations": "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+    },
+    {
+      "originalMpn": "C3M0030090K",
+      "exactOrderableMpn": "C3M0030090K",
+      "priorityClass": "confirmed-lifecycle-risk",
+      "evidenceGrade": "A-manufacturer-confirmed-lifecycle",
+      "publicSupplyText": "Wolfspeed marks this device obsolete. Prioritize migration planning for legacy designs; manufacturer-recommended successors and cross-brand candidates require engineering validation.",
+      "internalReason": "原厂本期明确Obsolete，推荐C3M0032120K/C4MS036120K；聚合element14为0、Richardson需询价，独立商报有货。可证实生命周期迁移风险，非全球断供。",
+      "sources": [
+        {
+          "url": "https://www.wolfspeed.com/products/power/sic-mosfets/900v-silicon-carbide-mosfets/c3m0030090k/",
+          "publisher": "Wolfspeed",
+          "observedAt": "2026-12-27T03:04:28.058Z",
+          "excerpt": "0030090K C3M0030090K 900 V, 30 mΩ, TO-247-4 package, Industrial qualified, Discrete SiC MOSFET Note Obsolete . Recommended replacement : C3M0032120K C4MS036120K In-page links Overview Parametric Data Order Details Product Details Featured Resources Tools &amp; Support Overview Parametric Data Order Details  ON) at 25°C Current Rating T jmax Package Qualification Technology C3M0030090K Add to Cart Download Obsolete 900 V 30 mΩ 63 A 150 °C TO-247-4 Industrial C3M Close Purchase Add to cart, or click Buy Now to purchase this product directly from any one of our distributors. Knowledge Center View All Engineering ",
+          "sourceType": "manufacturer-product-lifecycle",
+          "artifact": "C3M0030090K-manufacturer.txt"
+        },
+        {
+          "url": "https://www.findchips.com/search/C3M0030090K",
+          "publisher": "Findchips",
+          "observedAt": "2026-12-27T03:06:20.669Z",
+          "excerpt": "Oops! Something went wrong, but we are working on it! Please try your search again. Company Findchips Blog Home About Us Learn More Contact Us Newsletter Product Findchips Copilot Part Search Parametric Search Most Searched Terms Part Details Search Business Advertise With Us Digital Services Act Privacy Policy Terms of Service Cookie Management Subscribe to our Newsletter! Join for free. Subscribe All content Copyright &copy; 2026, Supplyframe.com",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "C3M0030090K-Findchips.txt"
+        },
+        {
+          "url": "https://octopart.com/search?q=C3M0030090K",
+          "publisher": "Octopart",
+          "observedAt": "2026-12-27T03:06:20.669Z",
+          "excerpt": " C3M0030090K Vds:900V; No. Of Pins:4Pins; Rds(On) Test Voltage:15V; Power Dissipation:149W Rohs Compliant: Yes |WOLFSPEED C3M0030090K Wolfspeed Datasheet CAD Models Manufacturer Page Add to BOM Distributor SKU Stock Min Pkg Bulk Pricing 1 10 100 1,000 10,000 Richardson RFPD C3M0030090K Contact 450 1d element14 APAC C3M0030090K 0 1 CNY 332.55 261.54 233.10 233.10 233.10 7h Microchip USA C3M0030090K 268 10 Tube CNY * * 3,343 * 3,343 * 3,343 * 3,343 &gt;1wk Win Source WS-C3M0030090K 3,600 1 CNY * * 779.27 * 653.58 * 653.58 * 653.58 * 653.58 19h Augswan C3M0030090K 8,995 1 CNY * * 367.71 * 353.39 * 342.33 * 331.91 * 325.40 6d Show All ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "C3M0030090K-Octopart.txt"
+        }
+      ],
+      "channels": [
+        {
+          "channel": "Richardson RFPD",
+          "reportedStock": "Contact",
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=C3M0030090K",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "element14 APAC",
+          "reportedStock": 0,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=C3M0030090K",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Microchip USA",
+          "reportedStock": 268,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=C3M0030090K",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Win Source",
+          "reportedStock": 3600,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=C3M0030090K",
+          "confirmedAtSupplier": false
+        }
+      ],
+      "limitations": "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+    },
+    {
+      "originalMpn": "IMW120R045M1XKSA1",
+      "exactOrderableMpn": "IMW120R045M1XKSA1",
+      "priorityClass": "confirmed-lifecycle-risk",
+      "evidenceGrade": "A-manufacturer-confirmed-lifecycle",
+      "publicSupplyText": "Infineon marks this orderable part discontinued. Plan a qualified successor for long-term production while checking remaining authorized-channel supply.",
+      "internalReason": "原厂精确OPN discontinued，推荐IMW120R040M1H；聚合多个渠道仍有存量，迁移价值来自停产而非当前无货。",
+      "sources": [
+        {
+          "url": "https://www.infineon.com/part/IMW120R045M1",
+          "publisher": "Infineon",
+          "observedAt": "2026-12-27T03:04:27.975Z",
+          "excerpt": "K/W R thJC max 0.66 K/W Technology CoolSiC™ G1 T j max 175 °C V DS max 1200 V OPN IMW120R045M1XKSA1 Product Status discontinued Infineon Package PG-TO247-3 Package Name TO247 Packing Size 240 Packing Type TUBE Moisture Level NA Moisture Packing NON DRY Lead-free Yes Halogen Free Yes RoHS Compliant Yes Country of  Assembly (CoA) CN Country of Diffusion (CoD) AT,MY View replacement IMW120R045M1XKSA1 Product Status discontinued Infineon Package PG-TO247-3 Package Name TO247 Packing Size 240 Packing Type TUBE Moisture Level NA Moisture Packing NON DRY Lead Free Halogen Free RoHS Compliant Country of Assembly (Co",
+          "sourceType": "manufacturer-product-lifecycle",
+          "artifact": "IMW120R045M1XKSA1-manufacturer.txt"
+        },
+        {
+          "url": "https://www.findchips.com/search/IMW120R045M1XKSA1",
+          "publisher": "Findchips",
+          "observedAt": "2026-12-27T03:06:22.320Z",
+          "excerpt": "Oops! Something went wrong, but we are working on it! Please try your search again. Company Findchips Blog Home About Us Learn More Contact Us Newsletter Product Findchips Copilot Part Search Parametric Search Most Searched Terms Part Details Search Business Advertise With Us Digital Services Act Privacy Policy Terms of Service Cookie Management Subscribe to our Newsletter! Join for free. Subscribe All content Copyright &copy; 2026, Supplyframe.com",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "IMW120R045M1XKSA1-Findchips.txt"
+        },
+        {
+          "url": "https://octopart.com/search?q=IMW120R045M1XKSA1",
+          "publisher": "Octopart",
+          "observedAt": "2026-12-27T03:06:22.320Z",
+          "excerpt": " IMW120R045M1XKSA1 CNY 62.845 Voltage Vds:1.2Kv; No. Of Pins:3Pins; Rds(On) Test Voltage:15V; Power Dissipation:228W Rohs Compliant: Yes |Infineon Technologies IMW120R045M1XKSA1 Infineon CAD Models Manufacturer Page Add to BOM Distributor SKU Stock Min Pkg Bulk Pricing 1 10 100 1,000 10,000 element14 APAC IMW120R045M1XKSA1 157 1 CNY 137.77 79.870 79.720 78.130 78.130 7h Rochester Electronics IMW120R045M1XKSA1 13 CNY 75.505 67.602 63.612 17h Avnet IMW120R045M1XKSA1 3,145 1 CNY * * 58.823 * 56.661 * 55.831 * 55.831 * 55.831 20h Arrow Electronics 2 IMW120R045M1XKSA1 231 1 CNY * * 107.99 * 71.904 * 68.047 * 68.047 * 68.047 Newark IMW120R045M1XKSA1 252 1 CNY * * 141.89 * 124.17 * 83.516 * 77.565 * 77.565 Show All ",
+          "sourceType": "aggregator-reported-channel-snapshot",
+          "artifact": "IMW120R045M1XKSA1-Octopart.txt"
+        }
+      ],
+      "channels": [
+        {
+          "channel": "element14 APAC",
+          "reportedStock": 157,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=IMW120R045M1XKSA1",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Rochester Electronics",
+          "reportedStock": 13,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=IMW120R045M1XKSA1",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Avnet",
+          "reportedStock": 3145,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=IMW120R045M1XKSA1",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Arrow Electronics",
+          "reportedStock": 231,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=IMW120R045M1XKSA1",
+          "confirmedAtSupplier": false
+        },
+        {
+          "channel": "Newark",
+          "reportedStock": 252,
+          "publisher": "Octopart",
+          "sourceUrl": "https://octopart.com/search?q=IMW120R045M1XKSA1",
+          "confirmedAtSupplier": false
+        }
+      ],
+      "limitations": "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+    }
+  ],
+  "directLinkFollowup": "Nine supplier links extracted from aggregate pages were attempted. Redirect/security checks prevented a supplier-stock confirmation; no evidence upgrade. Exact BSC010N04LSIATMA1 searches returned HTTP200 and explicit manufacturer/OPN listing."
+}

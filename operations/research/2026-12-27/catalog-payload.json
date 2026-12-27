@@ -1,0 +1,2469 @@
+{
+  "baseline": {
+    "物料": {
+      "rows": 145,
+      "cols": 12
+    },
+    "参数": {
+      "rows": 701,
+      "cols": 6
+    },
+    "技术资料": {
+      "rows": 158,
+      "cols": 6
+    },
+    "替代关系": {
+      "rows": 58,
+      "cols": 11
+    }
+  },
+  "edits": [
+    {
+      "sheet": "参数",
+      "cell": "E76",
+      "value": "470 nF"
+    },
+    {
+      "sheet": "参数",
+      "cell": "E79",
+      "value": "±10%"
+    },
+    {
+      "sheet": "参数",
+      "cell": "E468",
+      "value": "1210 (3225M)"
+    },
+    {
+      "sheet": "参数",
+      "cell": "E469",
+      "value": "0.47 µF"
+    },
+    {
+      "sheet": "参数",
+      "cell": "E471",
+      "value": "50 V"
+    },
+    {
+      "sheet": "参数",
+      "cell": "E472",
+      "value": "±10%"
+    },
+    {
+      "sheet": "参数",
+      "cell": "E470",
+      "value": "X7R"
+    },
+    {
+      "sheet": "参数",
+      "cell": "E473",
+      "value": "1210 (3225M)"
+    },
+    {
+      "sheet": "参数",
+      "cell": "E474",
+      "value": "0.47 µF"
+    },
+    {
+      "sheet": "参数",
+      "cell": "E476",
+      "value": "100 V"
+    },
+    {
+      "sheet": "参数",
+      "cell": "E477",
+      "value": "±10%"
+    },
+    {
+      "sheet": "参数",
+      "cell": "E475",
+      "value": "X7R"
+    },
+    {
+      "sheet": "参数",
+      "cell": "E483",
+      "value": "1210 (3225M)"
+    },
+    {
+      "sheet": "参数",
+      "cell": "E484",
+      "value": "22 µF"
+    },
+    {
+      "sheet": "参数",
+      "cell": "E486",
+      "value": "16 V"
+    },
+    {
+      "sheet": "参数",
+      "cell": "E487",
+      "value": "±20%"
+    },
+    {
+      "sheet": "参数",
+      "cell": "E485",
+      "value": "X6S"
+    },
+    {
+      "sheet": "替代关系",
+      "cell": "F17",
+      "value": "Both parts are 40 V N-channel MOSFETs with pins 1–3 Source, 4 Gate and 5–8 Drain. NCEP40T15AGU remains an engineering candidate for a suitable 10 V gate-drive design; its datasheet does not provide the original part’s 4.5 V on-resistance guarantee."
+    },
+    {
+      "sheet": "替代关系",
+      "cell": "G17",
+      "value": "条件候选；应用验证待完成；未批准"
+    },
+    {
+      "sheet": "替代关系",
+      "cell": "H17",
+      "value": "https://wisercomponents.com/documents/C534280.pdf; https://wisercomponents.com/documents/C5119012.pdf | Only for low-voltage power stages with peak VDS below the rating after derating. Not for direct 48/54 V bus switching. Verify gate-drive rail, copper/land pattern, dead time, reverse conduction, ringing, SOA and thermal performance."
+    },
+    {
+      "sheet": "替代关系",
+      "cell": "I17",
+      "value": "2026-12-27"
+    },
+    {
+      "sheet": "替代关系",
+      "cell": "F37",
+      "value": "Fenghua 1210B474K500NT matches the published 470 nF, 50 V, ±10%, X7R nominal class of GRM32MR71H474KA01L. It is a documentation-supported engineering candidate, but its body is thicker and the exact DC-bias/impedance response still needs qualification."
+    },
+    {
+      "sheet": "替代关系",
+      "cell": "G37",
+      "value": "条件候选；应用验证待完成；未批准"
+    },
+    {
+      "sheet": "替代关系",
+      "cell": "H37",
+      "value": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32MR71H474KA01-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173724; https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR71H474KA01L; https://www.fhcomp.com/en/product_info/?prod_code=1210B474K500NT; https://www.fhcomp.com/uploads/20260922/110905_General%20Series%20Multi-layer%20Ceramic%20Capacitors-A0006.pdf | Use only after obtaining both exact purchase specifications and validating effective capacitance under DC bias, ripple/self-heating, impedance, aging, land pattern, reflow/board flex and application reliability. No customer approval. A 50 V capacitor is not suitable for direct connection to a 54 V bus."
+    },
+    {
+      "sheet": "替代关系",
+      "cell": "I37",
+      "value": "2026-12-27"
+    },
+    {
+      "sheet": "替代关系",
+      "cell": "F38",
+      "value": "The existing AM10B474K101NT cross-reference remains a preliminary documentation lead. The Murata original specification is verified, but the candidate manufacturer lookup did not provide a usable exact-part specification. No replacement qualification has been established."
+    },
+    {
+      "sheet": "替代关系",
+      "cell": "G38",
+      "value": "初步资料评估；未经确认；未批准"
+    },
+    {
+      "sheet": "替代关系",
+      "cell": "H38",
+      "value": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32MR72A474KA01-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173734; https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR72A474KA01L; https://www.fhcomp.com/en/product_info/?prod_code=AM10B474K101NT | Use only after obtaining both exact purchase specifications and validating effective capacitance under DC bias, ripple/self-heating, impedance, aging, land pattern, reflow/board flex and application reliability. No customer approval. A 50 V capacitor is not suitable for direct connection to a 54 V bus."
+    },
+    {
+      "sheet": "替代关系",
+      "cell": "I38",
+      "value": "2026-12-27"
+    },
+    {
+      "sheet": "替代关系",
+      "cell": "F40",
+      "value": "The existing 1210B226K500NT cross-reference remains a preliminary documentation lead. The Murata original specification is verified, but the candidate manufacturer lookup did not provide a usable exact-part specification. No replacement qualification has been established."
+    },
+    {
+      "sheet": "替代关系",
+      "cell": "G40",
+      "value": "初步资料评估；未经确认；未批准"
+    },
+    {
+      "sheet": "替代关系",
+      "cell": "H40",
+      "value": "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32NC81C226ME15-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173804; https://pim.murata.com/en-us/pim/details/?partNum=GRM32NC81C226ME15L; https://www.fhcomp.com/en/product_info/?prod_code=1210B226K500NT | Use only after obtaining both exact purchase specifications and validating effective capacitance under DC bias, ripple/self-heating, impedance, aging, land pattern, reflow/board flex and application reliability. No customer approval. A 50 V capacitor is not suitable for direct connection to a 54 V bus."
+    },
+    {
+      "sheet": "替代关系",
+      "cell": "I40",
+      "value": "2026-12-27"
+    },
+    {
+      "sheet": "替代关系",
+      "cell": "F49",
+      "value": "This pair remains a preliminary engineering documentation lead for 22 µF, 35 V, X5R auxiliary-rail capacitance. The catalog nominal class matches, but the exact TDK suffix specification and both parts’ DC-bias performance must be confirmed before substitution."
+    },
+    {
+      "sheet": "替代关系",
+      "cell": "G49",
+      "value": "初步资料评估；未经确认；未批准"
+    },
+    {
+      "sheet": "替代关系",
+      "cell": "H49",
+      "value": "https://wisercomponents.com/documents/C342620.pdf; https://wisercomponents.com/documents/C22367834.pdf; https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3216X5R1V226MTJ00E | Restricted to a defined low-voltage auxiliary rail within the verified derated voltage envelope; not a direct 48/54 V bus capacitor. Obtain exact-part delivery specifications and test effective capacitance, ripple, thermal and assembly reliability."
+    },
+    {
+      "sheet": "替代关系",
+      "cell": "I49",
+      "value": "2026-12-27"
+    },
+    {
+      "sheet": "参数",
+      "cell": "E617",
+      "value": "45 mΩ typical; 59 mΩ maximum at VGS = 15 V, ID = 20 A, Tj = 25 °C"
+    }
+  ],
+  "append": {
+    "物料": [
+      [
+        "新增",
+        "亚洲候选",
+        "ROHM",
+        "SCT3040KLGC11",
+        "Power semiconductors",
+        "SiC MOSFETs",
+        "1200 V silicon carbide MOSFET",
+        "1200 V N-channel SiC MOSFET; TO-247N; 40 mΩ typical at VGS = 18 V, ID = 20 A, Tj = 25 °C.",
+        "N-channel silicon-carbide MOSFET with a 1200 V drain-source rating and manufacturer-recommended 0 / +18 V gate drive.",
+        "Power conversion & energy; AI data center power chain",
+        "images/supply-review-20261227/sct3040klgc11.png",
+        "candidate-rohm-sct3040klgc11.html"
+      ],
+      [
+        "新增",
+        "亚洲候选",
+        "ROHM",
+        "SCT3040KRC15",
+        "Power semiconductors",
+        "SiC MOSFETs",
+        "1200 V silicon carbide MOSFET",
+        "1200 V N-channel SiC MOSFET; TO-247-4L; 40 mΩ typical at VGS = 18 V, ID = 20 A, Tj = 25 °C.",
+        "N-channel silicon-carbide MOSFET with a 1200 V drain-source rating and manufacturer-recommended 0 / +18 V gate drive.",
+        "Power conversion & energy; AI data center power chain",
+        "images/supply-review-20261227/sct3040krc15.png",
+        "candidate-rohm-sct3040krc15.html"
+      ]
+    ],
+    "参数": [
+      [
+        "新增",
+        "candidate-rohm-sct3040klgc11.html",
+        "SCT3040KLGC11",
+        "Package",
+        "TO-247N",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040klgc11.html",
+        "SCT3040KLGC11",
+        "Pin assignment",
+        "1 Gate; 2 Drain; 3 Source",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040klgc11.html",
+        "SCT3040KLGC11",
+        "Drain-source voltage",
+        "1200 V",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040klgc11.html",
+        "SCT3040KLGC11",
+        "Drain-source on-resistance",
+        "40 mΩ typical; 52 mΩ maximum at VGS = 18 V, ID = 20 A, Tj = 25 °C",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040klgc11.html",
+        "SCT3040KLGC11",
+        "Continuous drain current",
+        "55 A at Tc = 25 °C; 39 A at Tc = 100 °C, limited by Tj and maximum RthJC",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040klgc11.html",
+        "SCT3040KLGC11",
+        "Maximum junction temperature",
+        "175 °C",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040klgc11.html",
+        "SCT3040KLGC11",
+        "Storage temperature",
+        "−55 to +175 °C",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040klgc11.html",
+        "SCT3040KLGC11",
+        "Recommended gate drive",
+        "0 / +18 V",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040klgc11.html",
+        "SCT3040KLGC11",
+        "Gate-source DC rating",
+        "−4 to +22 V",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040klgc11.html",
+        "SCT3040KLGC11",
+        "Thermal resistance junction-case",
+        "0.44 K/W typical; 0.57 K/W maximum",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040klgc11.html",
+        "SCT3040KLGC11",
+        "Total gate charge",
+        "107 nC typical at VDS = 600 V, ID = 20 A, VGS = 18 V",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040klgc11.html",
+        "SCT3040KLGC11",
+        "Product status",
+        "Active (manufacturer page checked 2026-12-27)",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040krc15.html",
+        "SCT3040KRC15",
+        "Package",
+        "TO-247-4L",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040krc15.html",
+        "SCT3040KRC15",
+        "Pin assignment",
+        "1 Drain; 2 Power source; 3 Driver source; 4 Gate",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040krc15.html",
+        "SCT3040KRC15",
+        "Drain-source voltage",
+        "1200 V",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040krc15.html",
+        "SCT3040KRC15",
+        "Drain-source on-resistance",
+        "40 mΩ typical; 52 mΩ maximum at VGS = 18 V, ID = 20 A, Tj = 25 °C",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040krc15.html",
+        "SCT3040KRC15",
+        "Continuous drain current",
+        "55 A at Tc = 25 °C; 39 A at Tc = 100 °C, limited by Tj and maximum RthJC",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040krc15.html",
+        "SCT3040KRC15",
+        "Maximum junction temperature",
+        "175 °C",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040krc15.html",
+        "SCT3040KRC15",
+        "Storage temperature",
+        "−55 to +175 °C",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040krc15.html",
+        "SCT3040KRC15",
+        "Recommended gate drive",
+        "0 / +18 V",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040krc15.html",
+        "SCT3040KRC15",
+        "Gate-source DC rating",
+        "−4 to +22 V",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040krc15.html",
+        "SCT3040KRC15",
+        "Thermal resistance junction-case",
+        "0.44 K/W typical; 0.57 K/W maximum",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040krc15.html",
+        "SCT3040KRC15",
+        "Total gate charge",
+        "107 nC typical at VDS = 600 V, ID = 20 A, VGS = 18 V",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040krc15.html",
+        "SCT3040KRC15",
+        "Product status",
+        "Active (manufacturer page checked 2026-12-27)",
+        "ROHM manufacturer datasheet; reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-fh-guangdong-fenghua-advanced-tech-1210b474k500nt.html",
+        "1210B474K500NT",
+        "Dielectric",
+        "X7R",
+        "Manufacturer exact-part data; 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-fh-guangdong-fenghua-advanced-tech-1210b474k500nt.html",
+        "1210B474K500NT",
+        "Rated DC voltage",
+        "50 V",
+        "Manufacturer exact-part data; 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-fh-guangdong-fenghua-advanced-tech-1210b474k500nt.html",
+        "1210B474K500NT",
+        "Size",
+        "1210",
+        "Manufacturer exact-part data; 2026-12-27"
+      ],
+      [
+        "新增",
+        "candidate-fh-guangdong-fenghua-advanced-tech-1210b474k500nt.html",
+        "1210B474K500NT",
+        "Dimensions",
+        "3.20 ±0.30 × 2.50 ±0.30 × 1.60 ±0.30 mm",
+        "Manufacturer exact-part data; 2026-12-27"
+      ],
+      [
+        "新增",
+        "original-murata-electronics-grm32mr71h474ka01l.html",
+        "GRM32MR71H474KA01L",
+        "Operating Temperature",
+        "−55 to +125 °C",
+        "Manufacturer exact-part data; 2026-12-27"
+      ],
+      [
+        "新增",
+        "original-murata-electronics-grm32mr71h474ka01l.html",
+        "GRM32MR71H474KA01L",
+        "Dimensions",
+        "3.20 ±0.30 × 2.50 ±0.20 mm; thickness 1.15 ±0.10 mm",
+        "Manufacturer exact-part data; 2026-12-27"
+      ],
+      [
+        "新增",
+        "original-murata-electronics-grm32mr72a474ka01l.html",
+        "GRM32MR72A474KA01L",
+        "Operating Temperature",
+        "−55 to +125 °C",
+        "Manufacturer exact-part data; 2026-12-27"
+      ],
+      [
+        "新增",
+        "original-murata-electronics-grm32mr72a474ka01l.html",
+        "GRM32MR72A474KA01L",
+        "Dimensions",
+        "3.20 ±0.30 × 2.50 ±0.20 mm; thickness 1.15 ±0.10 mm",
+        "Manufacturer exact-part data; 2026-12-27"
+      ],
+      [
+        "新增",
+        "original-murata-electronics-grm32nc81c226me15l.html",
+        "GRM32NC81C226ME15L",
+        "Operating Temperature",
+        "−55 to +105 °C",
+        "Manufacturer exact-part data; 2026-12-27"
+      ],
+      [
+        "新增",
+        "original-murata-electronics-grm32nc81c226me15l.html",
+        "GRM32NC81C226ME15L",
+        "Dimensions",
+        "3.20 ±0.30 × 2.50 ±0.20 mm; thickness 1.35 ±0.15 mm",
+        "Manufacturer exact-part data; 2026-12-27"
+      ],
+      [
+        "新增",
+        "original-infineon-bsc010n04lsi.html",
+        "BSC010N04LSI",
+        "Manufacturer orderable code",
+        "BSC010N04LSIATMA1",
+        "Infineon exact ordering code; reviewed 2026-12-27"
+      ]
+    ],
+    "技术资料": [
+      [
+        "新增",
+        "candidate-rohm-sct3040klgc11.html",
+        "SCT3040KLGC11",
+        "ROHM SCT3040KL datasheet",
+        "documents/supply-review-20261227/sct3040klgc11.pdf",
+        "https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kl-e.pdf"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040klgc11.html",
+        "SCT3040KLGC11",
+        "ROHM exact ordering-number and status page",
+        "https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kl-product",
+        "https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kl-product"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040krc15.html",
+        "SCT3040KRC15",
+        "ROHM SCT3040KR datasheet",
+        "documents/supply-review-20261227/sct3040krc15.pdf",
+        "https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kr-e.pdf"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040krc15.html",
+        "SCT3040KRC15",
+        "ROHM exact ordering-number and status page",
+        "https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kr-product",
+        "https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kr-product"
+      ],
+      [
+        "新增",
+        "candidate-fh-guangdong-fenghua-advanced-tech-1210b474k500nt.html",
+        "1210B474K500NT",
+        "Fenghua exact-part specifications checked 2026-12-27",
+        "https://www.fhcomp.com/en/product_info/?prod_code=1210B474K500NT",
+        "https://www.fhcomp.com/en/product_info/?prod_code=1210B474K500NT"
+      ],
+      [
+        "新增",
+        "candidate-fh-guangdong-fenghua-advanced-tech-1210b474k500nt.html",
+        "1210B474K500NT",
+        "Fenghua general MLCC specification",
+        "documents/supply-review-20261227/1210b474k500nt-reference.pdf",
+        "https://www.fhcomp.com/uploads/20260922/110905_General%20Series%20Multi-layer%20Ceramic%20Capacitors-A0006.pdf"
+      ],
+      [
+        "新增",
+        "original-murata-electronics-grm32mr71h474ka01l.html",
+        "GRM32MR71H474KA01L",
+        "Murata exact-part reference sheet, July 2026, p.2",
+        "documents/supply-review-20261227/grm32mr71h474ka01l-reference.pdf",
+        "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32MR71H474KA01-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173724"
+      ],
+      [
+        "新增",
+        "original-murata-electronics-grm32mr71h474ka01l.html",
+        "GRM32MR71H474KA01L",
+        "Murata exact ordering-number product page",
+        "https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR71H474KA01L",
+        "https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR71H474KA01L"
+      ],
+      [
+        "新增",
+        "original-murata-electronics-grm32mr72a474ka01l.html",
+        "GRM32MR72A474KA01L",
+        "Murata exact-part reference sheet, July 2026, p.2",
+        "documents/supply-review-20261227/grm32mr72a474ka01l-reference.pdf",
+        "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32MR72A474KA01-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173734"
+      ],
+      [
+        "新增",
+        "original-murata-electronics-grm32mr72a474ka01l.html",
+        "GRM32MR72A474KA01L",
+        "Murata exact ordering-number product page",
+        "https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR72A474KA01L",
+        "https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR72A474KA01L"
+      ],
+      [
+        "新增",
+        "original-murata-electronics-grm32nc81c226me15l.html",
+        "GRM32NC81C226ME15L",
+        "Murata exact-part reference sheet, July 2026, p.2",
+        "documents/supply-review-20261227/grm32nc81c226me15l-reference.pdf",
+        "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32NC81C226ME15-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173804"
+      ],
+      [
+        "新增",
+        "original-murata-electronics-grm32nc81c226me15l.html",
+        "GRM32NC81C226ME15L",
+        "Murata exact ordering-number product page",
+        "https://pim.murata.com/en-us/pim/details/?partNum=GRM32NC81C226ME15L",
+        "https://pim.murata.com/en-us/pim/details/?partNum=GRM32NC81C226ME15L"
+      ],
+      [
+        "新增",
+        "original-infineon-imw120r045m1xksa1.html",
+        "IMW120R045M1XKSA1",
+        "Infineon IMW120R045M1 Rev 2.6, 2020-12-11, pp.1,3,5–7,14",
+        "https://www.infineon.com/assets/row/public/documents/24/49/infineon-imw120r045m1-datasheet-en.pdf",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "original-infineon-imw120r045m1xksa1.html",
+        "IMW120R045M1XKSA1",
+        "ROHM SCT3040KL Rev.006, 2022-11-13, pp.1–4,13",
+        "https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kl-e.pdf",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "original-infineon-imw120r045m1xksa1.html",
+        "IMW120R045M1XKSA1",
+        "ROHM full ordering number SCT3040KLGC11 and Active status",
+        "https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kl-product",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040klgc11.html",
+        "SCT3040KLGC11",
+        "Infineon IMW120R045M1 Rev 2.6, 2020-12-11, pp.1,3,5–7,14",
+        "https://www.infineon.com/assets/row/public/documents/24/49/infineon-imw120r045m1-datasheet-en.pdf",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040klgc11.html",
+        "SCT3040KLGC11",
+        "ROHM SCT3040KL Rev.006, 2022-11-13, pp.1–4,13",
+        "https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kl-e.pdf",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "original-wolfspeed-c3m0030090k.html",
+        "C3M0030090K",
+        "Wolfspeed C3M0030090K Rev.07, September 2024, pp.1–2,9",
+        "https://assets.wolfspeed.com/uploads/2024/01/Wolfspeed_C3M0030090K_data_sheet.pdf",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "original-wolfspeed-c3m0030090k.html",
+        "C3M0030090K",
+        "ROHM SCT3040KR Rev.003, 2022-11-09, pp.1–4,13",
+        "https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kr-e.pdf",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "original-wolfspeed-c3m0030090k.html",
+        "C3M0030090K",
+        "ROHM exact ordering number SCT3040KRC15 and Active status",
+        "https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kr-product",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040krc15.html",
+        "SCT3040KRC15",
+        "Wolfspeed C3M0030090K Rev.07, September 2024, pp.1–2,9",
+        "https://assets.wolfspeed.com/uploads/2024/01/Wolfspeed_C3M0030090K_data_sheet.pdf",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "candidate-rohm-sct3040krc15.html",
+        "SCT3040KRC15",
+        "ROHM SCT3040KR Rev.003, 2022-11-09, pp.1–4,13",
+        "https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kr-e.pdf",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "original-infineon-bsc010n04lsi.html",
+        "BSC010N04LSI",
+        "Infineon BSC010N04LSI Rev.2.4, pp.1,3–5,10",
+        "https://wisercomponents.com/documents/C534280.pdf",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "original-infineon-bsc010n04lsi.html",
+        "BSC010N04LSI",
+        "NCE NCEP40T15AGU V3.0, pp.1–2,5",
+        "https://wisercomponents.com/documents/C5119012.pdf",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "candidate-nce-power-ncep40t15agu.html",
+        "NCEP40T15AGU",
+        "Infineon BSC010N04LSI Rev.2.4, pp.1,3–5,10",
+        "https://wisercomponents.com/documents/C534280.pdf",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "candidate-nce-power-ncep40t15agu.html",
+        "NCEP40T15AGU",
+        "NCE NCEP40T15AGU V3.0, pp.1–2,5",
+        "https://wisercomponents.com/documents/C5119012.pdf",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "original-murata-electronics-grm32mr71h474ka01l.html",
+        "GRM32MR71H474KA01L",
+        "Murata exact-part reference sheet, July 2026, p.2",
+        "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32MR71H474KA01-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173724",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "original-murata-electronics-grm32mr71h474ka01l.html",
+        "GRM32MR71H474KA01L",
+        "Fenghua exact-part lookup",
+        "https://www.fhcomp.com/en/product_info/?prod_code=1210B474K500NT",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "original-murata-electronics-grm32mr71h474ka01l.html",
+        "GRM32MR71H474KA01L",
+        "Fenghua general MLCC specification",
+        "https://www.fhcomp.com/uploads/20260922/110905_General%20Series%20Multi-layer%20Ceramic%20Capacitors-A0006.pdf",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "candidate-fh-guangdong-fenghua-advanced-tech-1210b474k500nt.html",
+        "1210B474K500NT",
+        "Murata exact-part reference sheet, July 2026, p.2",
+        "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32MR71H474KA01-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173724",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "candidate-fh-guangdong-fenghua-advanced-tech-1210b474k500nt.html",
+        "1210B474K500NT",
+        "Murata exact ordering-number product page",
+        "https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR71H474KA01L",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "candidate-fh-guangdong-fenghua-advanced-tech-1210b474k500nt.html",
+        "1210B474K500NT",
+        "Fenghua general MLCC specification",
+        "https://www.fhcomp.com/uploads/20260922/110905_General%20Series%20Multi-layer%20Ceramic%20Capacitors-A0006.pdf",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "original-murata-electronics-grm32mr72a474ka01l.html",
+        "GRM32MR72A474KA01L",
+        "Murata exact-part reference sheet, July 2026, p.2",
+        "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32MR72A474KA01-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173734",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "original-murata-electronics-grm32mr72a474ka01l.html",
+        "GRM32MR72A474KA01L",
+        "Fenghua exact-part lookup",
+        "https://www.fhcomp.com/en/product_info/?prod_code=AM10B474K101NT",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "candidate-fh-guangdong-fenghua-advanced-tech-am10b474k101nt.html",
+        "AM10B474K101NT",
+        "Murata exact-part reference sheet, July 2026, p.2",
+        "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32MR72A474KA01-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173734",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "candidate-fh-guangdong-fenghua-advanced-tech-am10b474k101nt.html",
+        "AM10B474K101NT",
+        "Murata exact ordering-number product page",
+        "https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR72A474KA01L",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "original-murata-electronics-grm32nc81c226me15l.html",
+        "GRM32NC81C226ME15L",
+        "Murata exact-part reference sheet, July 2026, p.2",
+        "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32NC81C226ME15-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173804",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "original-murata-electronics-grm32nc81c226me15l.html",
+        "GRM32NC81C226ME15L",
+        "Fenghua exact-part lookup",
+        "https://www.fhcomp.com/en/product_info/?prod_code=1210B226K500NT",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "candidate-fh-guangdong-fenghua-advanced-tech-1210b226k500nt.html",
+        "1210B226K500NT",
+        "Murata exact-part reference sheet, July 2026, p.2",
+        "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32NC81C226ME15-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173804",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "candidate-fh-guangdong-fenghua-advanced-tech-1210b226k500nt.html",
+        "1210B226K500NT",
+        "Murata exact ordering-number product page",
+        "https://pim.murata.com/en-us/pim/details/?partNum=GRM32NC81C226ME15L",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "original-tdk-c3216x5r1v226mtj00e.html",
+        "C3216X5R1V226MTJ00E",
+        "TDK general C-series MLCC catalog, October 2018",
+        "https://wisercomponents.com/documents/C342620.pdf",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "original-tdk-c3216x5r1v226mtj00e.html",
+        "C3216X5R1V226MTJ00E",
+        "Chinocera HC202002 general MLCC specification, ordering legend / dimensions",
+        "https://wisercomponents.com/documents/C22367834.pdf",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "original-tdk-c3216x5r1v226mtj00e.html",
+        "C3216X5R1V226MTJ00E",
+        "TDK exact-part lookup attempted 2026-12-27; HTTP403",
+        "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3216X5R1V226MTJ00E",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "candidate-chinocera-hgc1206r5226m350nspj.html",
+        "HGC1206R5226M350NSPJ",
+        "TDK general C-series MLCC catalog, October 2018",
+        "https://wisercomponents.com/documents/C342620.pdf",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "candidate-chinocera-hgc1206r5226m350nspj.html",
+        "HGC1206R5226M350NSPJ",
+        "Chinocera HC202002 general MLCC specification, ordering legend / dimensions",
+        "https://wisercomponents.com/documents/C22367834.pdf",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "candidate-chinocera-hgc1206r5226m350nspj.html",
+        "HGC1206R5226M350NSPJ",
+        "TDK exact-part lookup attempted 2026-12-27; HTTP403",
+        "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3216X5R1V226MTJ00E",
+        "2026-12-27 engineering comparison source"
+      ],
+      [
+        "新增",
+        "original-wolfspeed-c3m0030090k.html",
+        "C3M0030090K",
+        "Wolfspeed lifecycle / exact-ordering-code source",
+        "https://www.wolfspeed.com/products/power/sic-mosfets/900v-silicon-carbide-mosfets/c3m0030090k/",
+        "Manufacturer evidence reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "original-infineon-imw120r045m1xksa1.html",
+        "IMW120R045M1XKSA1",
+        "Infineon lifecycle / exact-ordering-code source",
+        "https://www.infineon.com/part/IMW120R045M1",
+        "Manufacturer evidence reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "original-murata-electronics-grm32mr72a474ka01l.html",
+        "GRM32MR72A474KA01L",
+        "Murata lifecycle / exact-ordering-code source",
+        "https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR72A474KA01L",
+        "Manufacturer evidence reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "original-murata-electronics-grm32mr71h474ka01l.html",
+        "GRM32MR71H474KA01L",
+        "Murata lifecycle / exact-ordering-code source",
+        "https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR71H474KA01L",
+        "Manufacturer evidence reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "original-murata-electronics-grm32nc81c226me15l.html",
+        "GRM32NC81C226ME15L",
+        "Murata lifecycle / exact-ordering-code source",
+        "https://pim.murata.com/en-us/pim/details/?partNum=GRM32NC81C226ME15L",
+        "Manufacturer evidence reviewed 2026-12-27"
+      ],
+      [
+        "新增",
+        "original-infineon-bsc010n04lsi.html",
+        "BSC010N04LSI",
+        "Infineon lifecycle / exact-ordering-code source",
+        "https://www.infineon.com/part/BSC010N04LSI",
+        "Manufacturer evidence reviewed 2026-12-27"
+      ]
+    ],
+    "替代关系": [
+      [
+        "新增",
+        "Infineon",
+        "IMW120R045M1XKSA1",
+        "ROHM",
+        "SCT3040KLGC11",
+        "ROHM SCT3040KLGC11 is an engineering candidate for redesign or requalification of legacy 1200 V IMW120R045M1 applications. Both use three-lead packages with Gate/Drain/Source on pins 1/2/3. Gate-drive voltage, switching behavior and mechanical tolerances require review; this is not a drop-in approval.",
+        "条件候选；应用验证待完成；未批准",
+        "https://www.infineon.com/assets/row/public/documents/24/49/infineon-imw120r045m1-datasheet-en.pdf; https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kl-e.pdf; https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kl-product | Evaluate only in a defined industrial converter with compatible voltage/current duty, cooling and gate-driver redesign where needed. Complete double-pulse switching tests, thermal validation, fault protection, EMI and mechanical fit checks. No customer approval or guaranteed interchangeability is claimed.",
+        "2026-12-27",
+        "original-infineon-imw120r045m1xksa1.html",
+        "candidate-rohm-sct3040klgc11.html"
+      ],
+      [
+        "新增",
+        "Wolfspeed",
+        "C3M0030090K",
+        "ROHM",
+        "SCT3040KRC15",
+        "ROHM SCT3040KRC15 is a 1200 V four-lead SiC engineering candidate to evaluate for legacy C3M0030090K designs. Its higher voltage rating comes with different resistance, current and gate-drive requirements. It is a redesign/requalification option, not a performance-equivalent replacement.",
+        "条件候选；应用验证待完成；未批准",
+        "https://assets.wolfspeed.com/uploads/2024/01/Wolfspeed_C3M0030090K_data_sheet.pdf; https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kr-e.pdf; https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kr-product | Consider only where the lower current capability and higher resistance fit the actual duty cycle. Redesign or requalify gate bias, Kelvin routing, thermal system, fault protection, switching loss, EMI and mechanical fit. No drop-in or customer-approved claim.",
+        "2026-12-27",
+        "original-wolfspeed-c3m0030090k.html",
+        "candidate-rohm-sct3040krc15.html"
+      ]
+    ]
+  },
+  "sheets": [
+    {
+      "name": "优先物料20261227",
+      "tableName": "Priority20261227",
+      "headers": [
+        "完整订货号",
+        "筛选结果",
+        "证据性质",
+        "供应判断及反证",
+        "亚洲候选",
+        "工程结论",
+        "来源链接",
+        "核查日",
+        "限制"
+      ],
+      "rows": [
+        [
+          "C3M0030090K",
+          "优先",
+          "原厂生命周期确认",
+          "原厂本期明确Obsolete，推荐C3M0032120K/C4MS036120K；聚合element14为0、Richardson需询价，独立商报有货。可证实生命周期迁移风险，非全球断供。",
+          "SCT3040KRC15",
+          "ROHM SCT3040KRC15 is a 1200 V four-lead SiC engineering candidate to evaluate for legacy C3M0030090K designs. Its higher voltage rating comes with different resistance, current and gate-drive requirements. It is a redesign/requalification option, not a performance-equivalent replacement.",
+          "https://www.wolfspeed.com/products/power/sic-mosfets/900v-silicon-carbide-mosfets/c3m0030090k/; https://www.findchips.com/search/C3M0030090K; https://octopart.com/search?q=C3M0030090K",
+          "2026-12-27",
+          "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+        ],
+        [
+          "IMW120R045M1XKSA1",
+          "优先",
+          "原厂生命周期确认",
+          "原厂精确OPN discontinued，推荐IMW120R040M1H；聚合多个渠道仍有存量，迁移价值来自停产而非当前无货。",
+          "SCT3040KLGC11",
+          "ROHM SCT3040KLGC11 is an engineering candidate for redesign or requalification of legacy 1200 V IMW120R045M1 applications. Both use three-lead packages with Gate/Drain/Source on pins 1/2/3. Gate-drive voltage, switching behavior and mechanical tolerances require review; this is not a drop-in approval.",
+          "https://www.infineon.com/part/IMW120R045M1; https://www.findchips.com/search/IMW120R045M1XKSA1; https://octopart.com/search?q=IMW120R045M1XKSA1",
+          "2026-12-27",
+          "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+        ],
+        [
+          "GRM32MR72A474KA01L",
+          "优先",
+          "原厂生命周期确认",
+          "Murata公开PIM API精确partNumWithPackageCode包含GRM32MR72A474KA01L，productionStatus=plannedDiscontinue（To Be Discontinued）、productionEndDate=20270930。官方列示替代系列GRM188D72A105KE01#；该#为包装占位符，不当完整订货号。计划生产结束不是最后下单/最后交付日期。原有供货反证保留：Octopart TTI/Avnet/Arrow/TTI Europe均0；Aztech13759、Findchips Bristol2515需追溯性验证。可推断选定主流渠道偏紧，非全球短缺。",
+          "AM10B474K101NT",
+          "The existing AM10B474K101NT cross-reference remains a preliminary documentation lead. The Murata original specification is verified, but the candidate manufacturer lookup did not provide a usable exact-part specification. No replacement qualification has been established.",
+          "https://pimapi.murata.com/public/api/pim/v1/products/search; https://www.findchips.com/search/GRM32MR72A474KA01L; https://octopart.com/search?q=GRM32MR72A474KA01L",
+          "2026-12-27",
+          "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+        ],
+        [
+          "GRM32MR71H474KA01L",
+          "优先",
+          "原厂生命周期确认",
+          "Murata公开PIM API精确partNumWithPackageCode包含GRM32MR71H474KA01L，productionStatus=plannedDiscontinue（To Be Discontinued）、productionEndDate=20270930。官方列示替代系列GRM188D71H105KE01#；该#为包装占位符，不当完整订货号。计划生产结束不是最后下单/最后交付日期。原有供货反证保留：Octopart TTI/Avnet/Arrow均0，Findchips TME20，Bristol2925。有限授权渠道偏紧；非全部渠道零库存。",
+          "1210B474K500NT",
+          "Fenghua 1210B474K500NT matches the published 470 nF, 50 V, ±10%, X7R nominal class of GRM32MR71H474KA01L. It is a documentation-supported engineering candidate, but its body is thicker and the exact DC-bias/impedance response still needs qualification.",
+          "https://pimapi.murata.com/public/api/pim/v1/products/search; https://www.findchips.com/search/GRM32MR71H474KA01L; https://octopart.com/search?q=GRM32MR71H474KA01L",
+          "2026-12-27",
+          "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+        ],
+        [
+          "GRM32NC81C226ME15L",
+          "优先",
+          "原厂生命周期确认",
+          "Murata公开PIM API精确partNumWithPackageCode包含GRM32NC81C226ME15L，productionStatus=plannedDiscontinue（To Be Discontinued）、productionEndDate=20270930。官方列示替代系列GRM31CC71C226ME11#；该#为包装占位符，不当完整订货号。计划生产结束不是最后下单/最后交付日期。原有供货反证保留：Octopart Avnet/Arrow0，独立商Axis/Win Source报有货；Findchips没有精确结果，类似GRM32EC81E226ME15L不得混用。证据较弱，仅供货观察。",
+          "1210B226K500NT",
+          "The existing 1210B226K500NT cross-reference remains a preliminary documentation lead. The Murata original specification is verified, but the candidate manufacturer lookup did not provide a usable exact-part specification. No replacement qualification has been established.",
+          "https://pimapi.murata.com/public/api/pim/v1/products/search; https://www.findchips.com/search/GRM32NC81C226ME15L; https://octopart.com/search?q=GRM32NC81C226ME15L",
+          "2026-12-27",
+          "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+        ],
+        [
+          "BSC010N04LSIATMA1",
+          "优先",
+          "渠道聚合推断",
+          "原厂Active and preferred；完整OPN BSC010N04LSIATMA1。Octopart列Avnet/Newark各37，可能同源不能相加；element14/Future/Arrow为0，Findchips交叉element14为0。可推断列示渠道供应偏紧。",
+          "NCEP40T15AGU",
+          "Both parts are 40 V N-channel MOSFETs with pins 1–3 Source, 4 Gate and 5–8 Drain. NCEP40T15AGU remains an engineering candidate for a suitable 10 V gate-drive design; its datasheet does not provide the original part’s 4.5 V on-resistance guarantee.",
+          "https://www.infineon.com/part/BSC010N04LSI; https://www.findchips.com/search/BSC010N04LSI; https://octopart.com/search?q=BSC010N04LSI; https://octopart.com/search?q=BSC010N04LSIATMA1; https://www.findchips.com/search/BSC010N04LSIATMA1",
+          "2026-12-27",
+          "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+        ],
+        [
+          "C3216X5R1V226MTJ00E",
+          "优先",
+          "渠道聚合推断",
+          "Octopart TTI Asia为Contact，其他主要为独立商；Findchips亦为独立商。不是已证实缺货，只是授权渠道可见性偏低；Maritex -U1后缀不能视为完全同包装。",
+          "HGC1206R5226M350NSPJ",
+          "This pair remains a preliminary engineering documentation lead for 22 µF, 35 V, X5R auxiliary-rail capacitance. The catalog nominal class matches, but the exact TDK suffix specification and both parts’ DC-bias performance must be confirmed before substitution.",
+          "https://www.findchips.com/search/C3216X5R1V226MTJ00E; https://octopart.com/search?q=C3216X5R1V226MTJ00E",
+          "2026-12-27",
+          "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+        ],
+        [
+          "C3D10065A",
+          "未列优先",
+          "有货反证／未列优先",
+          "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+          "",
+          "",
+          "https://www.wolfspeed.com/products/power/sic-schottky-diodes/650v-silicon-carbide-schottky-diodes/c3d10065a/; https://www.findchips.com/search/C3D10065A; https://octopart.com/search?q=C3D10065A",
+          "2026-12-27",
+          "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+        ],
+        [
+          "GRM32CR72A105KA35L",
+          "未列优先",
+          "有货反证／未列优先",
+          "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+          "",
+          "",
+          "https://www.findchips.com/search/GRM32CR72A105KA35L; https://octopart.com/search?q=GRM32CR72A105KA35L",
+          "2026-12-27",
+          "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+        ],
+        [
+          "GRM32NC81C226KE15L",
+          "未列优先",
+          "有货反证／未列优先",
+          "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+          "",
+          "",
+          "https://www.findchips.com/search/GRM32NC81C226KE15L; https://octopart.com/search?q=GRM32NC81C226KE15L",
+          "2026-12-27",
+          "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+        ],
+        [
+          "GRM55ER72A475KA01L",
+          "未列优先",
+          "有货反证／未列优先",
+          "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+          "",
+          "",
+          "https://www.findchips.com/search/GRM55ER72A475KA01L; https://octopart.com/search?q=GRM55ER72A475KA01L",
+          "2026-12-27",
+          "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+        ],
+        [
+          "LM2596S-5.0/NOPB",
+          "未列优先",
+          "有货反证／未列优先",
+          "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+          "",
+          "",
+          "https://www.findchips.com/search/LM2596S-5.0%2FNOPB; https://octopart.com/search?q=LM2596S-5.0%2FNOPB",
+          "2026-12-27",
+          "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+        ],
+        [
+          "LM2596S-ADJ/NOPB",
+          "未列优先",
+          "有货反证／未列优先",
+          "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+          "",
+          "",
+          "https://www.ti.com/product/LM2596/part-details/LM2596S-ADJ/NOPB; https://www.findchips.com/search/LM2596S-ADJ%2FNOPB; https://octopart.com/search?q=LM2596S-ADJ%2FNOPB",
+          "2026-12-27",
+          "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+        ],
+        [
+          "MAX485ESA+T",
+          "未列优先",
+          "有货反证／未列优先",
+          "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+          "",
+          "",
+          "https://www.findchips.com/search/MAX485ESA%2BT; https://octopart.com/search?q=MAX485ESA%2BT",
+          "2026-12-27",
+          "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+        ],
+        [
+          "OPA335AIDBVR",
+          "未列优先",
+          "有货反证／未列优先",
+          "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+          "",
+          "",
+          "https://www.ti.com/product/OPA335/part-details/OPA335AIDBVR; https://www.findchips.com/search/OPA335AIDBVR; https://octopart.com/search?q=OPA335AIDBVR",
+          "2026-12-27",
+          "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+        ],
+        [
+          "STM32F103C8T6",
+          "未列优先",
+          "有货反证／未列优先",
+          "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+          "",
+          "",
+          "https://www.st.com/en/microcontrollers-microprocessors/stm32f103c8.html; https://www.findchips.com/search/STM32F103C8T6; https://octopart.com/search?q=STM32F103C8T6",
+          "2026-12-27",
+          "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+        ],
+        [
+          "STM32F103RBT6",
+          "未列优先",
+          "有货反证／未列优先",
+          "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+          "",
+          "",
+          "https://www.findchips.com/search/STM32F103RBT6; https://octopart.com/search?q=STM32F103RBT6",
+          "2026-12-27",
+          "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+        ],
+        [
+          "STM32F407VGT6",
+          "未列优先",
+          "有货反证／未列优先",
+          "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+          "",
+          "",
+          "https://www.st.com/en/microcontrollers-microprocessors/stm32f407vg.html; https://www.findchips.com/search/STM32F407VGT6; https://octopart.com/search?q=STM32F407VGT6",
+          "2026-12-27",
+          "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+        ],
+        [
+          "TAJB226K016RNJ",
+          "未列优先",
+          "有货反证／未列优先",
+          "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+          "",
+          "",
+          "https://www.findchips.com/search/TAJB226K016RNJ; https://octopart.com/search?q=TAJB226K016RNJ",
+          "2026-12-27",
+          "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+        ],
+        [
+          "TAJD476K025RNJ",
+          "未列优先",
+          "有货反证／未列优先",
+          "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+          "",
+          "",
+          "https://www.findchips.com/search/TAJD476K025RNJ; https://octopart.com/search?q=TAJD476K025RNJ",
+          "2026-12-27",
+          "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+        ],
+        [
+          "SMBJ24A-13-F",
+          "未列优先",
+          "有货反证／未列优先",
+          "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+          "",
+          "",
+          "https://www.findchips.com/search/SMBJ24A-13-F; https://octopart.com/search?q=SMBJ24A-13-F",
+          "2026-12-27",
+          "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+        ],
+        [
+          "SMCJ33A-13-F",
+          "未列优先",
+          "有货反证／未列优先",
+          "多个主流渠道聚合报有可观库存，反对将本料列为当前最紧缺。库存非订单承诺，不能以单渠道0覆盖其它有货信号。",
+          "",
+          "",
+          "https://www.findchips.com/search/SMCJ33A-13-F; https://octopart.com/search?q=SMCJ33A-13-F",
+          "2026-12-27",
+          "Aggregator-reported snapshot only; not a live supplier-confirmed quote, stock guarantee or global ranking. Do not sum distributors because inventories may be shared. Price/currency/quantity tiers were not normalized. Public text must omit internal stock, prices and third-party lead times."
+        ]
+      ],
+      "widths": [
+        30,
+        14,
+        35,
+        70,
+        32,
+        80,
+        70,
+        16,
+        70
+      ],
+      "height": 140
+    },
+    {
+      "name": "替代核对20261227",
+      "tableName": "Engineering20261227",
+      "headers": [
+        "原厂料号",
+        "候选料号",
+        "核对项目",
+        "原厂规格",
+        "候选规格",
+        "应用差异",
+        "原始资料",
+        "批准状态"
+      ],
+      "rows": [
+        [
+          "IMW120R045M1XKSA1",
+          "SCT3040KLGC11",
+          "Voltage class",
+          "1200 V",
+          "1200 V",
+          "Same nominal blocking-voltage class; retain application-specific transient and derating margins.",
+          "https://www.infineon.com/assets/row/public/documents/24/49/infineon-imw120r045m1-datasheet-en.pdf; https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kl-e.pdf; https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kl-product",
+          "未批准；需应用验证"
+        ],
+        [
+          "IMW120R045M1XKSA1",
+          "SCT3040KLGC11",
+          "Package and pins",
+          "PG-TO247-3; 1 G, 2 D, 3 S",
+          "TO-247N; 1 G, 2 D, 3 S",
+          "Pin functions match; package names alone do not establish mechanical interchangeability.",
+          "https://www.infineon.com/assets/row/public/documents/24/49/infineon-imw120r045m1-datasheet-en.pdf; https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kl-e.pdf; https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kl-product",
+          "未批准；需应用验证"
+        ],
+        [
+          "IMW120R045M1XKSA1",
+          "SCT3040KLGC11",
+          "Body / lead pitch",
+          "Width 15.70–16.13 mm; body length 20.80–21.10 mm; thickness 4.83–5.21 mm; pitch 5.44 mm BSC",
+          "Width 16.0 ±0.3 mm; body length 21.0 ±0.3 mm; thickness 5.0 ±0.2 mm; pitch 5.45 mm",
+          "Check PCB holes, heatsink clearance, insulating pad, lead forming and mounting-hole alignment. ROHM body tolerance extends beyond the original range.",
+          "https://www.infineon.com/assets/row/public/documents/24/49/infineon-imw120r045m1-datasheet-en.pdf; https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kl-e.pdf; https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kl-product",
+          "未批准；需应用验证"
+        ],
+        [
+          "IMW120R045M1XKSA1",
+          "SCT3040KLGC11",
+          "On-resistance at 25 °C",
+          "45 mΩ typ / 59 mΩ max at VGS = 15 V, ID = 20 A",
+          "40 mΩ typ / 52 mΩ max at VGS = 18 V, ID = 20 A",
+          "Different gate voltages: the lower listed value is not evidence of lower loss on the existing 15 V driver.",
+          "https://www.infineon.com/assets/row/public/documents/24/49/infineon-imw120r045m1-datasheet-en.pdf; https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kl-e.pdf; https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kl-product",
+          "未批准；需应用验证"
+        ],
+        [
+          "IMW120R045M1XKSA1",
+          "SCT3040KLGC11",
+          "Continuous current",
+          "52 A at Tc = 25 °C; 36 A at Tc = 100 °C",
+          "55 A at Tc = 25 °C; 39 A at Tc = 100 °C",
+          "Datasheet limits with junction/thermal conditions, not guaranteed system operating current.",
+          "https://www.infineon.com/assets/row/public/documents/24/49/infineon-imw120r045m1-datasheet-en.pdf; https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kl-e.pdf; https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kl-product",
+          "未批准；需应用验证"
+        ],
+        [
+          "IMW120R045M1XKSA1",
+          "SCT3040KLGC11",
+          "Temperature",
+          "Tj −55 to +175 °C; storage −55 to +150 °C",
+          "Tj max 175 °C; storage −55 to +175 °C",
+          "Both have a 175 °C junction ceiling; do not confuse storage and operating ranges.",
+          "https://www.infineon.com/assets/row/public/documents/24/49/infineon-imw120r045m1-datasheet-en.pdf; https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kl-e.pdf; https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kl-product",
+          "未批准；需应用验证"
+        ],
+        [
+          "IMW120R045M1XKSA1",
+          "SCT3040KLGC11",
+          "Recommended gate drive",
+          "0 / +15 V",
+          "0 / +18 V; datasheet cautions against on-state VGS below 13 V",
+          "Review driver supply, UVLO, turn-on undervoltage, gate ringing and bias transients.",
+          "https://www.infineon.com/assets/row/public/documents/24/49/infineon-imw120r045m1-datasheet-en.pdf; https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kl-e.pdf; https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kl-product",
+          "未批准；需应用验证"
+        ],
+        [
+          "IMW120R045M1XKSA1",
+          "SCT3040KLGC11",
+          "Gate charge",
+          "52 nC typ at VDD = 800 V, ID = 20 A, VGS = 0/15 V",
+          "107 nC typ at VDS = 600 V, ID = 20 A, VGS = 18 V",
+          "Conditions differ. Recalculate driver power and measure switching loss rather than assuming timing equivalence.",
+          "https://www.infineon.com/assets/row/public/documents/24/49/infineon-imw120r045m1-datasheet-en.pdf; https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kl-e.pdf; https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kl-product",
+          "未批准；需应用验证"
+        ],
+        [
+          "IMW120R045M1XKSA1",
+          "SCT3040KLGC11",
+          "Short-circuit evidence",
+          "3 µs at VDD = 800 V, VGS,on = 15 V, Tj,start = 25 °C and VDS,peak < 1200 V",
+          "No corresponding guaranteed short-circuit withstand value found in reviewed datasheet",
+          "Do not transfer the original 3 µs protection budget. Validate fault detection and turn-off against manufacturer guidance.",
+          "https://www.infineon.com/assets/row/public/documents/24/49/infineon-imw120r045m1-datasheet-en.pdf; https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kl-e.pdf; https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kl-product",
+          "未批准；需应用验证"
+        ],
+        [
+          "IMW120R045M1XKSA1",
+          "SCT3040KLGC11",
+          "Qualification",
+          "Industrial qualification according to relevant JEDEC 47/20/22 tests",
+          "Pb-free / RoHS stated; no equivalent exact-part JEDEC/AEC qualification claim established by this review",
+          "RoHS is not a safety, automotive or system qualification.",
+          "https://www.infineon.com/assets/row/public/documents/24/49/infineon-imw120r045m1-datasheet-en.pdf; https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kl-e.pdf; https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kl-product",
+          "未批准；需应用验证"
+        ],
+        [
+          "C3M0030090K",
+          "SCT3040KRC15",
+          "Voltage class",
+          "900 V",
+          "1200 V",
+          "Higher nominal blocking voltage does not establish equivalent loss or system performance.",
+          "https://assets.wolfspeed.com/uploads/2024/01/Wolfspeed_C3M0030090K_data_sheet.pdf; https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kr-e.pdf; https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kr-product",
+          "未批准；需应用验证"
+        ],
+        [
+          "C3M0030090K",
+          "SCT3040KRC15",
+          "Pin functions",
+          "1 Drain/tab; 2 Power source; 3 Driver source; 4 Gate",
+          "1 Drain; 2 Power source; 3 Driver source; 4 Gate",
+          "Function sequence matches. Keep power-source and Kelvin/driver-source paths distinct.",
+          "https://assets.wolfspeed.com/uploads/2024/01/Wolfspeed_C3M0030090K_data_sheet.pdf; https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kr-e.pdf; https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kr-product",
+          "未批准；需应用验证"
+        ],
+        [
+          "C3M0030090K",
+          "SCT3040KRC15",
+          "Package dimensions",
+          "TO-247-4L; width 15.75–16.13 mm; body length 23.30–23.63 mm; thickness 4.83–5.21 mm",
+          "TO-247-4L; width 16.00 ±0.20 mm; body length 23.45 ±0.20 mm; thickness 5.00 ±0.20 mm",
+          "Similar envelope, different tolerance limits. Check lead spacing, pad/hole locations, creepage, insulator and heatsink stack.",
+          "https://assets.wolfspeed.com/uploads/2024/01/Wolfspeed_C3M0030090K_data_sheet.pdf; https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kr-e.pdf; https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kr-product",
+          "未批准；需应用验证"
+        ],
+        [
+          "C3M0030090K",
+          "SCT3040KRC15",
+          "On-resistance",
+          "30 mΩ typ / 39 mΩ max at VGS = 15 V, ID = 35 A, Tc = 25 °C",
+          "40 mΩ typ / 52 mΩ max at VGS = 18 V, ID = 20 A, Tj = 25 °C",
+          "Higher listed resistance under a different test condition; conduction-loss and thermal margins require recalculation.",
+          "https://assets.wolfspeed.com/uploads/2024/01/Wolfspeed_C3M0030090K_data_sheet.pdf; https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kr-e.pdf; https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kr-product",
+          "未批准；需应用验证"
+        ],
+        [
+          "C3M0030090K",
+          "SCT3040KRC15",
+          "Continuous drain current",
+          "73 A at Tc = 25 °C; 48 A at Tc = 100 °C, VGS = 15 V, Tj ≤150 °C",
+          "55 A at Tc = 25 °C; 39 A at Tc = 100 °C, limited by Tj and maximum RthJC",
+          "Candidate current rating is lower. Do not substitute at the original maximum load.",
+          "https://assets.wolfspeed.com/uploads/2024/01/Wolfspeed_C3M0030090K_data_sheet.pdf; https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kr-e.pdf; https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kr-product",
+          "未批准；需应用验证"
+        ],
+        [
+          "C3M0030090K",
+          "SCT3040KRC15",
+          "Junction temperature",
+          "−40 to +150 °C",
+          "175 °C maximum",
+          "A higher junction ceiling does not compensate automatically for higher conduction loss or different reliability conditions.",
+          "https://assets.wolfspeed.com/uploads/2024/01/Wolfspeed_C3M0030090K_data_sheet.pdf; https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kr-e.pdf; https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kr-product",
+          "未批准；需应用验证"
+        ],
+        [
+          "C3M0030090K",
+          "SCT3040KRC15",
+          "Gate drive",
+          "Operational −4/+15 V; recommended turn-on +15 V ±5%",
+          "Recommended 0/+18 V; DC gate rating −4 to +22 V",
+          "Existing −4 V turn-off lies at the candidate negative limit and leaves no undershoot margin. Revisit bias and clamping.",
+          "https://assets.wolfspeed.com/uploads/2024/01/Wolfspeed_C3M0030090K_data_sheet.pdf; https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kr-e.pdf; https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kr-product",
+          "未批准；需应用验证"
+        ],
+        [
+          "C3M0030090K",
+          "SCT3040KRC15",
+          "Gate charge",
+          "74 nC typ at VDS = 600 V, ID = 35 A, VGS = −4/15 V",
+          "107 nC typ at VDS = 600 V, ID = 20 A, VGS = 18 V",
+          "Different conditions and driver demand; requalify gate-drive strength, dead time and switching transients.",
+          "https://assets.wolfspeed.com/uploads/2024/01/Wolfspeed_C3M0030090K_data_sheet.pdf; https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kr-e.pdf; https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kr-product",
+          "未批准；需应用验证"
+        ],
+        [
+          "C3M0030090K",
+          "SCT3040KRC15",
+          "Switching-energy comparison",
+          "Body-diode Eon 133 µJ / Eoff 111 µJ at 600 V, 35 A, −4/15 V, RGext 2.5 Ω, Tj 150 °C",
+          "Eon 341 µJ / Eoff 130 µJ at 600 V, 30 A, 0/18 V, RG 0 Ω, Tj 25 °C",
+          "The test setups and temperatures differ; do not rank efficiency using these figures without matched testing.",
+          "https://assets.wolfspeed.com/uploads/2024/01/Wolfspeed_C3M0030090K_data_sheet.pdf; https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kr-e.pdf; https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kr-product",
+          "未批准；需应用验证"
+        ],
+        [
+          "C3M0030090K",
+          "SCT3040KRC15",
+          "Compliance / certification",
+          "RoHS and halogen-free stated",
+          "RoHS and Pb-free plating stated",
+          "Neither statement establishes application approval or a system safety certification.",
+          "https://assets.wolfspeed.com/uploads/2024/01/Wolfspeed_C3M0030090K_data_sheet.pdf; https://fscdn.rohm.com/en/products/databook/datasheet/discrete/sic/mosfet/sct3040kr-e.pdf; https://www.rohm.com/products/sic-power-devices/sic-mosfet/sct3040kr-product",
+          "未批准；需应用验证"
+        ],
+        [
+          "BSC010N04LSI",
+          "NCEP40T15AGU",
+          "Package",
+          "TDSON-8 FL, enlarged source interconnection",
+          "DFN5X6-8L",
+          "Pin functions match, but source-terminal geometry and exposed metal differ; verify the actual PCB land pattern.",
+          "https://wisercomponents.com/documents/C534280.pdf; https://wisercomponents.com/documents/C5119012.pdf",
+          "未批准；需应用验证"
+        ],
+        [
+          "BSC010N04LSI",
+          "NCEP40T15AGU",
+          "Mechanical envelope",
+          "D 4.80–5.35 mm; E 5.70–6.10 mm; height 0.90–1.20 mm; pitch 1.27 mm",
+          "D1 4.80–5.00 mm; E 5.90–6.10 mm; height 0.90–1.10 mm; pitch 1.27 mm",
+          "Different dimension definitions and terminal shapes; compare the drawings, not just nominal 5×6 labels.",
+          "https://wisercomponents.com/documents/C534280.pdf; https://wisercomponents.com/documents/C5119012.pdf",
+          "未批准；需应用验证"
+        ],
+        [
+          "BSC010N04LSI",
+          "NCEP40T15AGU",
+          "On-resistance at 10 V drive",
+          "1.05 mΩ max at ID = 50 A",
+          "1.5 mΩ max at ID = 75 A",
+          "Different current conditions and a higher listed candidate limit; measure conduction and thermal behavior.",
+          "https://wisercomponents.com/documents/C534280.pdf; https://wisercomponents.com/documents/C5119012.pdf",
+          "未批准；需应用验证"
+        ],
+        [
+          "BSC010N04LSI",
+          "NCEP40T15AGU",
+          "Low-voltage gate drive",
+          "1.4 mΩ max at VGS = 4.5 V, ID = 50 A",
+          "No 4.5 V RDS(on) guarantee found",
+          "Do not treat candidate as a qualified replacement on a 4.5/5 V gate-drive rail.",
+          "https://wisercomponents.com/documents/C534280.pdf; https://wisercomponents.com/documents/C5119012.pdf",
+          "未批准；需应用验证"
+        ],
+        [
+          "BSC010N04LSI",
+          "NCEP40T15AGU",
+          "Gate threshold",
+          "1.2–2.0 V at ID = 250 µA",
+          "2.0–4.0 V at ID = 250 µA",
+          "Threshold is not a recommended drive voltage; candidate needs different turn-on margin.",
+          "https://wisercomponents.com/documents/C534280.pdf; https://wisercomponents.com/documents/C5119012.pdf",
+          "未批准；需应用验证"
+        ],
+        [
+          "BSC010N04LSI",
+          "NCEP40T15AGU",
+          "Temperature / gate rating",
+          "Tj −55 to +150 °C; VGS ±20 V",
+          "Tj −55 to +150 °C; VGS ±20 V",
+          "These headline ratings match; all transient and board thermal limits still apply.",
+          "https://wisercomponents.com/documents/C534280.pdf; https://wisercomponents.com/documents/C5119012.pdf",
+          "未批准；需应用验证"
+        ],
+        [
+          "BSC010N04LSI",
+          "NCEP40T15AGU",
+          "Gate charge",
+          "87 nC typ at 20 V, 50 A, 0–10 V gate",
+          "62 nC typ at 20 V, 75 A, 10 V gate",
+          "Different load current; cannot infer switching-loss equivalence from charge alone.",
+          "https://wisercomponents.com/documents/C534280.pdf; https://wisercomponents.com/documents/C5119012.pdf",
+          "未批准；需应用验证"
+        ],
+        [
+          "BSC010N04LSI",
+          "NCEP40T15AGU",
+          "Qualification",
+          "Relevant JEDEC target-application qualification, RoHS/halogen-free statements",
+          "Pb-free plating; UIS and ΔVDS test statements",
+          "Not a matched qualification package; no automotive or customer approval established.",
+          "https://wisercomponents.com/documents/C534280.pdf; https://wisercomponents.com/documents/C5119012.pdf",
+          "未批准；需应用验证"
+        ],
+        [
+          "GRM32MR71H474KA01L",
+          "1210B474K500NT",
+          "Nominal capacitance / voltage / tolerance",
+          "0.47 µF / 50 V / ±10%",
+          "470 nF / 50 V / ±10%",
+          "Nominal values match in the manufacturer reference sheet and exact-part page.",
+          "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32MR71H474KA01-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173724; https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR71H474KA01L; https://www.fhcomp.com/en/product_info/?prod_code=1210B474K500NT; https://www.fhcomp.com/uploads/20260922/110905_General%20Series%20Multi-layer%20Ceramic%20Capacitors-A0006.pdf",
+          "未批准；需应用验证"
+        ],
+        [
+          "GRM32MR71H474KA01L",
+          "1210B474K500NT",
+          "Temperature characteristic",
+          "X7R, −55 to +125 °C; ±15% capacitance change over that range",
+          "X7R on exact-part manufacturer page; series specification governs the temperature limits",
+          "Match the exact purchase specification and operating conditions, not only the dielectric code.",
+          "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32MR71H474KA01-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173724; https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR71H474KA01L; https://www.fhcomp.com/en/product_info/?prod_code=1210B474K500NT; https://www.fhcomp.com/uploads/20260922/110905_General%20Series%20Multi-layer%20Ceramic%20Capacitors-A0006.pdf",
+          "未批准；需应用验证"
+        ],
+        [
+          "GRM32MR71H474KA01L",
+          "1210B474K500NT",
+          "Dimensions",
+          "3.20 ±0.30 × 2.50 ±0.20 × 1.15 ±0.10 mm",
+          "3.20 ±0.30 × 2.50 ±0.30 × 1.60 ±0.30 mm",
+          "Candidate is nominally thicker and has wider width tolerance; check height, pads and assembly clearance.",
+          "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32MR71H474KA01-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173724; https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR71H474KA01L; https://www.fhcomp.com/en/product_info/?prod_code=1210B474K500NT; https://www.fhcomp.com/uploads/20260922/110905_General%20Series%20Multi-layer%20Ceramic%20Capacitors-A0006.pdf",
+          "未批准；需应用验证"
+        ],
+        [
+          "GRM32MR71H474KA01L",
+          "1210B474K500NT",
+          "Effective capacitance / dynamic behavior",
+          "DC-bias, temperature, AC amplitude and aging must be included",
+          "Exact-part DC-bias / impedance / aging curves not obtained",
+          "Nominal 470 nF does not establish equal effective capacitance or decoupling performance.",
+          "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32MR71H474KA01-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173724; https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR71H474KA01L; https://www.fhcomp.com/en/product_info/?prod_code=1210B474K500NT; https://www.fhcomp.com/uploads/20260922/110905_General%20Series%20Multi-layer%20Ceramic%20Capacitors-A0006.pdf",
+          "未批准；需应用验证"
+        ],
+        [
+          "GRM32MR71H474KA01L",
+          "1210B474K500NT",
+          "Qualification",
+          "Consumer/industrial reference specification, with application exclusions",
+          "General MLCC specification; no exact-part application qualification demonstrated",
+          "No safety-capacitor, automotive or customer-approval claim.",
+          "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32MR71H474KA01-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173724; https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR71H474KA01L; https://www.fhcomp.com/en/product_info/?prod_code=1210B474K500NT; https://www.fhcomp.com/uploads/20260922/110905_General%20Series%20Multi-layer%20Ceramic%20Capacitors-A0006.pdf",
+          "未批准；需应用验证"
+        ],
+        [
+          "GRM32MR72A474KA01L",
+          "AM10B474K101NT",
+          "Verified original nominal specification",
+          "0.47 µF / 100 V / ±10% / X7R",
+          "470 nF / 100 V / ±10% / X7R / 1210 — existing catalog entry only, not reverified manufacturer evidence",
+          "Candidate exact-part lookup returned an error page despite HTTP 200. Candidate nominal values must not be treated as confirmed by this review.",
+          "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32MR72A474KA01-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173734; https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR72A474KA01L; https://www.fhcomp.com/en/product_info/?prod_code=AM10B474K101NT",
+          "未批准；需应用验证"
+        ],
+        [
+          "GRM32MR72A474KA01L",
+          "AM10B474K101NT",
+          "Original geometry / temperature",
+          "3.20 ±0.30 × 2.50 ±0.20 mm; thickness 1.15 ±0.10 mm; −55 to +125 °C",
+          "Exact dimensions, thickness and temperature guarantee not established",
+          "No mechanical-fit conclusion; obtain candidate drawing and approved purchase specification.",
+          "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32MR72A474KA01-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173734; https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR72A474KA01L; https://www.fhcomp.com/en/product_info/?prod_code=AM10B474K101NT",
+          "未批准；需应用验证"
+        ],
+        [
+          "GRM32MR72A474KA01L",
+          "AM10B474K101NT",
+          "Dynamic characteristics",
+          "Bias, AC level, aging and temperature change effective capacitance",
+          "Exact-part DC-bias, impedance/ESR and aging evidence missing",
+          "Do not infer dynamic equivalence from nominal capacitance or a higher catalog voltage.",
+          "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32MR72A474KA01-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173734; https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR72A474KA01L; https://www.fhcomp.com/en/product_info/?prod_code=AM10B474K101NT",
+          "未批准；需应用验证"
+        ],
+        [
+          "GRM32MR72A474KA01L",
+          "AM10B474K101NT",
+          "Review stage",
+          "Manufacturer original specification obtained",
+          "Preliminary documentation review — manufacturer candidate evidence incomplete",
+          "Retain as a research lead only; do not release a production substitution.",
+          "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32MR72A474KA01-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173734; https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR72A474KA01L; https://www.fhcomp.com/en/product_info/?prod_code=AM10B474K101NT",
+          "未批准；需应用验证"
+        ],
+        [
+          "GRM32NC81C226ME15L",
+          "1210B226K500NT",
+          "Verified original nominal specification",
+          "22 µF / 16 V / ±20% / X6S",
+          "22 µF / 50 V / ±10% / X7R / 1210 — existing catalog entry only, not reverified manufacturer evidence",
+          "Candidate exact-part lookup returned an error page despite HTTP 200. Candidate nominal values must not be treated as confirmed by this review.",
+          "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32NC81C226ME15-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173804; https://pim.murata.com/en-us/pim/details/?partNum=GRM32NC81C226ME15L; https://www.fhcomp.com/en/product_info/?prod_code=1210B226K500NT",
+          "未批准；需应用验证"
+        ],
+        [
+          "GRM32NC81C226ME15L",
+          "1210B226K500NT",
+          "Catalog dielectric / rating difference",
+          "Verified X6S, 16 V, ±20%",
+          "Catalog claims X7R, 50 V, ±10%; not independently verified",
+          "These are different specifications, not proof of a superior replacement. Confirm authenticity, effective capacitance and purchase availability.",
+          "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32NC81C226ME15-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173804; https://pim.murata.com/en-us/pim/details/?partNum=GRM32NC81C226ME15L; https://www.fhcomp.com/en/product_info/?prod_code=1210B226K500NT",
+          "未批准；需应用验证"
+        ],
+        [
+          "GRM32NC81C226ME15L",
+          "1210B226K500NT",
+          "Original geometry / temperature",
+          "3.20 ±0.30 × 2.50 ±0.20 mm; thickness 1.35 ±0.15 mm; −55 to +105 °C",
+          "Exact dimensions, thickness and temperature guarantee not established",
+          "No mechanical-fit conclusion; obtain candidate drawing and approved purchase specification.",
+          "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32NC81C226ME15-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173804; https://pim.murata.com/en-us/pim/details/?partNum=GRM32NC81C226ME15L; https://www.fhcomp.com/en/product_info/?prod_code=1210B226K500NT",
+          "未批准；需应用验证"
+        ],
+        [
+          "GRM32NC81C226ME15L",
+          "1210B226K500NT",
+          "Dynamic characteristics",
+          "Bias, AC level, aging and temperature change effective capacitance",
+          "Exact-part DC-bias, impedance/ESR and aging evidence missing",
+          "Do not infer dynamic equivalence from nominal capacitance or a higher catalog voltage.",
+          "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32NC81C226ME15-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173804; https://pim.murata.com/en-us/pim/details/?partNum=GRM32NC81C226ME15L; https://www.fhcomp.com/en/product_info/?prod_code=1210B226K500NT",
+          "未批准；需应用验证"
+        ],
+        [
+          "GRM32NC81C226ME15L",
+          "1210B226K500NT",
+          "Review stage",
+          "Manufacturer original specification obtained",
+          "Preliminary documentation review — manufacturer candidate evidence incomplete",
+          "Retain as a research lead only; do not release a production substitution.",
+          "https://pim.murata.com/asset/pim4/ceramicCapacitorSMD/GRM32NC81C226ME15-01A-EN_PDF_CERAMICCAPACITORSMD?lastModifiedDatetime=20260730173804; https://pim.murata.com/en-us/pim/details/?partNum=GRM32NC81C226ME15L; https://www.fhcomp.com/en/product_info/?prod_code=1210B226K500NT",
+          "未批准；需应用验证"
+        ],
+        [
+          "C3216X5R1V226MTJ00E",
+          "HGC1206R5226M350NSPJ",
+          "Nominal catalog class",
+          "22 µF / 35 V / ±20% / X5R / 1206",
+          "22 µF / 35 V / ±20% / X5R / 1206",
+          "These are existing catalog values. They are not proof of matching effective capacitance or availability.",
+          "https://wisercomponents.com/documents/C342620.pdf; https://wisercomponents.com/documents/C22367834.pdf; https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3216X5R1V226MTJ00E",
+          "未批准；需应用验证"
+        ],
+        [
+          "C3216X5R1V226MTJ00E",
+          "HGC1206R5226M350NSPJ",
+          "Manufacturer documentation",
+          "Local TDK C-series general catalog, October 2018; exact MTJ00E suffix not located; current exact-part website returned HTTP 403",
+          "Local Chinocera HC202002 general series, 2020-11-16; ordering legend supports R5=X5R, M=±20%, 350=35 V, 1206 size",
+          "Generic series evidence and ordering-code consistency do not replace an exact-part purchase specification.",
+          "https://wisercomponents.com/documents/C342620.pdf; https://wisercomponents.com/documents/C22367834.pdf; https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3216X5R1V226MTJ00E",
+          "未批准；需应用验证"
+        ],
+        [
+          "C3216X5R1V226MTJ00E",
+          "HGC1206R5226M350NSPJ",
+          "Mechanical / pinout",
+          "Non-polar two-terminal MLCC; exact thickness and termination tolerance pending",
+          "1206 series nominal L/W 3.20 ±0.20 × 1.60 ±0.20 mm; P thickness code 1.60 mm in series legend",
+          "Verify the complete candidate suffix, termination option, actual thickness and PCB land pattern.",
+          "https://wisercomponents.com/documents/C342620.pdf; https://wisercomponents.com/documents/C22367834.pdf; https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3216X5R1V226MTJ00E",
+          "未批准；需应用验证"
+        ],
+        [
+          "C3216X5R1V226MTJ00E",
+          "HGC1206R5226M350NSPJ",
+          "Temperature / dynamics",
+          "X5R class in existing catalog; application-specific curves pending",
+          "X5R class in ordering legend; exact-part curves pending",
+          "Validate temperature range, DC-bias capacitance loss, AC ripple heating, impedance, aging and regulator stability.",
+          "https://wisercomponents.com/documents/C342620.pdf; https://wisercomponents.com/documents/C22367834.pdf; https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3216X5R1V226MTJ00E",
+          "未批准；需应用验证"
+        ],
+        [
+          "C3216X5R1V226MTJ00E",
+          "HGC1206R5226M350NSPJ",
+          "Approval status",
+          "No customer board-level validation supplied",
+          "Approval-sheet customer fields blank in local document",
+          "Blank approval-sheet template does not constitute customer qualification.",
+          "https://wisercomponents.com/documents/C342620.pdf; https://wisercomponents.com/documents/C22367834.pdf; https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C3216X5R1V226MTJ00E",
+          "未批准；需应用验证"
+        ]
+      ],
+      "widths": [
+        28,
+        28,
+        30,
+        60,
+        60,
+        75,
+        70,
+        28
+      ],
+      "height": 115
+    },
+    {
+      "name": "渠道快照20261227",
+      "tableName": "Channels20261227",
+      "headers": [
+        "完整订货号",
+        "渠道",
+        "列示库存（非承诺）",
+        "聚合来源",
+        "原始链接",
+        "核查状态",
+        "核查日"
+      ],
+      "rows": [
+        [
+          "BSC010N04LSIATMA1",
+          "Avnet",
+          37,
+          "Octopart",
+          "https://octopart.com/search?q=BSC010N04LSI",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "BSC010N04LSIATMA1",
+          "Newark",
+          37,
+          "Octopart",
+          "https://octopart.com/search?q=BSC010N04LSI",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "BSC010N04LSIATMA1",
+          "element14 APAC",
+          0,
+          "Octopart",
+          "https://octopart.com/search?q=BSC010N04LSI",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "BSC010N04LSIATMA1",
+          "Future Electronics",
+          0,
+          "Octopart",
+          "https://octopart.com/search?q=BSC010N04LSI",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "BSC010N04LSIATMA1",
+          "Arrow Electronics",
+          0,
+          "Octopart",
+          "https://octopart.com/search?q=BSC010N04LSI",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "C3D10065A",
+          "Arrow Electronics",
+          125,
+          "Octopart",
+          "https://octopart.com/search?q=C3D10065A",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "C3D10065A",
+          "Mouser",
+          106,
+          "Octopart",
+          "https://octopart.com/search?q=C3D10065A",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "C3D10065A",
+          "DigiKey",
+          1000,
+          "Octopart",
+          "https://octopart.com/search?q=C3D10065A",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "C3216X5R1V226MTJ00E",
+          "TTI Asia",
+          "Contact",
+          "Octopart",
+          "https://octopart.com/search?q=C3216X5R1V226MTJ00E",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "C3216X5R1V226MTJ00E",
+          "Component Search",
+          2000,
+          "Octopart",
+          "https://octopart.com/search?q=C3216X5R1V226MTJ00E",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "C3216X5R1V226MTJ00E",
+          "Maritex",
+          "186920, SKU ends -U1; do not equate packaging",
+          "Octopart",
+          "https://octopart.com/search?q=C3216X5R1V226MTJ00E",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "C3216X5R1V226MTJ00E",
+          "Anlinkda",
+          64086,
+          "Octopart",
+          "https://octopart.com/search?q=C3216X5R1V226MTJ00E",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM32CR72A105KA35L",
+          "Arrow Electronics",
+          756,
+          "Octopart",
+          "https://octopart.com/search?q=GRM32CR72A105KA35L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM32CR72A105KA35L",
+          "Mouser",
+          7298,
+          "Octopart",
+          "https://octopart.com/search?q=GRM32CR72A105KA35L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM32CR72A105KA35L",
+          "Avnet",
+          0,
+          "Octopart",
+          "https://octopart.com/search?q=GRM32CR72A105KA35L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM32MR71H474KA01L",
+          "TTI",
+          0,
+          "Octopart",
+          "https://octopart.com/search?q=GRM32MR71H474KA01L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM32MR71H474KA01L",
+          "Avnet",
+          0,
+          "Octopart",
+          "https://octopart.com/search?q=GRM32MR71H474KA01L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM32MR71H474KA01L",
+          "Arrow Electronics",
+          0,
+          "Octopart",
+          "https://octopart.com/search?q=GRM32MR71H474KA01L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM32MR71H474KA01L",
+          "TME",
+          20,
+          "Findchips",
+          "https://www.findchips.com/search/GRM32MR71H474KA01L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM32MR71H474KA01L",
+          "Bristol Electronics",
+          2925,
+          "Findchips",
+          "https://www.findchips.com/search/GRM32MR71H474KA01L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM32MR72A474KA01L",
+          "TTI",
+          0,
+          "Octopart",
+          "https://octopart.com/search?q=GRM32MR72A474KA01L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM32MR72A474KA01L",
+          "Avnet",
+          0,
+          "Octopart",
+          "https://octopart.com/search?q=GRM32MR72A474KA01L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM32MR72A474KA01L",
+          "Arrow Electronics",
+          0,
+          "Octopart",
+          "https://octopart.com/search?q=GRM32MR72A474KA01L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM32MR72A474KA01L",
+          "TTI Europe",
+          0,
+          "Octopart",
+          "https://octopart.com/search?q=GRM32MR72A474KA01L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM32MR72A474KA01L",
+          "Aztech",
+          13759,
+          "Octopart",
+          "https://octopart.com/search?q=GRM32MR72A474KA01L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM32MR72A474KA01L",
+          "Bristol Electronics",
+          2515,
+          "Findchips",
+          "https://www.findchips.com/search/GRM32MR72A474KA01L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM32NC81C226KE15L",
+          "Arrow Electronics",
+          10932,
+          "Octopart",
+          "https://octopart.com/search?q=GRM32NC81C226KE15L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM32NC81C226KE15L",
+          "Mouser",
+          14864,
+          "Octopart",
+          "https://octopart.com/search?q=GRM32NC81C226KE15L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM32NC81C226KE15L",
+          "DigiKey",
+          2369,
+          "Octopart",
+          "https://octopart.com/search?q=GRM32NC81C226KE15L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM32NC81C226ME15L",
+          "Avnet",
+          0,
+          "Octopart",
+          "https://octopart.com/search?q=GRM32NC81C226ME15L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM32NC81C226ME15L",
+          "Arrow Electronics",
+          0,
+          "Octopart",
+          "https://octopart.com/search?q=GRM32NC81C226ME15L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM32NC81C226ME15L",
+          "Axis Part Limited",
+          13475,
+          "Octopart",
+          "https://octopart.com/search?q=GRM32NC81C226ME15L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM32NC81C226ME15L",
+          "Win Source",
+          20,
+          "Octopart",
+          "https://octopart.com/search?q=GRM32NC81C226ME15L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM55ER72A475KA01L",
+          "TME",
+          9285,
+          "Octopart",
+          "https://octopart.com/search?q=GRM55ER72A475KA01L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM55ER72A475KA01L",
+          "TTI",
+          50500,
+          "Octopart",
+          "https://octopart.com/search?q=GRM55ER72A475KA01L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "GRM55ER72A475KA01L",
+          "TTI Europe",
+          0,
+          "Octopart",
+          "https://octopart.com/search?q=GRM55ER72A475KA01L",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "LM2596S-5.0/NOPB",
+          "Arrow Electronics",
+          640,
+          "Octopart",
+          "https://octopart.com/search?q=LM2596S-5.0%2FNOPB",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "LM2596S-5.0/NOPB",
+          "Mouser",
+          7843,
+          "Octopart",
+          "https://octopart.com/search?q=LM2596S-5.0%2FNOPB",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "LM2596S-5.0/NOPB",
+          "DigiKey",
+          5173,
+          "Octopart",
+          "https://octopart.com/search?q=LM2596S-5.0%2FNOPB",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "LM2596S-ADJ/NOPB",
+          "element14 APAC",
+          1029,
+          "Findchips",
+          "https://www.findchips.com/search/LM2596S-ADJ%2FNOPB",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "LM2596S-ADJ/NOPB",
+          "TME",
+          1150,
+          "Findchips",
+          "https://www.findchips.com/search/LM2596S-ADJ%2FNOPB",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "LM2596S-ADJ/NOPB",
+          "RS",
+          108,
+          "Findchips",
+          "https://www.findchips.com/search/LM2596S-ADJ%2FNOPB",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "MAX485ESA+T",
+          "Analog Devices",
+          403814,
+          "Octopart",
+          "https://octopart.com/search?q=MAX485ESA%2BT",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "MAX485ESA+T",
+          "element14 APAC",
+          3913,
+          "Octopart",
+          "https://octopart.com/search?q=MAX485ESA%2BT",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "MAX485ESA+T",
+          "Arrow Electronics",
+          4,
+          "Octopart",
+          "https://octopart.com/search?q=MAX485ESA%2BT",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "OPA335AIDBVR",
+          "Arrow Electronics",
+          1867,
+          "Octopart",
+          "https://octopart.com/search?q=OPA335AIDBVR",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "OPA335AIDBVR",
+          "Mouser",
+          33125,
+          "Octopart",
+          "https://octopart.com/search?q=OPA335AIDBVR",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "OPA335AIDBVR",
+          "DigiKey",
+          18907,
+          "Octopart",
+          "https://octopart.com/search?q=OPA335AIDBVR",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "STM32F103C8T6",
+          "element14 APAC",
+          89645,
+          "Octopart",
+          "https://octopart.com/search?q=STM32F103C8T6",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "STM32F103C8T6",
+          "Avnet",
+          39410,
+          "Octopart",
+          "https://octopart.com/search?q=STM32F103C8T6",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "STM32F103C8T6",
+          "Arrow Electronics",
+          1010999,
+          "Octopart",
+          "https://octopart.com/search?q=STM32F103C8T6",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "STM32F103RBT6",
+          "element14 APAC",
+          62526,
+          "Octopart",
+          "https://octopart.com/search?q=STM32F103RBT6",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "STM32F103RBT6",
+          "Avnet",
+          3721,
+          "Octopart",
+          "https://octopart.com/search?q=STM32F103RBT6",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "STM32F103RBT6",
+          "Arrow Electronics",
+          7564,
+          "Octopart",
+          "https://octopart.com/search?q=STM32F103RBT6",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "STM32F407VGT6",
+          "element14 APAC",
+          5481,
+          "Octopart",
+          "https://octopart.com/search?q=STM32F407VGT6",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "STM32F407VGT6",
+          "Arrow Electronics",
+          3295,
+          "Octopart",
+          "https://octopart.com/search?q=STM32F407VGT6",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "STM32F407VGT6",
+          "TME",
+          809,
+          "Octopart",
+          "https://octopart.com/search?q=STM32F407VGT6",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "TAJB226K016RNJ",
+          "element14 APAC",
+          15470,
+          "Octopart",
+          "https://octopart.com/search?q=TAJB226K016RNJ",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "TAJB226K016RNJ",
+          "Future Electronics",
+          348000,
+          "Octopart",
+          "https://octopart.com/search?q=TAJB226K016RNJ",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "TAJB226K016RNJ",
+          "Avnet",
+          14000,
+          "Octopart",
+          "https://octopart.com/search?q=TAJB226K016RNJ",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "TAJD476K025RNJ",
+          "element14 APAC",
+          10620,
+          "Octopart",
+          "https://octopart.com/search?q=TAJD476K025RNJ",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "TAJD476K025RNJ",
+          "Avnet",
+          10900,
+          "Octopart",
+          "https://octopart.com/search?q=TAJD476K025RNJ",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "TAJD476K025RNJ",
+          "RS APAC",
+          650,
+          "Octopart",
+          "https://octopart.com/search?q=TAJD476K025RNJ",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "SMBJ24A-13-F",
+          "Future Electronics",
+          9000,
+          "Octopart",
+          "https://octopart.com/search?q=SMBJ24A-13-F",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "SMBJ24A-13-F",
+          "element14 APAC",
+          9450,
+          "Octopart",
+          "https://octopart.com/search?q=SMBJ24A-13-F",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "SMBJ24A-13-F",
+          "Avnet",
+          3000,
+          "Octopart",
+          "https://octopart.com/search?q=SMBJ24A-13-F",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "SMCJ33A-13-F",
+          "element14 APAC",
+          29,
+          "Octopart",
+          "https://octopart.com/search?q=SMCJ33A-13-F",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "SMCJ33A-13-F",
+          "Avnet",
+          9000,
+          "Octopart",
+          "https://octopart.com/search?q=SMCJ33A-13-F",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "SMCJ33A-13-F",
+          "Arrow Electronics",
+          6000,
+          "Octopart",
+          "https://octopart.com/search?q=SMCJ33A-13-F",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "C3M0030090K",
+          "Richardson RFPD",
+          "Contact",
+          "Octopart",
+          "https://octopart.com/search?q=C3M0030090K",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "C3M0030090K",
+          "element14 APAC",
+          0,
+          "Octopart",
+          "https://octopart.com/search?q=C3M0030090K",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "C3M0030090K",
+          "Microchip USA",
+          268,
+          "Octopart",
+          "https://octopart.com/search?q=C3M0030090K",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "C3M0030090K",
+          "Win Source",
+          3600,
+          "Octopart",
+          "https://octopart.com/search?q=C3M0030090K",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "IMW120R045M1XKSA1",
+          "element14 APAC",
+          157,
+          "Octopart",
+          "https://octopart.com/search?q=IMW120R045M1XKSA1",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "IMW120R045M1XKSA1",
+          "Rochester Electronics",
+          13,
+          "Octopart",
+          "https://octopart.com/search?q=IMW120R045M1XKSA1",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "IMW120R045M1XKSA1",
+          "Avnet",
+          3145,
+          "Octopart",
+          "https://octopart.com/search?q=IMW120R045M1XKSA1",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "IMW120R045M1XKSA1",
+          "Arrow Electronics",
+          231,
+          "Octopart",
+          "https://octopart.com/search?q=IMW120R045M1XKSA1",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ],
+        [
+          "IMW120R045M1XKSA1",
+          "Newark",
+          252,
+          "Octopart",
+          "https://octopart.com/search?q=IMW120R045M1XKSA1",
+          "聚合快照；未经供应商确认",
+          "2026-12-27"
+        ]
+      ],
+      "widths": [
+        30,
+        25,
+        24,
+        20,
+        70,
+        50,
+        16
+      ],
+      "height": 60
+    }
+  ]
+}

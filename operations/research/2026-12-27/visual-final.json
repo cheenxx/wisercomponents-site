@@ -1,0 +1,50 @@
+{
+  "checkedAt": "2026-12-27T03:30:55.005Z",
+  "checks": [
+    {
+      "mpn": "sct3040klgc11",
+      "width": 390,
+      "loaded": true,
+      "naturalWidth": 492,
+      "naturalHeight": 788,
+      "renderWidth": 316.796875,
+      "renderHeight": 148,
+      "overflow": false,
+      "captionOutsidePhoto": true
+    },
+    {
+      "mpn": "sct3040krc15",
+      "width": 390,
+      "loaded": true,
+      "naturalWidth": 580,
+      "naturalHeight": 505,
+      "renderWidth": 316.796875,
+      "renderHeight": 148,
+      "overflow": false,
+      "captionOutsidePhoto": true
+    },
+    {
+      "mpn": "sct3040klgc11",
+      "width": 1280,
+      "loaded": true,
+      "naturalWidth": 492,
+      "naturalHeight": 788,
+      "renderWidth": 384.234375,
+      "renderHeight": 238,
+      "overflow": false,
+      "captionOutsidePhoto": true
+    },
+    {
+      "mpn": "sct3040krc15",
+      "width": 1280,
+      "loaded": true,
+      "naturalWidth": 580,
+      "naturalHeight": 505,
+      "renderWidth": 384.234375,
+      "renderHeight": 238,
+      "overflow": false,
+      "captionOutsidePhoto": true
+    }
+  ],
+  "issues": []
+}

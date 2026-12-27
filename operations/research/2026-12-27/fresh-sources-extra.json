@@ -1,0 +1,44 @@
+[
+  {
+    "file": "wolfspeed-c3m0030090k.pdf",
+    "url": "https://assets.wolfspeed.com/uploads/2024/01/Wolfspeed_C3M0030090K_data_sheet.pdf",
+    "status": 200,
+    "bytes": 1003084,
+    "finalUrl": "https://assets.wolfspeed.com/uploads/2024/01/Wolfspeed_C3M0030090K_data_sheet.pdf"
+  },
+  {
+    "file": "fh-1210B474K500NT.html",
+    "url": "https://www.fhcomp.com/en/product_info/?prod_code=1210B474K500NT",
+    "status": 200,
+    "bytes": 55013,
+    "finalUrl": "https://www.fhcomp.com/en/product_info/?prod_code=1210B474K500NT"
+  },
+  {
+    "file": "fh-AM10B474K101NT.html",
+    "url": "https://www.fhcomp.com/en/product_info/?prod_code=AM10B474K101NT",
+    "status": 200,
+    "bytes": 39051,
+    "finalUrl": "https://www.fhcomp.com/en/product_info/?prod_code=AM10B474K101NT"
+  },
+  {
+    "file": "murata-GRM32MR71H474KA01L.html",
+    "url": "https://www.murata.com/en-us/products/productdetail?partno=GRM32MR71H474KA01L",
+    "status": 200,
+    "bytes": 5961,
+    "finalUrl": "https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR71H474KA01L"
+  },
+  {
+    "file": "murata-GRM32MR72A474KA01L.html",
+    "url": "https://www.murata.com/en-us/products/productdetail?partno=GRM32MR72A474KA01L",
+    "status": 200,
+    "bytes": 5961,
+    "finalUrl": "https://pim.murata.com/en-us/pim/details/?partNum=GRM32MR72A474KA01L"
+  },
+  {
+    "file": "murata-series.pdf",
+    "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf",
+    "status": 200,
+    "bytes": 281397,
+    "finalUrl": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7602/D08957-A-A2127.pdf"
+  }
+]
